@@ -12,12 +12,19 @@
 
 ![核废料储罐](thumbs/C3_DepletedFuelTank.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 3800 |
-| 质量 | 0.1t |
-| 制造商 | USI-后勤部门 |
-| 可存储 | 核废料(300) |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>3800</td></tr>
+<tr><td>质量</td><td>0.1t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+<tr><td>可存储</td><td>核废料(300)</td></tr>
+</tbody>
+</table>
 
 **描述**：用于储存核废料的专用储罐。
 
@@ -38,10 +45,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -49,12 +64,19 @@
 
 ![核废料储罐（大型）](thumbs/C3_DepletedFuelTank_Lg.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 30400 |
-| 质量 | 0.8t |
-| 制造商 | USI-后勤部门 |
-| 可存储 | 核废料(2400) |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>30400</td></tr>
+<tr><td>质量</td><td>0.8t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+<tr><td>可存储</td><td>核废料(2400)</td></tr>
+</tbody>
+</table>
 
 **描述**：用于储存核废料的大型专用储罐。
 
@@ -75,10 +97,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -86,11 +116,18 @@
 
 ![集装箱储罐 - 集束型（1.25m）](thumbs/C3_FlatRnd_01.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 95 |
-| 质量 | 0.075t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>95</td></tr>
+<tr><td>质量</td><td>0.075t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于运输各类货物的货运集装箱。
 
@@ -111,10 +148,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -122,11 +167,18 @@
 
 ![集装箱储罐 - 集束型（2.5m）](thumbs/C3_FlatRnd_02.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 95 |
-| 质量 | 0.5625t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>95</td></tr>
+<tr><td>质量</td><td>0.5625t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于运输各类货物的货运集装箱。
 
@@ -147,10 +199,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -158,11 +218,18 @@
 
 ![集装箱储罐 - 集束型（3.75m）](thumbs/C3_FlatRnd_03.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 95 |
-| 质量 | 1.8750t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>95</td></tr>
+<tr><td>质量</td><td>1.8750t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于运输各类货物的货运集装箱。
 
@@ -183,10 +250,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -194,11 +269,18 @@
 
 ![集装箱储罐 - 集束型（5m）](thumbs/C3_FlatRnd_04.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 95 |
-| 质量 | 4.6875t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>95</td></tr>
+<tr><td>质量</td><td>4.6875t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于运输各类货物的货运集装箱。
 
@@ -219,10 +301,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -230,11 +320,18 @@
 
 ![集装箱储罐 - 扁平型（1.25m）](thumbs/C3_FlatTank_01.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 95 |
-| 质量 | .075t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>95</td></tr>
+<tr><td>质量</td><td>.075t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于运输各类货物的货运集装箱。
 
@@ -255,10 +352,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -266,11 +371,18 @@
 
 ![集装箱储罐 - 扁平型（2.5m）](thumbs/C3_FlatTank_02.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 95 |
-| 质量 | 0.5625t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>95</td></tr>
+<tr><td>质量</td><td>0.5625t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于运输各类货物的货运集装箱。
 
@@ -291,10 +403,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -302,11 +422,18 @@
 
 ![集装箱储罐 - 扁平型（3.75m）](thumbs/C3_FlatTank_03.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 95 |
-| 质量 | 1.875t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>95</td></tr>
+<tr><td>质量</td><td>1.875t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于运输各类货物的货运集装箱。
 
@@ -327,10 +454,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -338,11 +473,18 @@
 
 ![集装箱储罐 - 扁平型（5m）](thumbs/C3_FlatTank_04.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 95 |
-| 质量 | 4.6875t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>95</td></tr>
+<tr><td>质量</td><td>4.6875t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于运输各类货物的货运集装箱。
 
@@ -363,10 +505,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -374,11 +524,18 @@
 
 ![货物集装箱（1.25m）](thumbs/C3_Kontainer_01.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 490 |
-| 质量 | 0.25t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>490</td></tr>
+<tr><td>质量</td><td>0.25t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于运输各类资源货物的集装箱，可切换所装资源类型。
 
@@ -399,10 +556,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -410,11 +575,18 @@
 
 ![货物集装箱（2.5m）](thumbs/C3_Kontainer_02.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 8000 |
-| 质量 | 2t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>8000</td></tr>
+<tr><td>质量</td><td>2t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于运输各类资源货物的集装箱，可切换所装资源类型。
 
@@ -435,10 +607,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -446,11 +626,18 @@
 
 ![货物集装箱（3.75m）](thumbs/C3_Kontainer_03.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 25740 |
-| 质量 | 6.75t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>25740</td></tr>
+<tr><td>质量</td><td>6.75t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于运输各类资源货物的集装箱，可切换所装资源类型。
 
@@ -471,10 +658,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -482,11 +677,18 @@
 
 ![货物集装箱（5m）](thumbs/C3_Kontainer_04.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 63360 |
-| 质量 | 16t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>63360</td></tr>
+<tr><td>质量</td><td>16t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于运输各类资源货物的集装箱，可切换所装资源类型。
 
@@ -507,10 +709,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -518,11 +728,18 @@
 
 ![物品集装箱（1.25m）](thumbs/C3_Kontainer_INV_01.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 3800 |
-| 质量 | 0.32t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>3800</td></tr>
+<tr><td>质量</td><td>0.32t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于存放物品部件的集装箱。
 
@@ -543,11 +760,18 @@
 
 ![物品集装箱（2.5m）](thumbs/C3_Kontainer_INV_02.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 3800 |
-| 质量 | 2.56t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>3800</td></tr>
+<tr><td>质量</td><td>2.56t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于存放物品部件的集装箱。
 
@@ -568,11 +792,18 @@
 
 ![物品集装箱（3.75m）](thumbs/C3_Kontainer_INV_03.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 3800 |
-| 质量 | 8.64t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>3800</td></tr>
+<tr><td>质量</td><td>8.64t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于存放物品部件的集装箱。
 
@@ -593,11 +824,18 @@
 
 ![物品集装箱（5m）](thumbs/C3_Kontainer_INV_04.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 3800 |
-| 质量 | 20.48t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>3800</td></tr>
+<tr><td>质量</td><td>20.48t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于存放物品部件的集装箱。
 
@@ -618,11 +856,18 @@
 
 ![物品集装箱（收纳包）](thumbs/C3_Kontainer_INV_M.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 3800 |
-| 质量 | 0.08t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>3800</td></tr>
+<tr><td>质量</td><td>0.08t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于存放物品部件的径向收纳包。
 
@@ -643,11 +888,18 @@
 
 ![集装箱储罐 - 四联圆桶（1.8m x 7.5m）](thumbs/C3_LqdTrussTank.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 405 |
-| 质量 | 1.75t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>405</td></tr>
+<tr><td>质量</td><td>1.75t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于运输各类货物的货运集装箱。
 
@@ -668,10 +920,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -679,11 +939,18 @@
 
 ![SK-62L 补给罐](thumbs/MountableLqdTank.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 198 |
-| 质量 | 0.06875t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>198</td></tr>
+<tr><td>质量</td><td>0.06875t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：一个能塞进狭缝的鼓形补给罐——空间不够时，工程师们总能在机翼根部找到地方。
 
@@ -704,10 +971,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -715,11 +990,18 @@
 
 ![SK-62 补给集装箱](thumbs/MountableSupPack.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 770 |
-| 质量 | 0.06875t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>770</td></tr>
+<tr><td>质量</td><td>0.06875t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：扁平化的补给包，贴在船壳上几乎不占空间。坎巴拉人的原则：只要还能外挂，就不算超重。
 
@@ -740,10 +1022,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -751,12 +1041,19 @@
 
 ![核燃料储罐](thumbs/C3_NukeFuelTank.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 269500 |
-| 质量 | 0.1t |
-| 制造商 | USI-后勤部门 |
-| 可存储 | 富铀(300) |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>269500</td></tr>
+<tr><td>质量</td><td>0.1t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+<tr><td>可存储</td><td>富铀(300)</td></tr>
+</tbody>
+</table>
 
 **描述**：用于储存核燃料的专用储罐。
 
@@ -777,10 +1074,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -788,12 +1093,19 @@
 
 ![核燃料储罐（大型）](thumbs/C3_NukeFuelTank_Lg.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 2156000 |
-| 质量 | 0.8t |
-| 制造商 | USI-后勤部门 |
-| 可存储 | 富铀(2400) |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>2156000</td></tr>
+<tr><td>质量</td><td>0.8t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+<tr><td>可存储</td><td>富铀(2400)</td></tr>
+</tbody>
+</table>
 
 **描述**：用于储存核燃料的大型专用储罐。
 
@@ -814,10 +1126,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -825,11 +1145,18 @@
 
 ![MK-V 鞍式储罐](thumbs/RadialLqdTank.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 450 |
-| 质量 | 0.15625t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>450</td></tr>
+<tr><td>质量</td><td>0.15625t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：当你只需要少量补给、又懒得改动主结构时，这东西就是救急用的。价格便宜到可以随便扔。
 
@@ -850,10 +1177,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -861,11 +1196,18 @@
 
 ![MK-V 补给便携包](thumbs/RadialSupPack.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 1750 |
-| 质量 | 0.15625t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>1750</td></tr>
+<tr><td>质量</td><td>0.15625t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：给短途任务准备的应急口粮包。设计初衷：让那些"再飞五分钟"的飞行员不至于饿着回来。
 
@@ -886,10 +1228,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -897,11 +1247,18 @@
 
 ![集装箱储罐 - 圆形（0.313m）](thumbs/C3_RTank_00.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 95 |
-| 质量 | 0.05625t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>95</td></tr>
+<tr><td>质量</td><td>0.05625t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于运输各类货物的货运集装箱。
 
@@ -922,10 +1279,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -933,11 +1298,18 @@
 
 ![集装箱储罐 - 圆形（1.8m）](thumbs/C3_RTank_01.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 405 |
-| 质量 | 0.4375t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>405</td></tr>
+<tr><td>质量</td><td>0.4375t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于运输各类货物的货运集装箱。
 
@@ -958,10 +1330,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -969,11 +1349,18 @@
 
 ![集装箱储罐 - 圆形（3.75m）](thumbs/C3_RTank_02.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 2640 |
-| 质量 | 3.75t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>2640</td></tr>
+<tr><td>质量</td><td>3.75t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于运输各类货物的货运集装箱。
 
@@ -994,10 +1381,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -1005,11 +1400,18 @@
 
 ![集装箱储罐 - 圆形（5.6m）](thumbs/C3_RTank_03.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 8875 |
-| 质量 | 12.5t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>8875</td></tr>
+<tr><td>质量</td><td>12.5t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于运输各类货物的货运集装箱。
 
@@ -1030,10 +1432,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -1041,11 +1451,18 @@
 
 ![集装箱储罐 - 圆形（7.5m）](thumbs/C3_RTank_04.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 20400 |
-| 质量 | 28.75t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>20400</td></tr>
+<tr><td>质量</td><td>28.75t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于运输各类货物的货运集装箱。
 
@@ -1066,10 +1483,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -1077,11 +1502,18 @@
 
 ![集装箱储罐 - 圆形（11m）](thumbs/C3_RTank_06.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 66600 |
-| 质量 | 93.75t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>66600</td></tr>
+<tr><td>质量</td><td>93.75t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于运输各类货物的货运集装箱。
 
@@ -1102,10 +1534,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -1113,11 +1553,18 @@
 
 ![集装箱储罐 - 圆形（15m）](thumbs/C3_RTank_08.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 159750 |
-| 质量 | 225t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>159750</td></tr>
+<tr><td>质量</td><td>225t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于运输各类货物的货运集装箱。
 
@@ -1138,10 +1585,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -1149,11 +1604,18 @@
 
 ![集装箱收纳包](thumbs/StowPakSup.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 95 |
-| 质量 | 0.05625t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>95</td></tr>
+<tr><td>质量</td><td>0.05625t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于运输各类货物的径向收纳包。
 
@@ -1174,10 +1636,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -1185,11 +1655,18 @@
 
 ![集装箱储罐（1.25m）](thumbs/C3_Tank_01.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 345 |
-| 质量 | 0.3125t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>345</td></tr>
+<tr><td>质量</td><td>0.3125t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于运输各类货物的货运集装箱。
 
@@ -1210,10 +1687,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -1221,11 +1706,18 @@
 
 ![集装箱储罐（2.5m）](thumbs/C3_Tank_02.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 1770 |
-| 质量 | 2.5t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>1770</td></tr>
+<tr><td>质量</td><td>2.5t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于运输各类货物的货运集装箱。
 
@@ -1246,10 +1738,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -1257,11 +1757,18 @@
 
 ![集装箱储罐（3.75m）](thumbs/C3_Tank_03.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 5770 |
-| 质量 | 8.125t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>5770</td></tr>
+<tr><td>质量</td><td>8.125t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于运输各类货物的货运集装箱。
 
@@ -1282,10 +1789,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 
@@ -1293,11 +1808,18 @@
 
 ![集装箱储罐（5m）](thumbs/C3_Tank_04.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 14200 |
-| 质量 | 20t |
-| 制造商 | USI-后勤部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>14200</td></tr>
+<tr><td>质量</td><td>20t</td></tr>
+<tr><td>制造商</td><td>USI-后勤部门</td></tr>
+</tbody>
+</table>
 
 **描述**：用于运输各类货物的货运集装箱。
 
@@ -1318,10 +1840,18 @@
 
 **USI 仓库** — 决定本部件里的资源是否对本地设备或整个天体的物流开放。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 行星仓库 | 读数 | 开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。 |
-| 本地仓库 | 读数 | 开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>行星仓库</td><td>读数</td><td>开关，默认关：开启后本仓库的资源可由行星物流在同一天体各基地间自动调拨；需要行星物流设备及具备物流技能的船员。</td></tr>
+<tr><td>本地仓库</td><td>读数</td><td>开关，默认开：允许本船其他设备（如换装工位、现场维修、展开机构）取用这里的资源；关闭后这些本地取用会跳过它。</td></tr>
+</tbody>
+</table>
 
 ---
 

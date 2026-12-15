@@ -12,12 +12,19 @@
 
 ![核反应堆（1.25m）](thumbs/USI_Nuke_125.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 37950 |
-| 质量 | 1.041t |
-| 制造商 | 暗影太空工业（USI） |
-| 可存储 | 富铀(22), 核废料(22) |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>37950</td></tr>
+<tr><td>质量</td><td>1.041t</td></tr>
+<tr><td>制造商</td><td>暗影太空工业（USI）</td></tr>
+<tr><td>可存储</td><td>富铀(22), 核废料(22)</td></tr>
+</tbody>
+</table>
 
 **描述**：用于星际航行、航天器、空间站和地面基地的紧凑型核反应堆。
 
@@ -40,12 +47,19 @@
 
 ![核反应堆（1.25m 短型）](thumbs/USI_Nuke_125_S.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 6600 |
-| 质量 | 0.206t |
-| 制造商 | 暗影太空工业（USI） |
-| 可存储 | 富铀(3), 核废料(3), 电量(500) |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>6600</td></tr>
+<tr><td>质量</td><td>0.206t</td></tr>
+<tr><td>制造商</td><td>暗影太空工业（USI）</td></tr>
+<tr><td>可存储</td><td>富铀(3), 核废料(3), 电量(500)</td></tr>
+</tbody>
+</table>
 
 **描述**：用于星际航行、航天器、空间站和地面基地的紧凑型核反应堆。
 
@@ -68,12 +82,19 @@
 
 ![核反应堆（2.5m）](thumbs/USI_Nuke_250.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 255750 |
-| 质量 | 7.014t |
-| 制造商 | 暗影太空工业（USI） |
-| 可存储 | 富铀(154), 核废料(154) |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>255750</td></tr>
+<tr><td>质量</td><td>7.014t</td></tr>
+<tr><td>制造商</td><td>暗影太空工业（USI）</td></tr>
+<tr><td>可存储</td><td>富铀(154), 核废料(154)</td></tr>
+</tbody>
+</table>
 
 **描述**：用于星际航行、航天器、空间站和地面基地的紧凑型核反应堆。
 
@@ -96,12 +117,19 @@
 
 ![核反应堆（3.75m）](thumbs/USI_Nuke_375.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 742500 |
-| 质量 | 20.363t |
-| 制造商 | 暗影太空工业（USI） |
-| 可存储 | 富铀(450), 核废料(450) |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>742500</td></tr>
+<tr><td>质量</td><td>20.363t</td></tr>
+<tr><td>制造商</td><td>暗影太空工业（USI）</td></tr>
+<tr><td>可存储</td><td>富铀(450), 核废料(450)</td></tr>
+</tbody>
+</table>
 
 **描述**：用于星际航行、航天器、空间站和地面基地的紧凑型核反应堆。
 
@@ -124,12 +152,19 @@
 
 ![核反应堆（0.625m）](thumbs/USI_Nuke_625.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 4950 |
-| 质量 | 0.136t |
-| 制造商 | 暗影太空工业（USI） |
-| 可存储 | 富铀(2), 核废料(2) |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>4950</td></tr>
+<tr><td>质量</td><td>0.136t</td></tr>
+<tr><td>制造商</td><td>暗影太空工业（USI）</td></tr>
+<tr><td>可存储</td><td>富铀(2), 核废料(2)</td></tr>
+</tbody>
+</table>
 
 **描述**：用于星际航行、航天器、空间站和地面基地的紧凑型核反应堆。
 

@@ -12,12 +12,19 @@ Akita 系列是小型越野运输车。
 
 ![Akita 车板](thumbs/Akita_Bed.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 200 |
-| 质量 | 0.1t |
-| 制造商 | USI-载具部门 |
-| 可存储 | 电量(50) |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>200</td></tr>
+<tr><td>质量</td><td>0.1t</td></tr>
+<tr><td>制造商</td><td>USI-载具部门</td></tr>
+<tr><td>可存储</td><td>电量(50)</td></tr>
+</tbody>
+</table>
 
 **描述**：一个给秋田犬(Akita)漫游车使用的可展开平板，可以运送所有你需要的货物。
 
@@ -36,12 +43,19 @@ Akita 可展开平板车板，提供货物安装节点和轮轴节点。
 
 ![Akita 核心舱](thumbs/Akita_Cab.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 200 |
-| 质量 | 0.12t |
-| 制造商 | USI-载具部门 |
-| 可存储 | 电量(50), 单组元推进剂(40) |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>200</td></tr>
+<tr><td>质量</td><td>0.12t</td></tr>
+<tr><td>制造商</td><td>USI-载具部门</td></tr>
+<tr><td>可存储</td><td>电量(50), 单组元推进剂(40)</td></tr>
+</tbody>
+</table>
 
 **描述**：秋田犬(Akita)核心舱带有各种连接点，可以连接车轮、货物架和乘员舱。它也带有照明设备、集成单组元燃料发电机和地面固定模块。
 
@@ -64,12 +78,19 @@ Akita 漫游车的核心连接件，汇总车轮、货架和座椅。
 
 ![Akita 控制座椅](thumbs/Akita_Seat.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 200 |
-| 质量 | 0.07t |
-| 乘员容量 | 1 |
-| 制造商 | USI-载具部门 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>200</td></tr>
+<tr><td>质量</td><td>0.07t</td></tr>
+<tr><td>乘员容量</td><td>1</td></tr>
+<tr><td>制造商</td><td>USI-载具部门</td></tr>
+</tbody>
+</table>
 
 **描述**：一个给秋田犬(Akita)漫游车使用的外部控制座椅，也适合用于载人建筑设备。
 
@@ -90,12 +111,19 @@ Akita 外部控制座椅，可坐 1 名乘员。
 
 ![Akita 车轮](thumbs/Akita_Wheel.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 200 |
-| 质量 | 0.05t |
-| 制造商 | USI-载具部门 |
-| 可存储 | 电量 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>200</td></tr>
+<tr><td>质量</td><td>0.05t</td></tr>
+<tr><td>制造商</td><td>USI-载具部门</td></tr>
+<tr><td>可存储</td><td>电量</td></tr>
+</tbody>
+</table>
 
 **描述**：给秋田犬(Akita)使用的小型电动车轮。
 

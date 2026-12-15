@@ -12,13 +12,20 @@ Duna 系列是中型模块，用 Ranger 模块增强。
 
 ![MKS-'杜纳'农业模块](thumbs/Duna_Agriculture.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 5000 |
-| 质量 | 0.663t |
-| 乘员容量 | 2 |
-| 制造商 | USI-殖民部门 |
-| 可存储 | 电量(1000), 机械(100), 可回收废料(100), 有机物(100) |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>5000</td></tr>
+<tr><td>质量</td><td>0.663t</td></tr>
+<tr><td>乘员容量</td><td>2</td></tr>
+<tr><td>制造商</td><td>USI-殖民部门</td></tr>
+<tr><td>可存储</td><td>电量(1000), 机械(100), 可回收废料(100), 有机物(100)</td></tr>
+</tbody>
+</table>
 
 **描述**：这个模块为您的殖民地带来了更先进的农业技术。虽然它自身的空间有限，但它可以利用其他更具拓展性的模块，通过各种农业途径来帮助您补充物资。
 
@@ -41,45 +48,93 @@ Duna 系列是中型模块，用 Ranger 模块增强。
 
 **电力耦合器** — 着陆或溅落后，从附近的电力分配器接收电力。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 电力耦合器 | 读数 | 飞行中只读状态：未着陆也未溅落时提示 Not landed!；在地面则显示范围内可接入的电力分配器数量，没有就提示范围内无分配器。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>电力耦合器</td><td>读数</td><td>飞行中只读状态：未着陆也未溅落时提示 Not landed!；在地面则显示范围内可接入的电力分配器数量，没有就提示范围内无分配器。</td></tr>
+</tbody>
+</table>
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 地面系绳 | 按钮 | 需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+</tbody>
+</table>
 
 **MKS 模块** — 殖民地生产核心：统计船员与殖民地加成，为转换器提效。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 效率调节 | 读数 | 飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>效率调节</td><td>读数</td><td>飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
+</tbody>
+</table>
 
 **可换装工位** — 让工位在多种转换器配方间切换，同一舱室可改用不同生产方案。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 配方： | 读数 | 显示当前实际安装的配方名，不是正在预览的目标配方；舱室停用、只有单一配方或设为固定配置时不显示。 |
-| B1：安装 [无] | 按钮 | 把预览中的配方正式装入工位并替换旧配方，会消耗材料；它不是卸载或清空。编辑器里直接安装，飞行中按设置需有修理技能的工程师在场且材料足够，否则不生效。 |
-| B1：下一个配置 | 按钮 | 把预览光标移到下一个未安装的配方（循环），只改变显示与安装按钮上的目标，不会立即更换生产；至少有两个可换配方时才可用。 |
-| B1：上一个配置 | 按钮 | 把预览光标移到上一个未安装的配方（循环），不消耗材料也不立即切换生产；至少有两个可换配方时才可用。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>配方：</td><td>读数</td><td>显示当前实际安装的配方名，不是正在预览的目标配方；舱室停用、只有单一配方或设为固定配置时不显示。</td></tr>
+<tr><td>B1：安装 [无]</td><td>按钮</td><td>把预览中的配方正式装入工位并替换旧配方，会消耗材料；它不是卸载或清空。编辑器里直接安装，飞行中按设置需有修理技能的工程师在场且材料足够，否则不生效。</td></tr>
+<tr><td>B1：下一个配置</td><td>按钮</td><td>把预览光标移到下一个未安装的配方（循环），只改变显示与安装按钮上的目标，不会立即更换生产；至少有两个可换配方时才可用。</td></tr>
+<tr><td>B1：上一个配置</td><td>按钮</td><td>把预览光标移到上一个未安装的配方（循环），不消耗材料也不立即切换生产；至少有两个可换配方时才可用。</td></tr>
+</tbody>
+</table>
 
 **USI 动画** — 可展开部件：播放展开或收回动画，并联动启停设备与乘员容量。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 已展开 | 读数 | 只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。 |
-| 展开 | 按钮 | 消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。 |
-| 收回 | 按钮 | 播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>已展开</td><td>读数</td><td>只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
+<tr><td>展开</td><td>按钮</td><td>消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
+<tr><td>收回</td><td>按钮</td><td>播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
+</tbody>
+</table>
 
 **重量分配器** — 把直接挂接、无子件的可分配货物重心移到分配器处，只平衡重心。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 关闭重量转移 | 按钮 | 点击关闭重量转移，并把上述货物重心复位到各自默认位置；总质量与资源量不变，也不会固定飞船。仅启用状态时显示。 |
-| 启用重量转移 | 按钮 | 把每个直接挂接、无子件且可分配重量的货物重心移到本分配器所在位置；只改重心，不改总质量，也不是地面锁定。飞行与编辑器都能切换。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>关闭重量转移</td><td>按钮</td><td>点击关闭重量转移，并把上述货物重心复位到各自默认位置；总质量与资源量不变，也不会固定飞船。仅启用状态时显示。</td></tr>
+<tr><td>启用重量转移</td><td>按钮</td><td>把每个直接挂接、无子件且可分配重量的货物重心移到本分配器所在位置；只改重心，不改总质量，也不是地面锁定。飞行与编辑器都能切换。</td></tr>
+</tbody>
+</table>
 
 > 动作组（用于自定义动作组绑定，不是右键菜单）：地面系绳：关闭地面系绳、启用地面系绳、切换地面系绳；USI 动画：Deploy Module、Retract Module、Toggle Module
 
@@ -89,13 +144,20 @@ Duna 系列是中型模块，用 Ranger 模块增强。
 
 ![MKS-'杜纳'坎巴拉太空家园](thumbs/Duna_Kerbitat.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 5000 |
-| 质量 | 4.45t |
-| 乘员容量 | 2 |
-| 制造商 | USI-殖民部门 |
-| 可存储 | 电量(1000) |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>5000</td></tr>
+<tr><td>质量</td><td>4.45t</td></tr>
+<tr><td>乘员容量</td><td>2</td></tr>
+<tr><td>制造商</td><td>USI-殖民部门</td></tr>
+<tr><td>可存储</td><td>电量(1000)</td></tr>
+</tbody>
+</table>
 
 **描述**：坎巴拉太空家园为您带来家一般的舒适体验，而且我们保证，与竞争对手相比，其爆炸性减压的可能性至少降低了30%。它可以设置为生命维持资源回收器（独立式或行星水过滤系统），或者作为您的坎巴拉人的共享生活空间。
 
@@ -116,36 +178,76 @@ Duna 系列是中型模块，用 Ranger 模块增强。
 
 **电力耦合器** — 着陆或溅落后，从附近的电力分配器接收电力。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 电力耦合器 | 读数 | 飞行中只读状态：未着陆也未溅落时提示 Not landed!；在地面则显示范围内可接入的电力分配器数量，没有就提示范围内无分配器。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>电力耦合器</td><td>读数</td><td>飞行中只读状态：未着陆也未溅落时提示 Not landed!；在地面则显示范围内可接入的电力分配器数量，没有就提示范围内无分配器。</td></tr>
+</tbody>
+</table>
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 地面系绳 | 按钮 | 需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+</tbody>
+</table>
 
 **MKS 模块** — 殖民地生产核心：统计船员与殖民地加成，为转换器提效。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 效率调节 | 读数 | 飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>效率调节</td><td>读数</td><td>飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
+</tbody>
+</table>
 
 **USI 动画** — 可展开部件：播放展开或收回动画，并联动启停设备与乘员容量。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 已展开 | 读数 | 只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。 |
-| 展开 | 按钮 | 消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。 |
-| 收回 | 按钮 | 播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>已展开</td><td>读数</td><td>只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
+<tr><td>展开</td><td>按钮</td><td>消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
+<tr><td>收回</td><td>按钮</td><td>播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
+</tbody>
+</table>
 
 **重量分配器** — 把直接挂接、无子件的可分配货物重心移到分配器处，只平衡重心。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 关闭重量转移 | 按钮 | 点击关闭重量转移，并把上述货物重心复位到各自默认位置；总质量与资源量不变，也不会固定飞船。仅启用状态时显示。 |
-| 启用重量转移 | 按钮 | 把每个直接挂接、无子件且可分配重量的货物重心移到本分配器所在位置；只改重心，不改总质量，也不是地面锁定。飞行与编辑器都能切换。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>关闭重量转移</td><td>按钮</td><td>点击关闭重量转移，并把上述货物重心复位到各自默认位置；总质量与资源量不变，也不会固定飞船。仅启用状态时显示。</td></tr>
+<tr><td>启用重量转移</td><td>按钮</td><td>把每个直接挂接、无子件且可分配重量的货物重心移到本分配器所在位置；只改重心，不改总质量，也不是地面锁定。飞行与编辑器都能切换。</td></tr>
+</tbody>
+</table>
 
 > 动作组（用于自定义动作组绑定，不是右键菜单）：地面系绳：关闭地面系绳、启用地面系绳、切换地面系绳；USI 动画：Deploy Module、Retract Module、Toggle Module
 
@@ -155,13 +257,20 @@ Duna 系列是中型模块，用 Ranger 模块增强。
 
 ![MKS-'杜纳'殖民模块](thumbs/Duna_Kolonist.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 3500 |
-| 质量 | 2t |
-| 乘员容量 | 1 |
-| 制造商 | USI-殖民部门 |
-| 可存储 | 电量(1000) |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>3500</td></tr>
+<tr><td>质量</td><td>2t</td></tr>
+<tr><td>乘员容量</td><td>1</td></tr>
+<tr><td>制造商</td><td>USI-殖民部门</td></tr>
+<tr><td>可存储</td><td>电量(1000)</td></tr>
+</tbody>
+</table>
 
 **描述**：这个先进的殖民模块专为长期定居设计，提供了充足的空间和生活设施以供长期居住。可支持一名坎巴拉人生活。
 
@@ -182,36 +291,76 @@ Duna 系列是中型模块，用 Ranger 模块增强。
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 地面系绳 | 按钮 | 需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+</tbody>
+</table>
 
 **电力耦合器** — 着陆或溅落后，从附近的电力分配器接收电力。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 电力耦合器 | 读数 | 飞行中只读状态：未着陆也未溅落时提示 Not landed!；在地面则显示范围内可接入的电力分配器数量，没有就提示范围内无分配器。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>电力耦合器</td><td>读数</td><td>飞行中只读状态：未着陆也未溅落时提示 Not landed!；在地面则显示范围内可接入的电力分配器数量，没有就提示范围内无分配器。</td></tr>
+</tbody>
+</table>
 
 **MKS 模块** — 殖民地生产核心：统计船员与殖民地加成，为转换器提效。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 效率调节 | 读数 | 飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>效率调节</td><td>读数</td><td>飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
+</tbody>
+</table>
 
 **USI 动画** — 可展开部件：播放展开或收回动画，并联动启停设备与乘员容量。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 已展开 | 读数 | 只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。 |
-| 展开 | 按钮 | 消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。 |
-| 收回 | 按钮 | 播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>已展开</td><td>读数</td><td>只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
+<tr><td>展开</td><td>按钮</td><td>消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
+<tr><td>收回</td><td>按钮</td><td>播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
+</tbody>
+</table>
 
 **重量分配器** — 把直接挂接、无子件的可分配货物重心移到分配器处，只平衡重心。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 关闭重量转移 | 按钮 | 点击关闭重量转移，并把上述货物重心复位到各自默认位置；总质量与资源量不变，也不会固定飞船。仅启用状态时显示。 |
-| 启用重量转移 | 按钮 | 把每个直接挂接、无子件且可分配重量的货物重心移到本分配器所在位置；只改重心，不改总质量，也不是地面锁定。飞行与编辑器都能切换。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>关闭重量转移</td><td>按钮</td><td>点击关闭重量转移，并把上述货物重心复位到各自默认位置；总质量与资源量不变，也不会固定飞船。仅启用状态时显示。</td></tr>
+<tr><td>启用重量转移</td><td>按钮</td><td>把每个直接挂接、无子件且可分配重量的货物重心移到本分配器所在位置；只改重心，不改总质量，也不是地面锁定。飞行与编辑器都能切换。</td></tr>
+</tbody>
+</table>
 
 > 动作组（用于自定义动作组绑定，不是右键菜单）：地面系绳：关闭地面系绳、启用地面系绳、切换地面系绳；USI 动画：Deploy Module、Retract Module、Toggle Module
 
@@ -221,13 +370,20 @@ Duna 系列是中型模块，用 Ranger 模块增强。
 
 ![MKS-'杜纳'物资补给中心](thumbs/Duna_LogCenter.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 5000 |
-| 质量 | 2.2t |
-| 乘员容量 | 2 |
-| 制造商 | USI-殖民部门 |
-| 可存储 | 电量(1000), TransportCredits(100000) |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>5000</td></tr>
+<tr><td>质量</td><td>2.2t</td></tr>
+<tr><td>乘员容量</td><td>2</td></tr>
+<tr><td>制造商</td><td>USI-殖民部门</td></tr>
+<tr><td>可存储</td><td>电量(1000), TransportCredits(100000)</td></tr>
+</tbody>
+</table>
 
 **描述**：物资补给中心使飞船（以及直接连接在其上的物资仓库）能够参与行星物资调配，从行星库存中取用或储存物资。
 
@@ -251,43 +407,91 @@ Duna 系列是中型模块，用 Ranger 模块增强。
 
 **电力耦合器** — 着陆或溅落后，从附近的电力分配器接收电力。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 电力耦合器 | 读数 | 飞行中只读状态：未着陆也未溅落时提示 Not landed!；在地面则显示范围内可接入的电力分配器数量，没有就提示范围内无分配器。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>电力耦合器</td><td>读数</td><td>飞行中只读状态：未着陆也未溅落时提示 Not landed!；在地面则显示范围内可接入的电力分配器数量，没有就提示范围内无分配器。</td></tr>
+</tbody>
+</table>
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 地面系绳 | 按钮 | 需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+</tbody>
+</table>
 
 **轨道物流** — 在同一天体的在轨与地面飞船间转运资源，消耗运输积分。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 可用传输积分 | 读数 | 只读数值，每秒刷新一次：显示本飞船当前可用作轨道物流运费的传输积分，每次转运会消耗它。 |
-| 轨道物流 | 按钮 | 打开轨道物流窗口：可选同一天体上装有该模块且处于着陆、溅落、待发射或入轨状态的飞船，安排资源转运并支付积分。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>可用传输积分</td><td>读数</td><td>只读数值，每秒刷新一次：显示本飞船当前可用作轨道物流运费的传输积分，每次转运会消耗它。</td></tr>
+<tr><td>轨道物流</td><td>按钮</td><td>打开轨道物流窗口：可选同一天体上装有该模块且处于着陆、溅落、待发射或入轨状态的飞船，安排资源转运并支付积分。</td></tr>
+</tbody>
+</table>
 
 **MKS 模块** — 殖民地生产核心：统计船员与殖民地加成，为转换器提效。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 效率调节 | 读数 | 飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>效率调节</td><td>读数</td><td>飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
+</tbody>
+</table>
 
 **USI 动画** — 可展开部件：播放展开或收回动画，并联动启停设备与乘员容量。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 已展开 | 读数 | 只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。 |
-| 展开 | 按钮 | 消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。 |
-| 收回 | 按钮 | 播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>已展开</td><td>读数</td><td>只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
+<tr><td>展开</td><td>按钮</td><td>消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
+<tr><td>收回</td><td>按钮</td><td>播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
+</tbody>
+</table>
 
 **重量分配器** — 把直接挂接、无子件的可分配货物重心移到分配器处，只平衡重心。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 关闭重量转移 | 按钮 | 点击关闭重量转移，并把上述货物重心复位到各自默认位置；总质量与资源量不变，也不会固定飞船。仅启用状态时显示。 |
-| 启用重量转移 | 按钮 | 把每个直接挂接、无子件且可分配重量的货物重心移到本分配器所在位置；只改重心，不改总质量，也不是地面锁定。飞行与编辑器都能切换。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>关闭重量转移</td><td>按钮</td><td>点击关闭重量转移，并把上述货物重心复位到各自默认位置；总质量与资源量不变，也不会固定飞船。仅启用状态时显示。</td></tr>
+<tr><td>启用重量转移</td><td>按钮</td><td>把每个直接挂接、无子件且可分配重量的货物重心移到本分配器所在位置；只改重心，不改总质量，也不是地面锁定。飞行与编辑器都能切换。</td></tr>
+</tbody>
+</table>
 
 > 动作组（用于自定义动作组绑定，不是右键菜单）：地面系绳：关闭地面系绳、启用地面系绳、切换地面系绳；USI 动画：Deploy Module、Retract Module、Toggle Module
 
@@ -297,13 +501,20 @@ Duna 系列是中型模块，用 Ranger 模块增强。
 
 ![MKS-'杜纳'医疗舱](thumbs/Duna_MedBay.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 3500 |
-| 质量 | 2.5t |
-| 乘员容量 | 2 |
-| 制造商 | USI-殖民部门 |
-| 可存储 | 电量(1000) |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>3500</td></tr>
+<tr><td>质量</td><td>2.5t</td></tr>
+<tr><td>乘员容量</td><td>2</td></tr>
+<tr><td>制造商</td><td>USI-殖民部门</td></tr>
+<tr><td>可存储</td><td>电量(1000)</td></tr>
+</tbody>
+</table>
 
 **描述**：当您的坎巴拉人遭遇不幸，或是思乡情切时，只需将他们送入医疗舱，您船上的科学家就能帮助他们重拾快乐与健康。此功能仅对舱内的坎巴拉人有效，且会消耗殖民地物资。该医疗舱可容纳2名坎巴拉人接受治疗。
 
@@ -324,36 +535,76 @@ Duna 系列是中型模块，用 Ranger 模块增强。
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 地面系绳 | 按钮 | 需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+</tbody>
+</table>
 
 **电力耦合器** — 着陆或溅落后，从附近的电力分配器接收电力。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 电力耦合器 | 读数 | 飞行中只读状态：未着陆也未溅落时提示 Not landed!；在地面则显示范围内可接入的电力分配器数量，没有就提示范围内无分配器。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>电力耦合器</td><td>读数</td><td>飞行中只读状态：未着陆也未溅落时提示 Not landed!；在地面则显示范围内可接入的电力分配器数量，没有就提示范围内无分配器。</td></tr>
+</tbody>
+</table>
 
 **MKS 模块** — 殖民地生产核心：统计船员与殖民地加成，为转换器提效。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 效率调节 | 读数 | 飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>效率调节</td><td>读数</td><td>飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
+</tbody>
+</table>
 
 **USI 动画** — 可展开部件：播放展开或收回动画，并联动启停设备与乘员容量。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 已展开 | 读数 | 只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。 |
-| 展开 | 按钮 | 消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。 |
-| 收回 | 按钮 | 播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>已展开</td><td>读数</td><td>只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
+<tr><td>展开</td><td>按钮</td><td>消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
+<tr><td>收回</td><td>按钮</td><td>播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
+</tbody>
+</table>
 
 **重量分配器** — 把直接挂接、无子件的可分配货物重心移到分配器处，只平衡重心。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 关闭重量转移 | 按钮 | 点击关闭重量转移，并把上述货物重心复位到各自默认位置；总质量与资源量不变，也不会固定飞船。仅启用状态时显示。 |
-| 启用重量转移 | 按钮 | 把每个直接挂接、无子件且可分配重量的货物重心移到本分配器所在位置；只改重心，不改总质量，也不是地面锁定。飞行与编辑器都能切换。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>关闭重量转移</td><td>按钮</td><td>点击关闭重量转移，并把上述货物重心复位到各自默认位置；总质量与资源量不变，也不会固定飞船。仅启用状态时显示。</td></tr>
+<tr><td>启用重量转移</td><td>按钮</td><td>把每个直接挂接、无子件且可分配重量的货物重心移到本分配器所在位置；只改重心，不改总质量，也不是地面锁定。飞行与编辑器都能切换。</td></tr>
+</tbody>
+</table>
 
 > 动作组（用于自定义动作组绑定，不是右键菜单）：地面系绳：关闭地面系绳、启用地面系绳、切换地面系绳；USI 动画：Deploy Module、Retract Module、Toggle Module
 
@@ -363,13 +614,20 @@ Duna 系列是中型模块，用 Ranger 模块增强。
 
 ![MKS-'杜纳'能源调配模块](thumbs/Duna_PDU.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 10000 |
-| 质量 | 4.325t |
-| 乘员容量 | 2 |
-| 制造商 | USI-殖民部门 |
-| 可存储 | 电量(15000), 富铀(10), 核废料(10) |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>10000</td></tr>
+<tr><td>质量</td><td>4.325t</td></tr>
+<tr><td>乘员容量</td><td>2</td></tr>
+<tr><td>制造商</td><td>USI-殖民部门</td></tr>
+<tr><td>可存储</td><td>电量(15000), 富铀(10), 核废料(10)</td></tr>
+</tbody>
+</table>
 
 **描述**：该模块配备有远程电力分配系统，包括大容量蓄电池组和小型核电站。但不包含散热器。
 
@@ -392,42 +650,90 @@ Duna 系列是中型模块，用 Ranger 模块增强。
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 地面系绳 | 按钮 | 需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+</tbody>
+</table>
 
 **电力耦合器** — 着陆或溅落后，从附近的电力分配器接收电力。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 电力耦合器 | 读数 | 飞行中只读状态：未着陆也未溅落时提示 Not landed!；在地面则显示范围内可接入的电力分配器数量，没有就提示范围内无分配器。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>电力耦合器</td><td>读数</td><td>飞行中只读状态：未着陆也未溅落时提示 Not landed!；在地面则显示范围内可接入的电力分配器数量，没有就提示范围内无分配器。</td></tr>
+</tbody>
+</table>
 
 **电力分配器** — 由工程师看管，把电力分配给范围内已着陆的电力耦合器。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| PDU 范围 | 读数 | 飞行中只读显示本分配器的有效供电范围：有合格工程师时显示实际米数（默认 2000m），缺工程师则提示无工程师并停止分配。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>PDU 范围</td><td>读数</td><td>飞行中只读显示本分配器的有效供电范围：有合格工程师时显示实际米数（默认 2000m），缺工程师则提示无工程师并停止分配。</td></tr>
+</tbody>
+</table>
 
 **MKS 模块** — 殖民地生产核心：统计船员与殖民地加成，为转换器提效。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 效率调节 | 读数 | 飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>效率调节</td><td>读数</td><td>飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
+</tbody>
+</table>
 
 **USI 动画** — 可展开部件：播放展开或收回动画，并联动启停设备与乘员容量。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 已展开 | 读数 | 只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。 |
-| 展开 | 按钮 | 消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。 |
-| 收回 | 按钮 | 播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>已展开</td><td>读数</td><td>只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
+<tr><td>展开</td><td>按钮</td><td>消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
+<tr><td>收回</td><td>按钮</td><td>播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
+</tbody>
+</table>
 
 **重量分配器** — 把直接挂接、无子件的可分配货物重心移到分配器处，只平衡重心。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 关闭重量转移 | 按钮 | 点击关闭重量转移，并把上述货物重心复位到各自默认位置；总质量与资源量不变，也不会固定飞船。仅启用状态时显示。 |
-| 启用重量转移 | 按钮 | 把每个直接挂接、无子件且可分配重量的货物重心移到本分配器所在位置；只改重心，不改总质量，也不是地面锁定。飞行与编辑器都能切换。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>关闭重量转移</td><td>按钮</td><td>点击关闭重量转移，并把上述货物重心复位到各自默认位置；总质量与资源量不变，也不会固定飞船。仅启用状态时显示。</td></tr>
+<tr><td>启用重量转移</td><td>按钮</td><td>把每个直接挂接、无子件且可分配重量的货物重心移到本分配器所在位置；只改重心，不改总质量，也不是地面锁定。飞行与编辑器都能切换。</td></tr>
+</tbody>
+</table>
 
 > 动作组（用于自定义动作组绑定，不是右键菜单）：地面系绳：关闭地面系绳、启用地面系绳、切换地面系绳；USI 动画：Deploy Module、Retract Module、Toggle Module
 
@@ -437,13 +743,20 @@ Duna 系列是中型模块，用 Ranger 模块增强。
 
 ![MKS-'杜纳'先遣模块](thumbs/Duna_Pioneer.png)
 
-| 项 | 值 |
-|---|---|
-| 成本 | 5000 |
-| 质量 | 0.8t |
-| 乘员容量 | 2 |
-| 制造商 | USI-殖民部门 |
-| 可存储 | 电量(1000), 机械(400), 可回收废料(400) |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:20%;" />
+<col style="width:80%;" />
+</colgroup>
+<thead><tr><th align="left">项</th><th align="left">值</th></tr></thead>
+<tbody>
+<tr><td>成本</td><td>5000</td></tr>
+<tr><td>质量</td><td>0.8t</td></tr>
+<tr><td>乘员容量</td><td>2</td></tr>
+<tr><td>制造商</td><td>USI-殖民部门</td></tr>
+<tr><td>可存储</td><td>电量(1000), 机械(400), 可回收废料(400)</td></tr>
+</tbody>
+</table>
 
 **描述**：作为长期殖民地的首批组建模块之一，先遣模块具备本地物资补给能力、基础训练设施、生命维持资源回收设施、KerbNet 接入功能，以及用于外星建造的勘测站功能。
 
@@ -465,54 +778,118 @@ Duna 系列是中型模块，用 Ranger 模块增强。
 
 **电力耦合器** — 着陆或溅落后，从附近的电力分配器接收电力。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 电力耦合器 | 读数 | 飞行中只读状态：未着陆也未溅落时提示 Not landed!；在地面则显示范围内可接入的电力分配器数量，没有就提示范围内无分配器。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>电力耦合器</td><td>读数</td><td>飞行中只读状态：未着陆也未溅落时提示 Not landed!；在地面则显示范围内可接入的电力分配器数量，没有就提示范围内无分配器。</td></tr>
+</tbody>
+</table>
 
 **建造工头** — 召集附近乘员与建造助手，提高 EVA 建造可承载的质量上限。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 启用建造系统 | 按钮 | 需 EVA 点击（1000m 内）：按附近乘员数和建造助手点数提高 EVA 建造的重量上限（每点×25）；本舱无工程师则点数减半，并显示当前天体下的限重。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>启用建造系统</td><td>按钮</td><td>需 EVA 点击（1000m 内）：按附近乘员数和建造助手点数提高 EVA 建造的重量上限（每点×25）；本舱无工程师则点数减半，并显示当前天体下的限重。</td></tr>
+</tbody>
+</table>
 
 **殖民地奖励** — 一次性收取当前天体各殖民地已累积的科研、资金和声望。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 查看殖民地奖励 | 按钮 | 飞行中点击：把当前天体各殖民地累积的科研点、资金和声望发放到账户并清零这些累计值；单项不超过 1 的暂不发，可反复领取新奖励。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>查看殖民地奖励</td><td>按钮</td><td>飞行中点击：把当前天体各殖民地累积的科研点、资金和声望发放到账户并清零这些累计值；单项不超过 1 的暂不发，可反复领取新奖励。</td></tr>
+</tbody>
+</table>
 
 **资源勘测器** — 在非家园天体表面生成可开采的资源矿脉，有数量上限。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 扫描资源矿脉 | 按钮 | 在当前位置附近随机生成一处可开采矿脉，有数量上限（默认 5）。带可展开动画的型号须先展开；家园天体默认不生成，部分型号还有扫描高度限制。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>扫描资源矿脉</td><td>按钮</td><td>在当前位置附近随机生成一处可开采矿脉，有数量上限（默认 5）。带可展开动画的型号须先展开；家园天体默认不生成，部分型号还有扫描高度限制。</td></tr>
+</tbody>
+</table>
 
 **地面系绳** — 出舱开启后把已着陆的整船固定在地面，避免滑动和被推动。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 地面系绳 | 按钮 | 需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>地面系绳</td><td>按钮</td><td>需 EVA 在 3m 内点击切换，并同步全船同类模块。仅飞船着陆时生效：持续把接触设为永久并逐部件清零刚体速度和角速度；空中切换只提示，不锁定。</td></tr>
+</tbody>
+</table>
 
 **MKS 模块** — 殖民地生产核心：统计船员与殖民地加成，为转换器提效。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 效率调节 | 读数 | 飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>效率调节</td><td>读数</td><td>飞行中的 0–1 滑块（步进 0.1，默认 1）：设定本模块的效率系数，与殖民地、效率部件等加成相乘，作用于本部件转换器的效率。</td></tr>
+</tbody>
+</table>
 
 **USI 动画** — 可展开部件：播放展开或收回动画，并联动启停设备与乘员容量。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 已展开 | 读数 | 只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。 |
-| 展开 | 按钮 | 消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。 |
-| 收回 | 按钮 | 播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>已展开</td><td>读数</td><td>只读显示部署材料已付清的进度百分比，不代表是否已展开。只有材料不足、只付了一部分时才出现；付满后归零并隐藏。</td></tr>
+<tr><td>展开</td><td>按钮</td><td>消耗材料后播放展开动画，启用随动设备、控制面，或扩增乘员和资源容量；材料不足会先付一部分并记进度。带成本的展开需 EVA 在 10m 内点，编辑器免料。</td></tr>
+<tr><td>收回</td><td>按钮</td><td>播放反向动画，停用随动设备并关闭控制面；充气型舱内有乘员时不能收回，成功收回会撤销扩增的乘员与资源容量，已付材料不退。</td></tr>
+</tbody>
+</table>
 
 **重量分配器** — 把直接挂接、无子件的可分配货物重心移到分配器处，只平衡重心。
 
-| 项目 | 类型 | 作用 |
-|---|---|---|
-| 关闭重量转移 | 按钮 | 点击关闭重量转移，并把上述货物重心复位到各自默认位置；总质量与资源量不变，也不会固定飞船。仅启用状态时显示。 |
-| 启用重量转移 | 按钮 | 把每个直接挂接、无子件且可分配重量的货物重心移到本分配器所在位置；只改重心，不改总质量，也不是地面锁定。飞行与编辑器都能切换。 |
+<table width="100%" style="width:100%;">
+<colgroup>
+<col style="width:27%;" />
+<col style="width:8%;" />
+<col style="width:65%;" />
+</colgroup>
+<thead><tr><th align="left">项目</th><th align="left">类型</th><th align="left">作用</th></tr></thead>
+<tbody>
+<tr><td>关闭重量转移</td><td>按钮</td><td>点击关闭重量转移，并把上述货物重心复位到各自默认位置；总质量与资源量不变，也不会固定飞船。仅启用状态时显示。</td></tr>
+<tr><td>启用重量转移</td><td>按钮</td><td>把每个直接挂接、无子件且可分配重量的货物重心移到本分配器所在位置；只改重心，不改总质量，也不是地面锁定。飞行与编辑器都能切换。</td></tr>
+</tbody>
+</table>
 
 > 动作组（用于自定义动作组绑定，不是右键菜单）：地面系绳：关闭地面系绳、启用地面系绳、切换地面系绳；USI 动画：Deploy Module、Retract Module、Toggle Module
 
