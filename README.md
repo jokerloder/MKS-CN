@@ -24,16 +24,53 @@ MKS 系列模组（Modular Kolonization System 及其配套的 USI Tools、Konst
 
 ## 覆盖范围
 
-| 程序集 | 硬编码 UI 句 | 已改造 | 状态 |
-|---|---|---|---|
-| `USITools.dll` | 136 | 部分 | 字典函数 `GetZH_CN` 已重建，3 处资源名已接入；其余待改 |
-| `Konstruction.dll` | 67 | 0 / 33（旧版直译） | 源码工程已就位，待改为 `#LOC` 方式 |
-| `USILifeSupport.dll` | 93 | 0 | 未开始 |
-| `KolonyTools.dll`（MKS） | 122 | 0 | 未开始 |
-| `USI_WOLF.dll` | 61 | 0 | 未开始（上游已有 119 个 `#LOC` 键） |
-| `USIToolsUI.dll` / `KonstructionUI.dll` / `WOLFUI.dll` | 4 | 0 | 未开始 |
+### 程序集改造
 
-> 数据来源见 `analysis/USI_硬编码总量.md`。
+四套程序集的硬编码界面文本已全部改为 KSP 本地化接口（`#LOC`），源码中引用键数与词典定义数如下：
+
+| 程序集 | 硬编码 UI 句（原始统计） | 源码 `#LOC` 引用键 | 状态 |
+|---|---:|---:|---|
+| `USITools.dll` | 136 | 200 | 已完成 |
+| `Konstruction.dll` | 67 | 119 | 已完成 |
+| `USILifeSupport.dll` | 93 | 102 | 已完成 |
+| `KolonyTools.dll`（MKS） | 122 | 96 | 已完成 |
+| `USI_WOLF.dll` | 61 | — | 按决定不汉化 |
+| `USIToolsUI.dll` / `KonstructionUI.dll` / `WOLFUI.dll` | 4 | — | 不涉及 |
+
+### 词典
+
+共 11 份 `zh-cn.cfg`，合计 **1448 条**键值：
+
+| 词典位置 | 键数 |
+|---|---:|
+| `000_USITools/Localization/zh-cn.cfg` | 168 |
+| `UmbraSpaceIndustries/MKS/Localization/zh-cn.cfg` | 656 |
+| `UmbraSpaceIndustries/Konstruction/Localization/zh-cn.cfg` | 252 |
+| `UmbraSpaceIndustries/LifeSupport/Localization/zh-cn.cfg` | 140 |
+| `UmbraSpaceIndustries/Kontainers/Localization/zh-cn.cfg` | 81 |
+| `UmbraSpaceIndustries/WOLF/Localization/zh-cn.cfg` | 53 |
+| `UmbraSpaceIndustries/Karibou/Localization/zh-cn.cfg` | 36 |
+| `UmbraSpaceIndustries/Konstruction/Localization/Konstructor/zh-cn.cfg` | 33 |
+| `UmbraSpaceIndustries/ReactorPack/Localization/zh-cn.cfg` | 11 |
+| `UmbraSpaceIndustries/Akita/Localization/zh-cn.cfg` | 9 |
+| `UmbraSpaceIndustries/Konstruction/Localization/ResourceTransfers/zh-cn.cfg` | 9 |
+
+### 部件配置
+
+207 个部件 cfg 的 `title` / `description` / `manufacturer` 改为指向 `#LOC` 键：
+
+| 模块 | 部件数 | 模块 | 部件数 |
+|---|---:|---|---:|
+| MKS | 92 | Kontainers | 38 |
+| Konstruction | 24 | Karibou | 18 |
+| LifeSupport | 18 | WOLF | 8 |
+| ReactorPack | 5 | Akita | 4 |
+
+### Wiki
+
+6 篇机制文档、2 篇附录、1 篇快速入门、12 篇部件手册，覆盖 **301 个部件章节**，全部章节配有 256×256 渲染缩略图。在线浏览：https://github.com/jokerloder/MKS-CN/wiki
+
+> 原始硬编码统计见 `analysis/USI_硬编码总量.md`；逐文件改动见 `docs/改动清单.md`。
 
 ---
 
