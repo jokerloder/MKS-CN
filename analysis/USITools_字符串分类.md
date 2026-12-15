@@ -1,0 +1,307 @@
+# USITools 字符串分类
+
+- 玩家可见（待汉化）: **50** 条
+- 开发者/日志（跳过）: **108** 条
+- 未归属（需再看）: **151** 条
+
+## 一、玩家可见（待汉化）
+
+- `FloaterModule.cs:185`  More Buoyancy
+- `FloaterModule.cs:190`  Less Buoyancy
+- `ModuleAnimationExtended.cs:15`  Increase Clamp
+- `ModuleAnimationExtended.cs:24`  Decrease Clamp
+- `ModuleHeatPump.cs:15`  Heat Pumps must be landed to use geothermal wells!
+- `USIAnimation.cs:71`  Deploy Module
+- `USIAnimation.cs:78`  Retract Module
+- `USIAnimation.cs:85`  Toggle Module
+- `USIAnimation.cs:663`  {0} {1}\n
+- `USI_Balloon.cs:63`  Expand Gas (float up)
+- `USI_Balloon.cs:69`  Compress Gas (float down)
+- `USI_Balloon.cs:75`  Finer Control
+- `USI_Balloon.cs:81`  Broader Control
+- `Converters\AbstractSwapOption.cs:91`  <color=#99FF00>Inputs:</color>
+- `Converters\AbstractSwapOption.cs:109`  <color=#99FF00>Outputs:</color>
+- `Converters\AbstractSwapOption.cs:127`  <color=#99FF00>Requirements:</color>
+- `Converters\USI_SwapController.cs:59`  {0} {1}\n
+- `Converters\USI_SwappableBay.cs:40`  Reconfiguration from 
+- `Converters\USI_SwappableBay.cs:40`   to 
+- `Converters\USI_SwappableBay.cs:40`   completed.
+- `Converters\USI_SwappableBay.cs:169`   Next 
+- `Converters\USI_SwappableBay.cs:170`   Prev. 
+- `Converters\USI_SwappableBay.cs:171`   Recipe
+- `Converters\USI_SwappableBay.cs:191`  Only Kerbals with repair skills (e.g. engineers, mechanics) can reconfigure modules!
+- `Converters\USI_SwappableBay.cs:211`  A Kerbal with repair skills (e.g. engineer, mechanic) must be on board to reconfigure modules!
+- `Converters\USI_SwappableBay.cs:236`  Missing resources to change module:
+- `Deployables\USIAnimation.cs:71`  Deploy Module
+- `Deployables\USIAnimation.cs:78`  Retract Module
+- `Deployables\USIAnimation.cs:85`  Toggle Module
+- `Deployables\USIAnimation.cs:663`  {0} {1}\n
+- `Logistics\USI_ModuleDemolition.cs:114`   part
+- `Logistics\USI_ModuleDemolition.cs:116`   attached parts
+- `Logistics\USI_ModuleDemolition.cs:118`   vessel
+- `Logistics\USI_ModuleDemolition.cs:156`  {0:0} units of {1} were lost due to lack of recycle space
+- `Logistics\USI_ModuleFieldRepair.cs:27`  Only Kerbals with repair skills (engineers, mechanics) can perform EVA Maintenance!
+- `Logistics\USI_ModuleRecycleablePart.cs:30`  You can only scrap parts without child parts
+- `Logistics\USI_ModuleRecycleablePart.cs:91`  {0:0} units of {1} were lost due to lack of recycle space
+- `Logistics\USI_ModuleResourceWarehouse.cs:6`  , enabledText = 
+- `Logistics\USI_ModuleResourceWarehouse.cs:9`  , enabledText = 
+- `Robotics\USIModuleHitch.cs:166`  Lock Hinge
+- `Robotics\USIModuleHitch.cs:175`  Unlock Hinge
+- `Robotics\USIModuleHitch.cs:184`  Toggle Hinge Lock
+- `Robotics\USIModuleRotator.cs:184`  Forward Direction
+- `Robotics\USIModuleRotator.cs:193`  Reverse Direction
+- `Robotics\USIModuleRotator.cs:202`  Toggle Direction
+- `Robotics\USIModuleRotator.cs:211`  Start Rotation
+- `Robotics\USIModuleRotator.cs:220`  Stop Rotation
+- `Robotics\USIModuleRotator.cs:229`  Toggle Rotation
+- `UI\Window.cs:64`  Drag to resize the window.
+- `UITools\Window.cs:64`  Drag to resize the window.
+
+## 二、开发者/日志（不汉化）
+
+- `LifeBoat.cs:105`  ERROR: 
+- `LifeBoat.cs:213`  [AB] Error in OnFixedUpdate - 
+- `PartCatalog.cs:125`    Filter Count: 
+- `PartCatalog.cs:152`  *****Adding icon for 
+- `USIAnimation.cs:116`  ERROR IN USIAnimationOnLoad - 
+- `USIAnimation.cs:130`  [OKS] Could not find secondary animation - 
+- `USIAnimation.cs:455`  ERROR IN USI Animation Initialize - 
+- `USIAnimation.cs:573`  Error in ExpandResourceCapacity - 
+- `USIAnimation.cs:596`  Error in CompressResourceCapacity - 
+- `USIAnimation.cs:621`  Error in OnUpdate - USI Animation - 
+- `USI_Balloon.cs:98`  [BALLOON] Error in OnUpdate - 
+- `USI_Balloon.cs:156`  [BALLOON] Error in OnFixedUpdate - 
+- `USI_Balloon.cs:168`  D:{0} DM:{1}
+- `USI_Balloon.cs:169`  A:{0} M:{1} D:{2} TV:{3}
+- `USI_BaseAnchor.cs:69`  ERROR in Anchor OnStart - 
+- `USI_ToolbarWrapper.cs:277`  button clicked, mouseButton: 
+- `USI_ToolbarWrapper.cs:290`  mouse entered button
+- `USI_ToolbarWrapper.cs:303`  mouse left button
+- `Airbags\ModuleBounceCollider.cs:39`  [AB] Error in OnCollissionEnter - 
+- `AquaticModules\ModuleAquaticEmitter.cs:19`  START:  FOUND 
+- `AquaticModules\ModuleAquaticEmitter.cs:19`   EMMITTERS!
+- `Converters\AbstractSwapOption.cs:198`  Resource must have value 'ResourceName'
+- `Converters\USI_Converter.cs:56`  [USI] USI_Converter: Could not apply converter changes. 
+- `Converters\USI_Harvester.cs:55`  [USI] USI_Harvester: Could not apply harvester changes. 
+- `Converters\USI_SwappableBay.cs:97`  [USI] {0}: Part is misconfigured. USI_SwappableBay modules require a USI_SwapController module.
+- `Deployables\AbstractDeployModule.cs:162`  [USITools] {ClassName}: Error compressing resources. {ex.Message}
+- `Deployables\AbstractDeployModule.cs:314`  [USITools] {ClassName}: Error expanding resources. {ex.Message}
+- `Deployables\AbstractDeployModule.cs:504`  [USITools] {ClassName}: {ex.Message}
+- `Deployables\AbstractDeployModule.cs:526`  [USITools] {ClassName}: Could not initialize. {ex.Message}
+- `Deployables\USI_DeployableMeshModule.cs:32`  [USITools] {ClassName}: {part.partInfo.title} is missing mesh name.
+- `Deployables\USI_DeployableMeshModule.cs:39`  [USITools] {ClassName}: {part.partInfo.title} has no child game object named {MeshName}.
+- `EnginesAndTanks\USIAnimatedFuelTank.cs:24`  ERROR IN USIAnimatedFuelTank - 
+- `Helpers\ResourceHelpers.cs:19`  Invalid resource string '{serializedResourceRatios}'
+- `Helpers\ResourceHelpers.cs:29`  Resource pair {tokens[i]},{tokens[i + 1]} is invalid. (expected ResourceName,Amount)
+- `Logistics\LogisticsTools.cs:54`  [USITools] {nameof(LogisticsTools)}.{nameof(AnyNearbyPartModules)}: {ex.Message}
+- `Logistics\LogisticsTools.cs:87`  [USITools] LogisticsTools.AnyNearbyVessels: {ex.Message}
+- `Logistics\LogisticsTools.cs:127`  [USITools] {nameof(LogisticsTools)}.{nameof(GetNearbyPartModules)}: {ex.Message}
+- `Logistics\LogisticsTools.cs:157`  [MKS] - ERROR in GetNearbyVessels - {0}
+- `Logistics\ModuleLogisticsConsumer.cs:338`  [MKS] - ERROR in StoreResources - {0}
+- `Logistics\ModuleLogisticsConsumer.cs:452`  [MKS] - ERROR in FetchResources - {0}
+- `Logistics\ModuleLogisticsConsumer.cs:505`  [MKS] - ERROR in PushResources - {0}
+- `Robotics\USIModuleHitch.cs:199`  [USI Tools] Hitch.LockToggle: Hinge is 
+- `Robotics\USIModuleHitch.cs:199`  not 
+- `Robotics\USIModuleHitch.cs:228`  [USI Tools] Hitch.VesselOnRails called.
+- `Robotics\USIModuleHitch.cs:255`  [USI Tools] Hitch.VesselOffRails called.
+- `Robotics\USIModuleHitch.cs:270`  [USI Tools] Hitch.VesselCreated called.
+- `Robotics\USIModuleHitch.cs:292`  [USI Tools] Hitch.PartJointBreak called on vessel rooted at: 
+- `Robotics\USIModuleHitch.cs:293`  [USI Tools] Hitch.PartJointBreak: I am 
+- `Robotics\USIModuleHitch.cs:293`  host 
+- `Robotics\USIModuleHitch.cs:293`  ) + (iAmParent ? 
+- `Robotics\USIModuleHitch.cs:293`  ) + (iAmTarget ? 
+- `Robotics\USIModuleHitch.cs:310`  [USI Tools] Hitch.PartDocked called. From: 
+- `Robotics\USIModuleHitch.cs:310`  , To: 
+- `Robotics\USIModuleHitch.cs:327`  [USI Tools] Hitch.OnAwake called.
+- `Robotics\USIModuleHitch.cs:343`  [USI Tools] Hitch.OnDestroy called.
+- `Robotics\USIModuleHitch.cs:362`  [USI Tools] Hitch.OnStart called.
+- `Robotics\USIModuleHitch.cs:374`  [USI Tools] Hitch.OnStart: Found fixed mesh!
+- `Robotics\USIModuleHitch.cs:375`  [USI Tools] Hitch.OnStart: Found movable mesh!
+- `Robotics\USIModuleHitch.cs:393`  Part must contain child GameObjects named 
+- `Robotics\USIModuleHitch.cs:393`   and 
+- `Robotics\USIModuleHitch.cs:397`  [USI Tools] Hitch.OnStart encountered an error: 
+- `Robotics\USIModuleHitch.cs:425`  [USI Tools] Hitch.OnStartFinished: We are 
+- `Robotics\USIModuleHitch.cs:425`  attached to another part.
+- `Robotics\USIModuleHitch.cs:427`  [USI Tools] Hitch.OnStartFinished: We are attached to 
+- `Robotics\USIModuleHitch.cs:503`  [USI Tools] Hitch.OnStartFinished: Found root Rigidbody!
+- `Robotics\USIModuleHitch.cs:519`  Part root Transform must have a Rigidbody.
+- `Robotics\USIModuleHitch.cs:526`  [USI Tools] Hitch.OnStartFinished encountered an error: 
+- `Robotics\USIModuleHitch.cs:548`  [USI Tools] Hitch.OnUpdate: Looking for child attach nodes.
+- `Robotics\USIModuleHitch.cs:618`  [USI Tools] Hitch.ReattachChildren: Looking for child attach nodes.
+- `Robotics\USIModuleHitch.cs:657`  [USI Tools] Hitch.ReattachChild encountered an error: 
+- `Robotics\USIModuleRotator.cs:244`  [USI Tools] Rotator.DirectionToggle: Servo direction is 
+- `Robotics\USIModuleRotator.cs:244`   reversed.
+- `Robotics\USIModuleRotator.cs:244`   normal.
+- `Robotics\USIModuleRotator.cs:257`  [USI Tools] Rotator.StartStopToggle: Servo is 
+- `Robotics\USIModuleRotator.cs:272`  [USI Tools] Rotator.VesselOnRails called.
+- `Robotics\USIModuleRotator.cs:299`  [USI Tools] Rotator.VesselOffRails called.
+- `Robotics\USIModuleRotator.cs:318`  [USI Tools] Rotator.OnAwake called.
+- `Robotics\USIModuleRotator.cs:334`  [USI Tools] Rotator.OnLoad called.
+- `Robotics\USIModuleRotator.cs:346`  [USI Tools] Rotator.OnStart called.
+- `Robotics\USIModuleRotator.cs:362`  [USI Tools] Rotator.OnStart: Found fixed mesh!
+- `Robotics\USIModuleRotator.cs:363`  [USI Tools] Rotator.OnStart: Found movable mesh!
+- `Robotics\USIModuleRotator.cs:395`  [USI Tools] Rotator.OnStart encountered an error: 
+- `Robotics\USIModuleRotator.cs:415`  [USI Tools] Rotator.OnStartFinished: Found root Rigidbody!
+- `Robotics\USIModuleRotator.cs:436`  FixedMesh must exist and root part must have a Rigidbody.
+- `Robotics\USIModuleRotator.cs:441`  [USI Tools] Rotator.OnStartFinished encountered an error: 
+- `Robotics\USIModuleRotator.cs:467`  [USI Tools] Rotator.OnUpdate: Looking for child attach nodes.
+- `Robotics\USIModuleRotator.cs:513`  [USI Tools] Rotator.UpdateMotor encountered an error: 
+- `Robotics\USIModuleRotator.cs:538`  [USI Tools] Rotator.ReattachChild encountered an error: 
+- `UI\PrefabManager.cs:84`  [USITools] {nameof(PrefabManager)}: {ex.Message}
+- `UI\TextureService.cs:22`  File not found at '{fullPath}'
+- `UI\TextureService.cs:32`  File not found at '{filePath}'
+- `UI\Window.cs:63`  Drag to resize the window.
+
+## 三、未归属（待确认）
+
+- `LifeBoat.cs:66`  `print("Attempting to evacuate...");`  →  Attempting to evacuate...
+- `LifeBoat.cs:70`  `print("Evacuating " + k.name);`  →  Evacuating 
+- `LifeBoat.cs:91`  `print("Problem evacuating crewmember...");`  →  Problem evacuating crewmember...
+- `LifeBoat.cs:98`  `print("Could not find any crew to move");`  →  Could not find any crew to move
+- `LifeBoat.cs:125`  `print("ERR in InflateLifeboat: " + ex.StackTrace);`  →  ERR in InflateLifeboat: 
+- `ModuleStabilization.cs:29`  `var msg = "Ground tether released!";`  →  Ground tether released!
+- `ModuleStabilization.cs:31`  `msg = "Ground tether attached!";`  →  Ground tether attached!
+- `ModuleStabilization.cs:36`  `msg = "Must be landed for ground tether to operate!";`  →  Must be landed for ground tether to operate!
+- `PartCatalog.cs:16`  `//        get { return "USI - Rover Division"; }`  →  USI - Rover Division
+- `PartCatalog.cs:31`  `//        get { return "USI - Manufacturing Division"; }`  →  USI - Manufacturing Division
+- `PartCatalog.cs:46`  `//        get { return "USI - Logistics Division"; }`  →  USI - Logistics Division
+- `PartCatalog.cs:61`  `//        get { return "USI - Construction Division"; }`  →  USI - Construction Division
+- `PartCatalog.cs:76`  `//        get { return "USI - Kolonization Division"; }`  →  USI - Kolonization Division
+- `PartCatalog.cs:92`  `//        get { return "USI - Life Support Division"; }`  →  USI - Life Support Division
+- `PartCatalog.cs:102`  `[Obsolete("Use Community Category Kit instead", true)]`  →  Use Community Category Kit instead
+- `RepBoost.cs:22`  `return "A Kolonist that increases reputation";`  →  A Kolonist that increases reputation
+- `ScienceBoost.cs:26`  `return "A Kolonist that increases science";`  →  A Kolonist that increases science
+- `USIAnimation.cs:222`  `DisplayMessage("Partially assembling module using: ", resourcesAvailab`  →  Partially assembling module using: 
+- `USIAnimation.cs:225`  `DisplayMessage("Missing resources to assemble module: ", resourcesNeed`  →  Missing resources to assemble module: 
+- `USIAnimation.cs:230`  `DisplayMessage("Assembling module using: ", resourcesNeeded);`  →  Assembling module using: 
+- `USIAnimation.cs:357`  `var msg = string.Format("Unable to deflate {0} as it still contains cr`  →  Unable to deflate {0} as it still contains crew members.
+- `USIAnimation.cs:659`  `var output = new StringBuilder("Resource Cost:\n\n");`  →  Resource Cost:\n\n
+- `USI_Balloon.cs:110`  `//                    print("Baloon exploded");`  →  Baloon exploded
+- `USI_DifficultyOptions.cs:7`  `[GameParameters.CustomParameterUI("Consume Machinery (MKS)", toolTip =`  →  Consume Machinery (MKS)
+- `USI_DifficultyOptions.cs:7`  `[GameParameters.CustomParameterUI("Consume Machinery (MKS)", toolTip =`  →  If enabled, machinery will be consumed as part of a converter's processing.
+- `USI_InertialDampener.cs:67`  `= $"Ground tether: {(isActive ? "On" : "Off")}";`  →  Ground tether: {(isActive ? 
+- `USI_ToolbarWrapper.cs:15`  `THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "A`  →  AS IS
+- `USI_ToolbarWrapper.cs:271`  `/// Event handler that can be registered with to receive "on click" ev`  →  on click
+- `USI_ToolbarWrapper.cs:284`  `/// Event handler that can be registered with to receive "on mouse ent`  →  on mouse enter
+- `USI_ToolbarWrapper.cs:297`  `/// Event handler that can be registered with to receive "on mouse lea`  →  on mouse leave
+- `USI_ToolbarWrapper.cs:467`  `/// Event handler that can be registered with to receive "any menu opt`  →  any menu option clicked
+- `Airbags\ModuleAirbag.cs:132`  `print("Deployed: " + isDeployed);`  →  Deployed: 
+- `Converters\AbstractSwapOption.cs:16`  `/// <typeparam name="T">Any converter type derived from the base game'`  →  >Any converter type derived from the base game's <see cref=
+- `Converters\DeprecatedClasses.cs:8`  `[Obsolete("Use classes derived from AbstractSwapOption instead.")]`  →  Use classes derived from AbstractSwapOption instead.
+- `Converters\DeprecatedClasses.cs:11`  `[Obsolete("Use USI_Converter instead.")]`  →  Use USI_Converter instead.
+- `Converters\DeprecatedClasses.cs:14`  `[Obsolete("Use USI_Harvester instead.")]`  →  Use USI_Harvester instead.
+- `Converters\DeprecatedClasses.cs:17`  `[Obsolete("Use USI_SwappableBay instead.")]`  →  Use USI_SwappableBay instead.
+- `Converters\DeprecatedClasses.cs:20`  `[Obsolete("Use USI_SwappableBay instead.")]`  →  Use USI_SwappableBay instead.
+- `Converters\DeprecatedClasses.cs:23`  `[Obsolete("Use a class derived from AbstractSwapOption instead.")]`  →  Use a class derived from AbstractSwapOption instead.
+- `Converters\DeprecatedClasses.cs:26`  `[Obsolete("Use USI_SwapController instead.")]`  →  Use USI_SwapController instead.
+- `Converters\USI_ConverterOptions.cs:5`  `[GameParameters.CustomParameterUI("EVA Required", toolTip = "If enable`  →  EVA Required
+- `Converters\USI_ConverterOptions.cs:5`  `[GameParameters.CustomParameterUI("EVA Required", toolTip = "If enable`  →  If enabled, a Kerbal must be on EVA to swap converter recipes.
+- `Converters\USI_ConverterOptions.cs:8`  `[GameParameters.CustomParameterUI("Repair Skill Required", toolTip = "`  →  Repair Skill Required
+- `Converters\USI_ConverterOptions.cs:8`  `[GameParameters.CustomParameterUI("Repair Skill Required", toolTip = "`  →  If enabled, a Kerbal with the Repair skill (engineers, mechanics) must be present to swap converter recipes.
+- `Converters\USI_ConverterOptions.cs:11`  `[GameParameters.CustomFloatParameterUI("Cost Multiplier", toolTip = "S`  →  Cost Multiplier
+- `Converters\USI_ConverterOptions.cs:11`  `[GameParameters.CustomFloatParameterUI("Cost Multiplier", toolTip = "S`  →  Set to zero to disable converter swap costs.
+- `Converters\USI_ConverterOptions.cs:64`  `return "Swappable Converters";`  →  Swappable Converters
+- `Converters\USI_EfficiencyBoosterSwapOption.cs:32`  `return "Boosts efficiency of converters benefiting from a " + Efficien`  →  Boosts efficiency of converters benefiting from a 
+- `Converters\USI_EfficiencyBoosterSwapOption.cs:33`  `"Boost power: " + EfficiencyMultiplier.ToString() + resourceConsumptio`  →  Boost power: 
+- `Converters\USI_SwapController.cs:55`  `var output = new StringBuilder("Resource Cost:\n\n");`  →  Resource Cost:\n\n
+- `Converters\USI_SwappableBay.cs:174`  `(bayName + " " + curTemplate + "=>" + _controller.Loadouts[displayLoad`  →   + curTemplate + 
+- `Converters\USI_SwappableBay.cs:231`  `missingResources += "\n" + (resource.Ratio * costMultiplier) + " " + r`  →   + (resource.Ratio * costMultiplier) + 
+- `Converters\Interfaces\IConverterWithAddons.cs:9`  `/// <typeparam name="T">Any class derived from <see cref="BaseConverte`  →  >Any class derived from <see cref=
+- `DependencyInjection\DependencyInjectionExceptions.cs:10`  `private static string messageTemplate = "{0} is already registered.";`  →  {0} is already registered.
+- `DependencyInjection\DependencyInjectionExceptions.cs:22`  `= "Cannot register {0}. Only classes with a single constructor can be `  →  Cannot register {0}. Only classes with a single constructor can be used as a service.
+- `DependencyInjection\DependencyInjectionExceptions.cs:34`  `= "Cannot register {0}. MonoBehaviours cannot accept dependencies via `  →  Cannot register {0}. MonoBehaviours cannot accept dependencies via constructor. Setup dependencies in Awake or Start methods.
+- `DependencyInjection\DependencyInjectionExceptions.cs:46`  `private static string messageTemplate = "{0} is not registered as a se`  →  {0} is not registered as a service.
+- `DependencyInjection\DependencyInjectionExceptions.cs:58`  `private static string messageTemplate = "{0} is dependent on {1}, whic`  →  {0} is dependent on {1}, which is not registered as a service.
+- `DependencyInjection\DependencyInjectionExceptions.cs:70`  `private static string messageTemplate = "{0} is not a MonoBehaviour.";`  →  {0} is not a MonoBehaviour.
+- `Deployables\AbstractDeployModule.cs:253`  `var percentage = $"{100 * PartialDeployPercentage:F1}";`  →  {100 * PartialDeployPercentage:F1}
+- `Deployables\USIAnimation.cs:222`  `DisplayMessage("Partially assembling module using: ", resourcesAvailab`  →  Partially assembling module using: 
+- `Deployables\USIAnimation.cs:225`  `DisplayMessage("Missing resources to assemble module: ", resourcesNeed`  →  Missing resources to assemble module: 
+- `Deployables\USIAnimation.cs:230`  `DisplayMessage("Assembling module using: ", resourcesNeeded);`  →  Assembling module using: 
+- `Deployables\USIAnimation.cs:357`  `var msg = string.Format("Unable to deflate {0} as it still contains cr`  →  Unable to deflate {0} as it still contains crew members.
+- `Deployables\USIAnimation.cs:659`  `var output = new StringBuilder("Resource Cost:\n\n");`  →  Resource Cost:\n\n
+- `Deployables\USI_BasicDeployableModule.cs:6`  `//  are simplified as "paid in full" and "partially paid" respectively`  →  paid in full
+- `Deployables\USI_BasicDeployableModule.cs:6`  `//  are simplified as "paid in full" and "partially paid" respectively`  →  partially paid
+- `Experience\AgronomySkill.cs:22`  `return "Experience in advanced farming and crop diversity";`  →  Experience in advanced farming and crop diversity
+- `Experience\BotanySkill.cs:22`  `return "Experience managing basic greenhouses";`  →  Experience managing basic greenhouses
+- `Experience\ExplorerSkill.cs:22`  `return "Ability to function even when far from home in adverse conditi`  →  Ability to function even when far from home in adverse conditions
+- `Experience\FundsBoost.cs:22`  `return "A Kolonist that increases funds";`  →  A Kolonist that increases funds
+- `Experience\GeologySkill.cs:22`  `return "Experience sifting valuable resources out of planetary regolit`  →  Experience sifting valuable resources out of planetary regolit
+- `Experience\LogisticsSkill.cs:22`  `return "A Kolonist that increases funds";`  →  A Kolonist that increases funds
+- `Experience\MedicalSkill.cs:22`  `return "Experience in keeping Kerbals healthy and happy";`  →  Experience in keeping Kerbals healthy and happy
+- `Experience\RepBoost.cs:22`  `return "A Kolonist that increases reputation";`  →  A Kolonist that increases reputation
+- `Experience\ScienceBoost.cs:26`  `return "A Kolonist that increases science";`  →  A Kolonist that increases science
+- `Helpers\TimeFormatters.cs:17`  `builder.AppendFormat("{0:N0}y ", years);`  →  {0:N0}y 
+- `Helpers\TimeFormatters.cs:23`  `builder.AppendFormat("{0:N0}d ", days);`  →  {0:N0}d 
+- `Helpers\TimeFormatters.cs:33`  `builder.AppendFormat("{0:N0}h ", hours);`  →  {0:N0}h 
+- `Helpers\TimeFormatters.cs:43`  `builder.AppendFormat("{0:00}m ", minutes);`  →  {0:00}m 
+- `Logistics\ModuleAutoRepairer.cs:47`  `m.FinalizeMaintenance("Automated Maintenance performed on " + m.part.p`  →  Automated Maintenance performed on 
+- `Logistics\ModuleAutoRepairer.cs:55`  `return "Performs daily maintenance on parts in nearby vessels\n\n" +`  →  Performs daily maintenance on parts in nearby vessels\n\n
+- `Logistics\ModuleAutoRepairer.cs:56`  `"Range: " + (int)RepairRange + "m\n" +`  →  Range: 
+- `Logistics\ModuleAutoRepairer.cs:57`  `"Required: Engineer";`  →  Required: Engineer
+- `Logistics\ModuleDistributedWarehouse.cs:12`  `//    [KSPModule("Distributed Warehouse")]`  →  Distributed Warehouse
+- `Logistics\ModuleDistributedWarehouse.cs:86`  `//            return "Balances nearby warehouse levels\n\n" +`  →  Balances nearby warehouse levels\n\n
+- `Logistics\ModuleDistributedWarehouse.cs:87`  `//                "LogisticsRange: " + LogisticsRange + "m";`  →  LogisticsRange: 
+- `Logistics\ModuleLogisticsConsumer.cs:8`  `[KSPModule("Logistics Consumer")]`  →  Logistics Consumer
+- `Logistics\ModuleLogisticsConsumer.cs:20`  `return "Scavanges nearby warehouses or more distant piloted distributi`  →  Scavanges nearby warehouses or more distant piloted distribution hubs\n\n
+- `Logistics\ModuleLogisticsConsumer.cs:21`  `"Scavange Range: " + LogisticsSetup.Instance.Config.ScavangeRange + "m`  →  Scavange Range: 
+- `Logistics\ModulePowerCoupler.cs:5`  `[KSPModule("Power Coupler")]`  →  Power Coupler
+- `Logistics\ModulePowerCoupler.cs:21`  `gui_powerCoupler = "Not landed!";`  →  Not landed!
+- `Logistics\ModulePowerCoupler.cs:25`  `gui_powerCoupler = numPowerSources + " PDU" + (numPowerSources == 1 ? `  →   PDU
+- `Logistics\ModulePowerCoupler.cs:29`  `gui_powerCoupler = "No PDUs in Range";`  →  No PDUs in Range
+- `Logistics\ModulePowerCoupler.cs:36`  `return "Receives power from nearby Power Distribution Units (PDUs)\n\n`  →  Receives power from nearby Power Distribution Units (PDUs)\n\n
+- `Logistics\ModulePowerCoupler.cs:37`  `"Required: landed/splashed down";`  →  Required: landed/splashed down
+- `Logistics\ModulePowerDistributor.cs:5`  `[KSPModule("Power Distributor")]`  →  Power Distributor
+- `Logistics\ModulePowerDistributor.cs:45`  `gui_pduRange = "No Engineer!";`  →  No Engineer!
+- `Logistics\ModulePowerDistributor.cs:56`  `return "Distributes power to nearby PowerCouplers\n\n" +`  →  Distributes power to nearby PowerCouplers\n\n
+- `Logistics\ModulePowerDistributor.cs:57`  `"Range: " + PowerDistributionRange + "m";`  →  Range: 
+- `Logistics\ModuleResourceDistributor.cs:3`  `[KSPModule("Resource Distributor")]`  →  Resource Distributor
+- `Logistics\ModuleResourceDistributor.cs:12`  `return "Distributes resouces to nearby vessels\n\n" +`  →  Distributes resouces to nearby vessels\n\n
+- `Logistics\ModuleResourceDistributor.cs:13`  `"Range: " + ResourceDistributionRange + "m\n" +`  →  Range: 
+- `Logistics\ModuleResourceDistributor.cs:14`  `"Required: Pilot";`  →  Required: Pilot
+- `Logistics\USI_ModuleDemolition.cs:100`  `String.Format("You disassemble the {0} into {1:0.00} units of {2}", pa`  →  You disassemble the {0} into {1:0.00} units of {2}
+- `Logistics\USI_ModuleFieldRepair.cs:32`  `FinalizeMaintenance("You perform routine maintenance...");`  →  You perform routine maintenance...
+- `Logistics\USI_ModuleFieldRepair.cs:58`  `print("Swapping Resources..");`  →  Swapping Resources..
+- `Logistics\USI_ModuleFieldRepair.cs:122`  `print("Found " + fetchName);`  →  Found 
+- `Logistics\USI_ModuleRecycleablePart.cs:18`  `public string Menu = "Scrap Part";`  →  Scrap Part
+- `Logistics\USI_ModuleRecycleablePart.cs:41`  `String.Format("You disassemble the {0} into {1:0.00} units of {2}", pa`  →  You disassemble the {0} into {1:0.00} units of {2}
+- `Logistics\USI_ModuleResourceWarehouse.cs:3`  `[KSPModule("USI Warehouse")]`  →  USI Warehouse
+- `Logistics\USI_ModuleResourceWarehouse.cs:15`  `return "Stores shareable resources";`  →  Stores shareable resources
+- `obj\Release\.NETFramework,Version=v4.8.AssemblyAttributes.cs:4`  `[assembly: global::System.Runtime.Versioning.TargetFrameworkAttribute(`  →  .NET Framework 4.8
+- `Properties\AssemblyInfo.cs:13`  `[assembly: AssemblyCopyright("Copyright ©  2014")]`  →  Copyright ©  2014
+- `Robotics\USIModuleHitch.cs:411`  `// Change autostrut mode for wheels to prevent the hitch from being "s`  →  strut locked
+- `Robotics\USIModuleHitch.cs:604`  `/// This method is called by <see cref="OnStartFinished(PartModule.Sta`  →  PartDocked(GameEvents.FromToAction{Part, Part})
+- `Traits\AgronomySkill.cs:22`  `return "Experience in advanced farming and crop diversity";`  →  Experience in advanced farming and crop diversity
+- `Traits\BotanySkill.cs:22`  `return "Experience managing basic greenhouses";`  →  Experience managing basic greenhouses
+- `Traits\ExplorerSkill.cs:22`  `return "Ability to function even when far from home in adverse conditi`  →  Ability to function even when far from home in adverse conditions
+- `Traits\FundsBoost.cs:22`  `return "A Kolonist that increases funds";`  →  A Kolonist that increases funds
+- `Traits\GeologySkill.cs:22`  `return "Experience sifting valuable resources out of planetary regolit`  →  Experience sifting valuable resources out of planetary regolit
+- `Traits\LogisticsSkill.cs:22`  `return "Experience in managing logistics";`  →  Experience in managing logistics
+- `Traits\MedicalSkill.cs:22`  `return "Experience in keeping Kerbals healthy and happy";`  →  Experience in keeping Kerbals healthy and happy
+- `UI\Utilities.cs:288`  `return sign + days.ToString("#0") + "d "`  →  ) + 
+- `UI\Utilities.cs:289`  `+ hours.ToString("00") + ":"`  →  ) + 
+- `UI\Utilities.cs:290`  `+ minutes.ToString("00") + ":"`  →  ) + 
+- `UI\Utilities.cs:295`  `return sign + hours.ToString("#0") + ":"`  →  ) + 
+- `UI\Utilities.cs:296`  `+ minutes.ToString("00") + ":"`  →  ) + 
+- `UI\Utilities.cs:307`  `return sign + minutes.ToString("#0") + ":"`  →  ) + 
+- `UI\Utilities.cs:405`  `return (days + "d" + hours + "h" + minutes + "m" + seconds + "s");`  →   + hours + 
+- `UI\Utilities.cs:405`  `return (days + "d" + hours + "h" + minutes + "m" + seconds + "s");`  →   + minutes + 
+- `UI\Utilities.cs:405`  `return (days + "d" + hours + "h" + minutes + "m" + seconds + "s");`  →   + seconds + 
+- `UI\Utilities.cs:407`  `return ("-" + days + "d" + hours + "h" + minutes + "m" + seconds + "s"`  →   + days + 
+- `UI\Utilities.cs:407`  `return ("-" + days + "d" + hours + "h" + minutes + "m" + seconds + "s"`  →   + hours + 
+- `UI\Utilities.cs:407`  `return ("-" + days + "d" + hours + "h" + minutes + "m" + seconds + "s"`  →   + minutes + 
+- `UI\Utilities.cs:407`  `return ("-" + days + "d" + hours + "h" + minutes + "m" + seconds + "s"`  →   + seconds + 
+- `UI\WindowManager.cs:109`  `$"WindowManager.RegisterPrefab: Prefab does not contain a {type.Name} `  →  WindowManager.RegisterPrefab: Prefab does not contain a {type.Name} component.
+- `UI\WindowManager.cs:162`  `/// <typeparam name="T">The <see cref="IWindow"/> that controls this U`  →  >The <see cref=
+- `UITools\Utilities.cs:288`  `return sign + days.ToString("#0") + "d "`  →  ) + 
+- `UITools\Utilities.cs:289`  `+ hours.ToString("00") + ":"`  →  ) + 
+- `UITools\Utilities.cs:290`  `+ minutes.ToString("00") + ":"`  →  ) + 
+- `UITools\Utilities.cs:295`  `return sign + hours.ToString("#0") + ":"`  →  ) + 
+- `UITools\Utilities.cs:296`  `+ minutes.ToString("00") + ":"`  →  ) + 
+- `UITools\Utilities.cs:307`  `return sign + minutes.ToString("#0") + ":"`  →  ) + 
+- `UITools\Utilities.cs:405`  `return (days + "d" + hours + "h" + minutes + "m" + seconds + "s");`  →   + hours + 
+- `UITools\Utilities.cs:405`  `return (days + "d" + hours + "h" + minutes + "m" + seconds + "s");`  →   + minutes + 
+- `UITools\Utilities.cs:405`  `return (days + "d" + hours + "h" + minutes + "m" + seconds + "s");`  →   + seconds + 
+- `UITools\Utilities.cs:407`  `return ("-" + days + "d" + hours + "h" + minutes + "m" + seconds + "s"`  →   + days + 
+- `UITools\Utilities.cs:407`  `return ("-" + days + "d" + hours + "h" + minutes + "m" + seconds + "s"`  →   + hours + 
+- `UITools\Utilities.cs:407`  `return ("-" + days + "d" + hours + "h" + minutes + "m" + seconds + "s"`  →   + minutes + 
+- `UITools\Utilities.cs:407`  `return ("-" + days + "d" + hours + "h" + minutes + "m" + seconds + "s"`  →   + seconds + 

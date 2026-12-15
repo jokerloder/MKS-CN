@@ -1,0 +1,225 @@
+
+===== USITools/ModuleHeatPump.cs  (1 处) =====
+  L15	[PSM]	Heat Pumps must be landed to use geothermal wells!
+
+===== USITools/USIAnimation.cs  (4 处) =====
+  L225	[DM]	Partially assembling module using: 
+  L228	[DM]	Missing resources to assemble module: 
+  L233	[DM]	Assembling module using: 
+  L360	[SF]	Unable to deflate {0} as it still contains crew members.
+
+===== USITools/Deployables\USIAnimation.cs  (4 处) =====
+  L224	[DM]	Partially assembling module using: 
+  L227	[DM]	Missing resources to assemble module: 
+  L232	[DM]	Assembling module using: 
+  L359	[SF]	Unable to deflate {0} as it still contains crew members.
+
+===== KolonyTools/ModuleAutoJettisonTank.cs  (1 处) =====
+  L24	[SF]	jettisoned {0} units of {1}
+
+===== KolonyTools/ModuleResourceSurveyor.cs  (5 处) =====
+  L70	[SF]	Must deploy first!
+  L79	[SF]	Must perform scan at an altitude between {0:0}km and {1:0}km.
+  L86	[SF]	There are no resource lodes available on 
+  L117	[SF]	Too many resource lodes active - Harvest some first!
+  L132	[SF]	A new resource lode has been discovered and added to your map!
+
+===== KolonyTools/SpaceAcademy.cs  (1 处) =====
+  L60	[SF]	{0} trained to level {1} {2}
+
+===== KolonyTools/AC\CustomAstronautComplexUI.cs  (13 处) =====
+  L80	[NAME]	Pilot
+  L81	[NAME]	Scientist
+  L82	[NAME]	Engineer
+  L83	[NAME]	Kolonist
+  L84	[NAME]	Miner
+  L85	[NAME]	Technician
+  L86	[NAME]	Mechanic
+  L87	[NAME]	Biologist
+  L88	[NAME]	Geologist
+  L89	[NAME]	Farmer
+  L90	[NAME]	Medic
+  L91	[NAME]	Quartermaster
+  L92	[NAME]	Scout
+
+===== KolonyTools/Kolonization\KolonyInventory.cs  (6 处) =====
+  L172	[GUI]	Kolony Inventory only available on active vessels.
+  L186	[GUI]	<color=#FFFFFF>Resource</color>
+  L187	[GUI]	<color=#FFFFFF>Inventory</color>
+  L188	[GUI]	<color=#FFFFFF>Rate</color>
+  L189	[GUI]	<color=#FFFFFF>Supply</color>
+  L208	[GUI]	<color=#
+
+===== KolonyTools/Kolonization\ManualLocalLogistics.cs  (2 处) =====
+  L129	[GUI]	Local transfers are only available in flight.
+  L166	[GUI]	No transferrable resources present.
+
+===== KolonyTools/OrbitalLogistics\Helpers\UI\ComboBox.cs  (5 处) =====
+  L36	[GC]	Thing 1
+  L37	[GC]	Thing 2
+  L38	[GC]	Thing 3
+  L39	[GC]	Thing 4
+  L40	[GC]	Thing 5
+
+===== KolonyTools/OrbitalLogistics\UI\OrbitalLogisticsGuiMain_Module.cs  (8 处) =====
+  L47	[GUI]	Pending Transfers
+  L53	[GUI]	 Origin
+  L54	[GUI]	Destination
+  L55	[GUI]	Arrival Time
+  L101	[GUI]	Expired Tranfers
+  L109	[GUI]	Status
+  L151	[GUI]	New Transfer
+  L157	[GUI]	Close
+
+===== KolonyTools/OrbitalLogistics\UI\OrbitalLogisticsGuiMain_Scenario.cs  (10 处) =====
+  L52	[GUI]	Pending Transfers
+  L60	[GUI]	None
+  L68	[GUI]	 Origin
+  L69	[GUI]	Destination
+  L70	[GUI]	Cost
+  L71	[GUI]	Mass
+  L72	[GUI]	Arrival Time
+  L136	[GUI]	Expired Transfers
+  L156	[GUI]	Status
+  L215	[GUI]	Clear All
+
+===== KolonyTools/OrbitalLogistics\UI\OrbitalLogisticsGui_CreateTransfer.cs  (17 处) =====
+  L104	[GUI]	Origin
+  L110	[GUI]	Destination
+  L152	[GUI]	 Resource
+  L153	[GUI]	Available
+  L206	[GUI]	Resource:
+  L212	[GUI]	Origin:
+  L218	[GUI]	Destination:
+  L232	[GUI]	Transfer Amount
+  L236	[GUI]	Fill
+  L254	[GUI]	Add to Transfer
+  L293	[GUI]	Quantity
+  L294	[GUI]	Cost
+  L317	[GUI]	Total Mass:
+  L325	[GUI]	Total Cost:
+  L333	[GUI]	Transit Time:
+  L353	[GUI]	Start Transfer
+  L364	[GUI]	Cancel
+
+===== KolonyTools/OrbitalLogistics\UI\OrbitalLogisticsGui_ReviewTransfer.cs  (13 处) =====
+  L59	[GUI]	From:
+  L64	[GUI]	To:
+  L70	[GUI]	Arrival Time:
+  L77	[GUI]	Status:
+  L86	[GUI]	Reason:
+  L91	[GUI]	Resource Quantities
+  L110	[GUI]	Total Mass:
+  L117	[GUI]	Transport Costs
+  L133	[GUI]	Total Cost:
+  L142	[GUI]	Abort
+  L150	[GUI]	Resume
+  L158	[GUI]	Remove
+  L164	[GUI]	Close
+
+===== USILifeSupport/LifeSupportMonitor.cs  (4 处) =====
+  L281	[GUI]	<color=#EDEDED>sup:</color>
+  L283	[GUI]	<color=#EDEDED>EC:</color>
+  L285	[GUI]	<color=#EDEDED>hab:</color>
+  L287	[GUI]	<color=#EDEDED>home:</color>
+
+===== USILifeSupport/LifeSupportMonitor_Editor.cs  (17 处) =====
+  L297	[GUI]	Crew
+  L298	[GUI]	Supplies
+  L299	[GUI]	Batteries
+  L300	[GUI]	Habitation
+  L359	[GUI]	<b>Details</b>
+  L377	[GUI]	BaseTime 
+  L378	[GUI]	MaxCrew 
+  L379	[GUI]	ExtraTime 
+  L380	[GUI]	Multiplier 
+  L381	[GUI]	Crew 
+  L382	[GUI]	Months
+  L409	[GUI]	<b>Parts</b>
+  L420	[GUI]	Recycler
+  L421	[GUI]	Recycle %
+  L422	[GUI]	Crew-Capacity
+  L443	[GUI]	ExtraTime
+  L444	[GUI]	Multiplier
+
+===== USILifeSupport/LifeSupportMonitor_SpaceCenter.cs  (24 处) =====
+  L156	[GUI]	Supply Time:
+  L159	[GUI]	EC Time:
+  L163	[GUI]	EC Amount:
+  L166	[GUI]	Supply Amount:
+  L171	[GUI]	EVA Time:
+  L177	[GUI]	Waste Amount:
+  L180	[GUI]	Wear Amount:
+  L185	[GUI]	Supply Effect (Non-Vet):
+  L189	[GUI]	Supply Effect (Vet):
+  L194	[GUI]	EC Effect (Non-Vet):
+  L198	[GUI]	EC Effect (Vet):
+  L203	[GUI]	EVA Effect (Non-Vet):
+  L207	[GUI]	EVA Effect (Vet):
+  L211	[GUI]	Hab Effect (Non-Vet):
+  L215	[GUI]	Hab Effect (Vet):
+  L220	[GUI]	Hab Multiplier:
+  L223	[GUI]	Hab Months:
+  L226	[GUI]	Hab Range:
+  L231	[GUI]	Homeworld Altitude:
+  L237	[GUI]	Scout Hab Time:
+  L239	[GUI]	Perma-Hab Time:
+  L243	[GUI]	Vet Names (separate with commas, first name only):
+  L246	[GUI]	Save
+  L248	[GUI]	Cancel
+
+===== USILifeSupport/ModuleLifeSupportSystem.cs  (14 处) =====
+  L365	[SF]	ERROR {0} IN ModuleLifeSupport
+  L412	[SF]	{0} refuses to work
+  L422	[SF]	{0} has become mutinous
+  L432	[SF]	{0} gets fed up and wanders back to the KSC
+  L438	[SF]	{0} has gone missing
+  L444	[SF]	{0} has died
+  L566	[SF]	ERROR {0} IN CheckForDeadKerbals
+  L754	[PSM]	Supply containers unlocked...
+  L788	[SF]	{0} refuses to work {1}
+  L796	[SF]	{0} has become mutinous due to {1}
+  L806	[SF]	{0} gets fed up and wanders back to the KSC due to {1}
+  L813	[SF]	{0} has gone missing due to {1}
+  L820	[SF]	{0} has died due to {1}
+  L856	[SF]	{0} has returned to duty
+
+===== USILifeSupport/USILS_KolonyGrowthModule.cs  (1 处) =====
+  L73	[SF]	{0}, a new {1}, has joined your crew!
+
+===== USILifeSupport/Cryo\ModuleCryoFreeze.cs  (10 处) =====
+  L139	[SF]	{0} has been frozen
+  L174	[SF]	No Kerbals present in CryoTank
+  L181	[SF]	This CryoTank cannot be restarted!
+  L188	[SF]	No Scientist on board to operate CryoTank
+  L197	[SF]	Insufficient resources to activate CryoTank
+  L251	[SF]	No frozen Kerbal in this part
+  L259	[SF]	CryoTank requires a Scientist to thaw a Kerbal
+  L272	[SF]	Unable to thaw {0}
+  L280	[SF]	{0} has been unfrozen
+  L288	[SF]	{0} failed to survive thawing
+
+===== Konstruction/Fabrication\DekonstructorGUI.cs  (2 处) =====
+  L102	[SF]	<color=#{0}>{1}</color>
+  L125	[SF]	<color=#ffffff>{0} t</color>
+
+===== Konstruction/Fabrication\FabricationGUI.cs  (2 处) =====
+  L166	[GUI]	<color=#ffd900>质量：</color>
+  L174	[GUI]	<color=#ffd900>体积：</color>
+
+===== Konstruction/Robotics\ServoMonitor.cs  (7 处) =====
+  L169	[GUI]	Group: None
+  L174	[GUI]	Group: Slave
+  L179	[GUI]	Group: Master
+  L185	[GUI]	ID: 
+  L198	[GUI]	All Free
+  L200	[GUI]	All Goal
+  L202	[GUI]	All Stop
+
+===== Konstruction/Welding\ModuleWeldablePort.cs  (6 处) =====
+  L190	[SF]	Finding attached part for {0} but excluding {1}
+  L191	[SF]	Part {0} has {1} attachment node(s)
+  L194	[SF]	Looking at node {0}
+  L197	[SF]	Returning {0}
+  L202	[SF]	Part {0} parent part is {1}
+  L203	[SF]	Part {0} has {1} children

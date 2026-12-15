@@ -1,0 +1,20 @@
+# ---- 编译产物 ----
+src/**/Source/out/
+src/**/Source/obj/
+src/out/
+**/bin/
+**/obj/
+*.dll
+*.pdb
+*.mdb
+
+# ---- 本地备份（体积大，单机使用）----
+build/
+
+# ---- 临时文件 ----
+*.bak
+*.bak_*
+*.log
+*.tmp
+Thumbs.db
+desktop.ini

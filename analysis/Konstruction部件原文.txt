@@ -1,0 +1,144 @@
+### Parts\Konstruction_Orbital_Shipyard_250.cfg
+name        : Konstruction_Orbital_Shipyard_250
+title       : #LOC_USI_Konstruction_Shipyard_250_Title
+manufacturer: #LOC_USI_Construction_manufacturer
+description : #LOC_USI_Konstruction_Shipyard_250_Description
+
+### Parts\Konstruction_Orbital_Shipyard_500.cfg
+name        : Konstruction_Orbital_Shipyard_500
+title       : #LOC_USI_Konstruction_Shipyard_500_Title
+manufacturer: #LOC_USI_Construction_manufacturer
+description : #LOC_USI_Konstruction_Shipyard_500_Description
+
+### Parts\Konstruction_Workshop_250.cfg
+name        : Kosntruction_Workshop_250
+title       : KF-250 KonFabricator
+manufacturer: USI - Construction Division
+description : TBD
+
+### Parts\PAL_Claw.cfg
+name        : PAL_Claw
+title       : PAL Manipulator Claw
+manufacturer: USI - Construction Division
+description : A fully articulated manipulator suitable for grasping and moving parts or holding parts in place.  Not for use in retrieving Kerbals.
+
+### Parts\PAL_Counterweight.cfg
+name        : PAL_Counterweight
+title       : PAL Counterweight
+manufacturer: USI - Construction Division
+description : An inline counterweight for your konstruction vehicles.  Can be loaded and unloaded in-situ with local material (i.e. space rocks and space dirt!)
+
+### Parts\PAL_Cradle250.cfg
+name        : PAL_Cradle250
+title       : Cradle (2.5m)
+manufacturer: USI - Construction Division
+description : A platform suitable for horizontally deploying 2.5m modules.  Includes independently adjustable stabilizers.
+
+### Parts\PAL_Cradle375.cfg
+name        : PAL_Cradle375
+title       : Cradle (3.75m)
+manufacturer: USI - Construction Division
+description : A platform suitable for horizontally deploying 3.75m modules.  Includes independently adjustable stabilizers.
+
+### Parts\PAL_Crane.cfg
+name        : PAL_Crane
+title       : PAL Crane
+manufacturer: USI - Construction Division
+description : A mobile crane with integrated magnet for getting stuff from here to there!
+
+### Parts\PAL_Forklift.cfg
+name        : PAL_Forklift
+title       : PAL Forklift
+manufacturer: USI - Construction Division
+description : An articulated forklift useful for transporting large parts.
+
+### Parts\PAL_Gripper.cfg
+name        : PAL_Gripper
+title       : PAL Magnetic Manipulator
+manufacturer: USI - Construction Division
+description : A fully articulated multi-joint manipulator arm with a set of magnetic pads at the end.  Ideal for manipulating parts into position.
+
+### Parts\PAL_Hump.cfg
+name        : PAL_Humpback
+title       : PAL Humpback Truss
+manufacturer: USI - Construction Division
+description : An open-frame elevated short truss segment to allow higher mounting points for winches, couplers, etc.
+
+### Parts\PAL_Ladder.cfg
+name        : PAL_Ladder
+title       : PAL Ladder
+manufacturer: USI - Construction Division
+description : An extra long ladder suitable for climbing onto PAL-based konstruction vehicles.
+
+### Parts\PAL_MagPad.cfg
+name        : PAL_MagPad
+title       : PAL Magno-Pad
+manufacturer: USI - Construction Division
+description : A specialized pad used when you want your magnets to target a specific point on a vessel.
+
+### Parts\PAL_Magnet.cfg
+name        : PAL_Magnet
+title       : PAL Magnetic Coupler
+manufacturer: USI - Construction Division
+description : This module features a powerful electromagent in its undercarriage, useful for securing and transporting large or bulky parts.
+
+### Parts\PAL_MiniWheel.cfg
+name        : PAL_MiniWheel
+title       : PAL Wheel
+manufacturer: USI - Construction Division
+description : A smaller version of the PAL's ruggedized all terrain wheel.
+
+### Parts\PAL_Multimount.cfg
+name        : PAL_MultiMount
+title       : PAL Multi-Mount Truss Segment
+manufacturer: USI - Construction Division
+description : A short truss segment with both upper and lower side mounting points for more konstruction goodness!
+
+### Parts\PAL_Stabilizer.cfg
+name        : PAL_Stabilizer
+title       : PAL Stabilizer
+manufacturer: USI - Construction Division
+description : A deployable stabilizer that can be raised and lowered, as well as extended for horizontal stability.
+
+### Parts\PAL_Truss.cfg
+name        : PAL_Truss
+title       : PAL Truss
+manufacturer: USI - Construction Division
+description : This large, structural truss can be used to attach various konstruction parts.
+
+### Parts\PAL_Wheel.cfg
+name        : PAL_Wheel
+title       : PAL Wheel
+manufacturer: USI - Construction Division
+description : A ruggedized all terrain wheel, can be stowed when not in use.
+
+### Parts\PAL_Wheel_2.cfg
+name        : PAL_Wheel_2
+title       : PAL Adjustable Wheel (Lateral)
+manufacturer: USI - Construction Division
+description : A ruggedized all terrain wheel, can be stowed when not in use.
+
+### Parts\PAL_Wheel_3.cfg
+name        : PAL_Wheel_3
+title       : PAL Adjustable Wheel (Inline)
+manufacturer: USI - Construction Division
+description : A ruggedized all terrain wheel, can be stowed when not in use.
+
+### Parts\ConstructionPort0\dockingPortJr.cfg
+name        : ConstructionPort0
+title       : Clamp-O-Tron Construction Port Jr.
+manufacturer: USI - Construction Division
+description : Variants of the popular Clamp-O-Tron Docking Ports that can be compressed for construction, and can angle snap.
+
+### Parts\ConstructionPort1\dockingPort.cfg
+name        : ConstructionPort1
+title       : Clamp-O-Tron Construction Port
+manufacturer: USI - Construction Division
+description : Variants of the popular Clamp-O-Tron Docking Ports that can be compressed for construction, and can angle snap.
+
+### Parts\ConstructionPort2\dockingPortSr.cfg
+name        : ConstructionPort2
+title       : Clamp-O-Tron Construction Port Sr.
+manufacturer: USI - Construction Division
+description : Variants of the popular Clamp-O-Tron Docking Ports that can be compressed for construction, and can angle snap.
+

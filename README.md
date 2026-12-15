@@ -1,0 +1,147 @@
+# MKS 系列汉化
+
+**适用于 Umbra Space Industries 系列模组的非官方中文补丁**
+
+> 版本：**v1.0.0**　|　基于上游：**USI 系列 v112.0.1**
+>
+> 内部代号：USI-CN（仅用于本地目录，不对外使用）
+
+版本详情见 [`docs/版本发布-v1.0.0.md`](docs/版本发布-v1.0.0.md)；技术问题与规范见 [`docs/汉化问题与规范.md`](docs/汉化问题与规范.md)。
+
+---
+
+## 这是什么
+
+MKS 系列模组（Modular Kolonization System 及其配套的 USI Tools、Konstruction、USI-LS、WOLF 等）在原作者的实现中，绝大多数界面文本是**硬编码**在 C# 代码和 cfg 里的，没有走 KSP 的本地化接口，因此无法通过外部词典汉化。
+
+本项目逐个程序集把这些硬编码字面量改造为 KSP 本地化接口（`#LOC`），并补全 `zh-cn` 词典，从而在不改变任何游戏逻辑的前提下实现中文显示。
+
+**本项目是非官方的玩家作品，与原模组作者无关。** 原作者从未认可、背书或参与本项目。
+
+---
+
+## 覆盖范围
+
+| 程序集 | 硬编码 UI 句 | 已改造 | 状态 |
+|---|---|---|---|
+| `USITools.dll` | 136 | 部分 | 字典函数 `GetZH_CN` 已重建，3 处资源名已接入；其余待改 |
+| `Konstruction.dll` | 67 | 0 / 33（旧版直译） | 源码工程已就位，待改为 `#LOC` 方式 |
+| `USILifeSupport.dll` | 93 | 0 | 未开始 |
+| `KolonyTools.dll`（MKS） | 122 | 0 | 未开始 |
+| `USI_WOLF.dll` | 61 | 0 | 未开始（上游已有 119 个 `#LOC` 键） |
+| `USIToolsUI.dll` / `KonstructionUI.dll` / `WOLFUI.dll` | 4 | 0 | 未开始 |
+
+> 数据来源见 `analysis/USI_硬编码总量.md`。
+
+---
+
+## 安装方式
+
+本项目**只发布改动过的程序集与中文词典**，不包含原模组的任何模型、贴图、零件配置——这些资源由原模组提供，本项目不分发。
+
+1. 先通过官方渠道安装原版模组（[Spacedock](https://spacedock.info/) / [CKAN](https://ckan.github.io/) / [原作者 GitHub Releases](https://github.com/UmbraSpaceIndustries)）；
+2. 把本项目 `GameData/` 下的内容覆盖到游戏 `GameData/` 对应目录；
+3. 游戏语言设为**简体中文**。
+
+**卸载**：删除本补丁覆盖的文件，或重新安装原版模组即可完全还原。
+
+---
+
+## 版权、许可与作者权益
+
+本项目的立场是**完整尊重原作者的一切权益**，具体做法：
+
+### 1. 版权归属
+
+- 原模组的代码、配置文件、模型、贴图，版权全部归原作者 **Robert Palmer（RoverDude / BobPalmer）** 及 **Umbra Space Industries** 所有；
+- 本项目不对原模组主张任何权利，仅依据其许可证授予的权限进行修改。
+
+### 2. 授权依据
+
+上游 `License.txt` 原文（原件见 `LICENSE-上游原文.txt`）：
+
+```
+(c) 2016, Robert Palmer
+
+Umbra Space Industries(tm), nor the name of this project may be used in a
+derivative work without permission.
+
+Configuration files and code are licensed under the GPL v3 license (included separately).
+
+Assets, including Models (*.mu) and Textures (*.png/*.dds) are All Rights Reserved.
+If you wish to use any of these assets in your project, just ask nicely :)
+```
+
+本项目的合规处理：
+
+| 条款 | 本项目的做法 |
+|---|---|
+| 代码与 cfg 为 GPL v3 | 本项目源码完全公开，附带完整 `LICENSE-GPLv3.txt`，并按 GPL v3 分发 |
+| 美术资源 All Rights Reserved | **不分发任何 `.mu` / `.png` / `.dds`**，玩家须自行安装原版模组 |
+| 项目名 / 商标不得用于衍生作品 | 本项目命名为「**MKS 系列汉化**」，不使用 `Umbra Space Industries` 全称；此处 `MKS` 仅用来**说明补丁作用于哪个模组**，不用于标识本项目来源，亦不暗示作者背书 |
+| 作者可要求处理 | 若原作者或权利方对本项目有任何异议，将在收到通知后立即下架相关内容 |
+
+### 3. 改动声明
+
+GPL v3 要求标明修改。本项目对上游源码的每一处改动都记录在 [`docs/改动清单.md`](docs/改动清单.md)，源码可自由比对。
+
+### 4. 致谢
+
+- **Robert Palmer（RoverDude / BobPalmer）** —— MKS 系列模组原作者；
+- **[GallyYoko2024](https://github.com/GallyYoko2024/MKS)** —— 早期的 MKS 中文化工作（v1.1 及之前），本项目在资源名与术语上参考了其成果；
+- **CommunityResourcePack 中文译者** —— 本项目的资源名映射大量指向 CRP 的 `#LOC_CRP_*` 键；
+- **KSP 中文社区** —— 术语与反馈来源。
+
+原模组官方页面：
+
+- GitHub：https://github.com/UmbraSpaceIndustries
+- 论坛发布页：https://forum.kerbalspaceprogram.com/topic/154587-112x-modular-kolonization-system-mks/
+
+---
+
+## 关于 AI 参与
+
+**本项目的汉化改造工作由 AI 辅助完成。** 具体分工：
+
+| 环节 | 执行方 |
+|---|---|
+| 需求定义、模块优先级、发布决策 | 项目维护者 |
+| 源码分析、硬编码条目统计、`#LOC` 键设计、C# 改造 | AI |
+| 中文词条翻译、词典编写、文档撰写 | AI |
+| 编译、安装、游戏内实测、最终审校 | 项目维护者 |
+
+需要说明的几点：
+
+- 所有改动都经过人工复核后才会进入 `GameData/` 发布；
+- 翻译文本可能仍有不准确、或用词不符合 KSP 中文社区习惯的地方——发现了欢迎提 Issue；
+- 本项目**不包含任何 AI 生成的美术资源**（模型、贴图均为原模组自带，本项目并不分发）。
+
+如果你不希望使用有 AI 参与制作的汉化包，请勿安装本补丁。
+
+---
+
+## 目录结构
+
+```
+USI-CN/                      （内部代号，对外称「MKS 系列汉化」）
+├── LICENSE-GPLv3.txt        上游 GPL v3 原件
+├── LICENSE-上游原文.txt      上游 License.txt 原件
+├── src/                     各程序集的 C# 源码（基于上游 tag，仅作汉化改造）
+│   ├── USITools/
+│   └── Konstruction/
+├── GameData/                发布产物：直接覆盖到游戏 GameData 下
+├── docs/
+│   ├── 键名规范.md           #LOC 键的命名约定
+│   ├── 上游版本.md           各仓库基线版本与编译环境
+│   └── 改动清单.md           逐文件改动记录（随进度更新）
+├── analysis/                前期分析：硬编码统计、原文对照、CRP 词典核对
+└── build/                   编译脚本
+```
+
+---
+
+## 已知限制
+
+- 仅适用于上游 `v112.0.1`。作者若发布新版本，本补丁的 DLL 覆盖可能导致崩溃；
+- 与其他修改同名 DLL 的补丁不兼容（同一文件只能有一个版本）；
+- 存档安全：本项目只改字符串与新增静态字典，不触碰任何持久化字段、部件名、事件名，理论上不影响旧存档。但**首次安装前仍建议备份存档**。
