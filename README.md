@@ -8,6 +8,8 @@
 
 版本详情见 [`docs/版本发布-v1.1.md`](docs/版本发布-v1.1.md)；技术问题与规范见 [`docs/汉化问题与规范.md`](docs/汉化问题与规范.md)。
 
+**完整 Wiki（机制篇、附录、12 篇部件手册、301 个部件章节）在线浏览**：https://github.com/jokerloder/MKS-CN/wiki
+
 ---
 
 ## 这是什么
