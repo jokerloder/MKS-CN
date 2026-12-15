@@ -133,17 +133,25 @@ USI-CN/                      （内部代号，对外称「MKS 系列汉化」�
 ├── LICENSE-上游原文.txt      上游 License.txt 原件
 ├── src/                     各程序集的 C# 源码（基于上游 tag，仅作汉化改造）
 │   ├── USITools/
-│   └── Konstruction/
+│   ├── Konstruction/
+│   ├── KolonyTools/
+│   └── USILifeSupport/
 ├── GameData/                发布产物：直接覆盖到游戏 GameData 下
 ├── docs/
 │   ├── 键名规范.md           #LOC 键的命名约定
 │   ├── 上游版本.md           各仓库基线版本与编译环境
-│   └── 改动清单.md           逐文件改动记录（随进度更新）
+│   ├── 改动清单.md           逐文件改动记录（随进度更新）
+│   ├── 版本发布-v1.0.0.md
+│   ├── 版本发布-v1.1.md
+│   └── wiki/                 机制文档、附录与 12 篇部件手册
 ├── analysis/                前期分析：硬编码统计、原文对照、CRP 词典核对
 ├── build/                   编译脚本
+├── release/                 打包好的发布 ZIP 与校验值
 └── tools/                   可复用工具库
     └── PartIconExporter/     KSP 部件图标批量导出器（任意模组通用，见其 README）
 ```
+
+> 仓库只包含本项目编写与修改的内容。上游原模组的模型、贴图、音效、官方 wiki 抓取稿等原作者素材不随本仓库分发，需从官方渠道获取。
 
 ---
 
