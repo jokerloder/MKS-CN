@@ -1,48 +1,1063 @@
 ﻿# Kontainers — 集装箱与储罐
 
-> 本页由 cfg 自动生成，对应汉化版本。数值取自游戏内配置。
+> 本页由 cfg 自动生成，数值取自游戏内配置。
 
-Kontainers 系列的集装箱、储罐、专用容器。
+集装箱、储罐、专用容器。
 
-## 部件总览
+**共 38 个部件**
 
-| # | 名称 | 说明 | 成本 | 质量(t) | 满电耗/分 | 乘员 | 可存储资源 |
-|---|---|---|---|---|---|---|---|
-| 01 | 核废料储罐 | 用于储存核废料的专用储罐。 | 3800 | 0.1 | — | — | 核废料(300) |
-| 02 | 核废料储罐（大型） | 用于储存核废料的大型专用储罐。 | 30400 | 0.8 | — | — | 核废料(2400) |
-| 03 | 集装箱储罐 - 集束型（1.25m） | 最便宜的集束扁圆罐，九十五块的壳子就能装六百单位货物。KSC 的口号是：先买得起，再谈装得下。 | 95 | 0.075 | — | — | — |
-| 04 | 集装箱储罐 - 集束型（2.5m） | 同样九十五块的壳价，容量却涨到四千五百单位。扁平外形专为贴着舱壁省空间，坎巴拉人的空间利用美学就是这么朴实。 | 95 | 0.5625 | — | — | — |
-| 05 | 集装箱储罐 - 集束型（3.75m） | 一万五千单位塞进一吨八的扁罐，成本仍旧只要九十五。便宜到 RoverDude 自己都想多囤几个。 | 95 | 1.8750 | — | — | — |
-| 06 | 集装箱储罐 - 集束型（5m） | 三万七千五百单位的容量，四吨多的罐体，售价还是可怜巴巴的九十五块。运费和结构强度才是你真正该操心的事。 | 95 | 4.6875 | — | — | — |
-| 07 | 集装箱储罐 - 扁平型（1.25m） | 能切换近三十种资源的扁平货柜，六百单位起步、九十五块封顶。从矿石到火箭零件，它表示自己什么都装得下。 | 95 | .075 | — | — | — |
-| 08 | 集装箱储罐 - 扁平型（2.5m） | 四千五百单位、同样九十五块。扁平货柜的容积随尺寸水涨船高，它唯一的怨言是被塞进最挤的舱段。 | 95 | 0.5625 | — | — | — |
-| 09 | 集装箱储罐 - 扁平型（3.75m） | 一万五千单位的分区货柜，矿料、合金、补给各占一格，切换资源比换衣服还快。九十五块的价格堪称 USI 的良心。 | 95 | 1.875 | — | — | — |
-| 10 | 集装箱储罐 - 扁平型（5m） | 三万七千五百单位的超大扁柜，一次搬空半座精炼厂，壳体依旧九十五块。坎巴拉人开始怀疑成本表是不是写错了。 | 95 | 4.6875 | — | — | — |
-| 11 | 货物集装箱（1.25m） | 最基础的货箱，四分之一吨的自重能装两千单位矿料或燃料，资源类型随你切换。坎巴拉人的收纳强迫症终于找到归宿。 | 490 | 0.25 | — | — | — |
-| 12 | 货物集装箱（2.5m） | 把容量一口气翻到一万六千单位，两吨自重、八千成本，是补给车队的常客。装满了飞，飞慢了就怪 RoverDude 的效率至上。 | 8000 | 2 | — | — | — |
-| 13 | 货物集装箱（3.75m） | 五万四千单位的肚量配六吨多的钢铁，一站就能喂饱中型基地。只是每次满载起飞，KSC 的发射台都替它捏把汗。 | 25740 | 6.75 | — | — | — |
-| 14 | 货物集装箱（5m） | 十六吨的货运巨箱，十二万八千单位的容量堆到顶，专治"东西太多一次运不完"。前提是你的火箭推得动这头铁疙瘩。 | 63360 | 16 | — | — | — |
-| 15 | 物品集装箱（1.25m） | 二十个物品格、两千容量的小仓库，专收 KIS 工具和散件。坎巴拉工程师坚信：先囤起来，总有一天用得上。 | 3800 | 0.32 | — | — | — |
-| 16 | 物品集装箱（2.5m） | 格数翻到四十、容量一万六，维修配件和科学样本各归其位。花同样的钱买到更大抽屉，KSC 的采购员难得笑了。 | 3800 | 2.56 | — | — | — |
-| 17 | 物品集装箱（3.75m） | 五十四个格、五万四千容量，几乎是一座轨道零件库。找不到东西时别忘了——它只是格子多，不是无底洞。 | 3800 | 8.64 | — | — | — |
-| 18 | 物品集装箱（5m） | 一百二十八个格、十二万八千容量，整座基地的备件都能塞进来。唯一的问题是装满之后，你得记住自己把它放在了哪。 | 3800 | 20.48 | — | — | — |
-| 19 | 物品集装箱（收纳包） | 用于存放物品部件的径向收纳包。 | 3800 | 0.08 | — | — | — |
-| 20 | 集装箱储罐 - 四联圆桶（1.8m x 7.5m） | 用于运输各类货物的货运集装箱。 | 405 | 1.75 | — | — | — |
-| 21 | SK-62L 补给罐 | 一个能塞进狭缝的鼓形补给罐——空间不够时，工程师们总能在机翼根部找到地方。 | 198 | 0.06875 | — | — | — |
-| 22 | SK-62 补给集装箱 | 扁平化的补给包，贴在船壳上几乎不占空间。坎巴拉人的原则：只要还能外挂，就不算超重。 | 770 | 0.06875 | — | — | — |
-| 23 | 核燃料储罐 | 用于储存核燃料的专用储罐。 | 269500 | 0.1 | — | — | 富铀(300) |
-| 24 | 核燃料储罐（大型） | 用于储存核燃料的大型专用储罐。 | 2156000 | 0.8 | — | — | 富铀(2400) |
-| 25 | MK-V 鞍式储罐 | 当你只需要少量补给、又懒得改动主结构时，这东西就是救急用的。价格便宜到可以随便扔。 | 450 | 0.15625 | — | — | — |
-| 26 | MK-V 补给便携包 | 给短途任务准备的应急口粮包。设计初衷：让那些"再飞五分钟"的飞行员不至于饿着回来。 | 1750 | 0.15625 | — | — | — |
-| 27 | 集装箱储罐 - 圆形（0.313m） | 巴掌大的圆形小罐，四百五十单位容量、五十多公斤自重，给探测器塞点应急燃料正合适。别指望它拯救整艘飞船。 | 95 | 0.05625 | — | — | — |
-| 28 | 集装箱储罐 - 圆形（1.8m） | 三千五百单位的中号圆罐，四百多公斤、四百块出头，是轨道拖船和着陆器的常见腰包。装燃料，也装坎巴拉人的侥幸。 | 405 | 0.4375 | — | — | — |
-| 29 | 集装箱储罐 - 圆形（3.75m） | 三万单位、三吨多的标准圆罐，两千六的成本让它成了补给航线的万金油。飞一趟 Mun，够用，也可能不够。 | 2640 | 3.75 | — | — | — |
-| 30 | 集装箱储罐 - 圆形（5.6m） | 十万单位、十二吨半的大圆罐，近九千的价钱换来一整套燃料储备。停在地面基地边上，像颗随时会滚走的金属蛋。 | 8875 | 12.5 | — | — | — |
-| 31 | 集装箱储罐 - 圆形（7.5m） | 二十三万单位、近二十九吨的巨罐，两万的成本让它成了深空加油站的标配。转运时请务必温柔，它可经不起磕碰。 | 20400 | 28.75 | — | — | — |
-| 32 | 集装箱储罐 - 圆形（11m） | 七十五万单位、九十四吨的庞然大物，六万六的价钱抵得上半支舰队。坎巴拉人看着它，第一次学会了什么叫运力焦虑。 | 66600 | 93.75 | — | — | — |
-| 33 | 集装箱储罐 - 圆形（15m） | 一百八十万单位、两百多吨的轨道油库，十六万的成本让它成为殖民地的命脉。发射它的火箭大概比整座基地还贵。 | 159750 | 225 | — | — | — |
-| 34 | 集装箱收纳包 | 用于运输各类货物的径向收纳包。 | 95 | 0.05625 | — | — | — |
-| 35 | 集装箱储罐（1.25m） | 两千五百单位的标准圆筒罐，三百多公斤、三百多块，是小型着陆器的入门油箱。便宜耐用，炸了也不心疼。 | 345 | 0.3125 | — | — | — |
-| 36 | 集装箱储罐（2.5m） | 两万单位、两吨半的中型油罐，一千七的成本刚刚好。它不惊艳，却总在你需要补给时默默顶上。 | 1770 | 2.5 | — | — | — |
-| 37 | 集装箱储罐（3.75m） | 六万五千单位、八吨的圆筒，五千七的价钱让它成了地面站的中坚储罐。容量够大，就是搬上发射台时有点费劲。 | 5770 | 8.125 | — | — | — |
-| 38 | 集装箱储罐（5m） | 十六万单位、二十吨的大型油罐，一万四的成本换来整座基地的燃料命根子。装满之后，它就是一枚竖着放的炸弹。 | 14200 | 20 | — | — | — |
+---
+
+## 01. 核废料储罐
+
+| 项 | 值 |
+|---|---|
+| 成本 | 3800 |
+| 质量 | 0.1t |
+| 制造商 | USI-后勤部门 |
+| 可存储 | 核废料(300) |
+
+**描述**：用于储存核废料的专用储罐。
+
+### 功能
+核废料储罐：存 DepletedFuel（maxAmount 300），带 USI_ModuleResourceWarehouse、USI_ModuleRecycleBin 与 ModuleWeightDistributableCargo。
+
+### 使用场景
+核反应堆/核引擎排出废料的暂存与回收。
+
+### 注意事项
+只能装核废料，不可切换资源；回收桶属性可用于处理废料。
+
+**包含模块**：`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`、`ModuleWeightDistributableCargo`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 02. 核废料储罐（大型）
+
+| 项 | 值 |
+|---|---|
+| 成本 | 30400 |
+| 质量 | 0.8t |
+| 制造商 | USI-后勤部门 |
+| 可存储 | 核废料(2400) |
+
+**描述**：用于储存核废料的大型专用储罐。
+
+### 功能
+大型核废料储罐：存 DepletedFuel（maxAmount 2400），带 Warehouse/RecycleBin/WeightDistributableCargo，质量 0.8t。
+
+### 使用场景
+大型核动力基地的废料集中暂存。
+
+### 注意事项
+仅存核废料，不可切换；大容量自重较高。
+
+**包含模块**：`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`、`ModuleWeightDistributableCargo`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 03. 集装箱储罐 - 集束型（1.25m）
+
+| 项 | 值 |
+|---|---|
+| 成本 | 95 |
+| 质量 | 0.075t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于运输各类货物的货运集装箱。
+
+### 功能
+燃料/工质货罐：FSfuelSwitch 可在 11 种资源（Karborundum、XenonGas、ArgonGas、LFO、Water、Chemicals、Mulch、LqdHydrogen、LiquidFuel、MonoPropellant、Oxidizer）间切换，容量 600，并带 USI_ModuleResourceWarehouse。
+
+### 使用场景
+储备/运输推进剂与工质，可贴舱壁省空间。
+
+### 注意事项
+只能装上述 11 类燃料资源，不能装矿石/建造材料；资源类型可切换。
+
+**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 04. 集装箱储罐 - 集束型（2.5m）
+
+| 项 | 值 |
+|---|---|
+| 成本 | 95 |
+| 质量 | 0.5625t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于运输各类货物的货运集装箱。
+
+### 功能
+燃料/工质货罐：FSfuelSwitch 可在 11 种资源间切换，容量 4500，并带 USI_ModuleResourceWarehouse。
+
+### 使用场景
+储备/运输推进剂与工质，可贴舱壁省空间。
+
+### 注意事项
+只能装上述 11 类燃料资源，不能装矿石/建造材料；资源类型可切换。
+
+**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 05. 集装箱储罐 - 集束型（3.75m）
+
+| 项 | 值 |
+|---|---|
+| 成本 | 95 |
+| 质量 | 1.8750t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于运输各类货物的货运集装箱。
+
+### 功能
+燃料/工质货罐：FSfuelSwitch 可在 11 种资源间切换，容量 15000，并带 USI_ModuleResourceWarehouse。
+
+### 使用场景
+储备/运输推进剂与工质，可贴舱壁省空间。
+
+### 注意事项
+只能装上述 11 类燃料资源，不能装矿石/建造材料；资源类型可切换。
+
+**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 06. 集装箱储罐 - 集束型（5m）
+
+| 项 | 值 |
+|---|---|
+| 成本 | 95 |
+| 质量 | 4.6875t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于运输各类货物的货运集装箱。
+
+### 功能
+燃料/工质货罐：FSfuelSwitch 可在 11 种资源间切换，容量 37500，并带 USI_ModuleResourceWarehouse。
+
+### 使用场景
+储备/运输推进剂与工质，可贴舱壁省空间。
+
+### 注意事项
+只能装上述 11 类燃料资源，不能装矿石/建造材料；资源类型可切换。
+
+**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 07. 集装箱储罐 - 扁平型（1.25m）
+
+| 项 | 值 |
+|---|---|
+| 成本 | 95 |
+| 质量 | .075t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于运输各类货物的货运集装箱。
+
+### 功能
+扁平货柜：FSfuelSwitch 可在约 30 种资源（矿石 MetallicOre、Uraninite、Minerals、Karbonite、Metals、MaterialKits、SpecializedParts、Supplies 等）间切换，容量 600，带 USI_ModuleResourceWarehouse、USI_ModuleRecycleBin。
+
+### 使用场景
+基地建造材料/补给的就近储运，扁平外形贴舱壁。
+
+### 注意事项
+可切换资源类型；换装需先清空，装载后自重大。
+
+**包含模块**：`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 08. 集装箱储罐 - 扁平型（2.5m）
+
+| 项 | 值 |
+|---|---|
+| 成本 | 95 |
+| 质量 | 0.5625t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于运输各类货物的货运集装箱。
+
+### 功能
+扁平货柜：FSfuelSwitch 可在约 30 种资源间切换，容量 4500，带 USI_ModuleResourceWarehouse、USI_ModuleRecycleBin。
+
+### 使用场景
+基地建造材料/补给的就近储运，扁平外形贴舱壁。
+
+### 注意事项
+可切换资源类型；换装需先清空，装载后自重大。
+
+**包含模块**：`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 09. 集装箱储罐 - 扁平型（3.75m）
+
+| 项 | 值 |
+|---|---|
+| 成本 | 95 |
+| 质量 | 1.875t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于运输各类货物的货运集装箱。
+
+### 功能
+扁平货柜：FSfuelSwitch 可在约 30 种资源间切换，容量 15000，带 USI_ModuleResourceWarehouse、USI_ModuleRecycleBin。
+
+### 使用场景
+基地建造材料/补给的就近储运，扁平外形贴舱壁。
+
+### 注意事项
+可切换资源类型；换装需先清空，装载后自重大。
+
+**包含模块**：`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 10. 集装箱储罐 - 扁平型（5m）
+
+| 项 | 值 |
+|---|---|
+| 成本 | 95 |
+| 质量 | 4.6875t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于运输各类货物的货运集装箱。
+
+### 功能
+扁平货柜：FSfuelSwitch 可在约 30 种资源间切换，容量 37500，带 USI_ModuleResourceWarehouse、USI_ModuleRecycleBin。
+
+### 使用场景
+基地建造材料/补给的就近储运，扁平外形贴舱壁。
+
+### 注意事项
+可切换资源类型；换装需先清空，装载后自重大。
+
+**包含模块**：`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 11. 货物集装箱（1.25m）
+
+![货物集装箱（1.25m）](thumbs/C3_Kontainer_01.png)
+
+| 项 | 值 |
+|---|---|
+| 成本 | 490 |
+| 质量 | 0.25t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于运输各类资源货物的集装箱，可切换所装资源类型。
+
+### 功能
+标准货物集装箱：FSfuelSwitch 可在约 30 种资源间切换，容量 2000，带 USI_ModuleResourceWarehouse、USI_ModuleRecycleBin（大箱另有 ModuleWeightDistributableCargo）。
+
+### 使用场景
+补给车队与基地的主储运容器。
+
+### 注意事项
+可切换资源、容量大但自重高（如 04 约 16t），注意重心与推力。
+
+**包含模块**：`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 12. 货物集装箱（2.5m）
+
+| 项 | 值 |
+|---|---|
+| 成本 | 8000 |
+| 质量 | 2t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于运输各类资源货物的集装箱，可切换所装资源类型。
+
+### 功能
+标准货物集装箱：FSfuelSwitch 可在约 30 种资源间切换，容量 16000，带 USI_ModuleResourceWarehouse、USI_ModuleRecycleBin。
+
+### 使用场景
+补给车队与基地的主储运容器。
+
+### 注意事项
+可切换资源、容量大但自重高，注意重心与推力。
+
+**包含模块**：`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 13. 货物集装箱（3.75m）
+
+| 项 | 值 |
+|---|---|
+| 成本 | 25740 |
+| 质量 | 6.75t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于运输各类资源货物的集装箱，可切换所装资源类型。
+
+### 功能
+标准货物集装箱：FSfuelSwitch 可在约 30 种资源间切换，容量 54000，带 USI_ModuleResourceWarehouse、USI_ModuleRecycleBin、ModuleWeightDistributableCargo。
+
+### 使用场景
+补给车队与基地的主储运容器。
+
+### 注意事项
+可切换资源、容量大但自重高，注意重心与推力。
+
+**包含模块**：`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`、`ModuleWeightDistributableCargo`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 14. 货物集装箱（5m）
+
+![货物集装箱（5m）](thumbs/C3_Kontainer_04.png)
+
+| 项 | 值 |
+|---|---|
+| 成本 | 63360 |
+| 质量 | 16t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于运输各类资源货物的集装箱，可切换所装资源类型。
+
+### 功能
+标准货物集装箱：FSfuelSwitch 可在约 30 种资源间切换，容量 128000，带 USI_ModuleResourceWarehouse、USI_ModuleRecycleBin、ModuleWeightDistributableCargo。
+
+### 使用场景
+补给车队与基地的主储运容器。
+
+### 注意事项
+可切换资源、容量大但自重高（约 16t），注意重心与推力。
+
+**包含模块**：`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`、`ModuleWeightDistributableCargo`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 15. 物品集装箱（1.25m）
+
+![物品集装箱（1.25m）](thumbs/C3_Kontainer_INV_01.png)
+
+| 项 | 值 |
+|---|---|
+| 成本 | 3800 |
+| 质量 | 0.32t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于存放物品部件的集装箱。
+
+### 功能
+物品集装箱：ModuleInventoryPart 提供 20 个库存格、容量 2000L，存放 KIS 工具、部件与科学样本。
+
+### 使用场景
+存放建造备件/工具/样本，供 EVA 取用。
+
+### 注意事项
+存的是“物品”而非资源，格数上限 20 格；超出格数/体积无法放入。
+
+**包含模块**：`ModuleInventoryPart`
+
+---
+
+## 16. 物品集装箱（2.5m）
+
+| 项 | 值 |
+|---|---|
+| 成本 | 3800 |
+| 质量 | 2.56t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于存放物品部件的集装箱。
+
+### 功能
+物品集装箱：ModuleInventoryPart 提供 40 个库存格、容量 16000L，存放 KIS 工具、部件与科学样本。
+
+### 使用场景
+存放建造备件/工具/样本，供 EVA 取用。
+
+### 注意事项
+存的是“物品”而非资源，格数上限 40 格；超出格数/体积无法放入。
+
+**包含模块**：`ModuleInventoryPart`
+
+---
+
+## 17. 物品集装箱（3.75m）
+
+| 项 | 值 |
+|---|---|
+| 成本 | 3800 |
+| 质量 | 8.64t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于存放物品部件的集装箱。
+
+### 功能
+物品集装箱：ModuleInventoryPart 提供 54 个库存格、容量 54000L，存放 KIS 工具、部件与科学样本。
+
+### 使用场景
+存放建造备件/工具/样本，供 EVA 取用。
+
+### 注意事项
+存的是“物品”而非资源，格数上限 54 格；超出格数/体积无法放入。
+
+**包含模块**：`ModuleInventoryPart`
+
+---
+
+## 18. 物品集装箱（5m）
+
+| 项 | 值 |
+|---|---|
+| 成本 | 3800 |
+| 质量 | 20.48t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于存放物品部件的集装箱。
+
+### 功能
+物品集装箱：ModuleInventoryPart 提供 128 个库存格、容量 128000L，存放 KIS 工具、部件与科学样本。
+
+### 使用场景
+存放建造备件/工具/样本，供 EVA 取用。
+
+### 注意事项
+存的是“物品”而非资源，格数上限 128 格；超出格数/体积无法放入。
+
+**包含模块**：`ModuleInventoryPart`
+
+---
+
+## 19. 物品集装箱（收纳包）
+
+| 项 | 值 |
+|---|---|
+| 成本 | 3800 |
+| 质量 | 0.08t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于存放物品部件的径向收纳包。
+
+### 功能
+径向物品收纳包：ModuleInventoryPart 5 格、容量 500L，质量 0.08t，可贴外壳收纳物品部件。
+
+### 使用场景
+随身/贴壳的小型零件包。
+
+### 注意事项
+格数少（5 格），只适合装零散小件。
+
+**包含模块**：`ModuleInventoryPart`
+
+---
+
+## 20. 集装箱储罐 - 四联圆桶（1.8m x 7.5m）
+
+| 项 | 值 |
+|---|---|
+| 成本 | 405 |
+| 质量 | 1.75t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于运输各类货物的货运集装箱。
+
+### 功能
+四联圆桶燃料罐（1.8m×7.5m）：FSfuelSwitch 可在 11 种燃料资源间切换，容量 14000，带 USI_ModuleResourceWarehouse。
+
+### 使用场景
+桁架式储运燃料/工质。
+
+### 注意事项
+仅燃料类资源，不可装矿石/建造材料。
+
+**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 21. SK-62L 补给罐
+
+| 项 | 值 |
+|---|---|
+| 成本 | 198 |
+| 质量 | 0.06875t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：一个能塞进狭缝的鼓形补给罐——空间不够时，工程师们总能在机翼根部找到地方。
+
+### 功能
+SK-62L 鼓形补给罐：FSfuelSwitch 可在 8 种燃料/推进剂（LFO、Water、Chemicals、Mulch、LqdHydrogen、LiquidFuel、MonoPropellant、Oxidizer）间切换，容量约 550（LFO 为 49.5/60.5），带 Warehouse 与 RecycleBin。
+
+### 使用场景
+塞进机翼根部等狭缝的应急补给罐。
+
+### 注意事项
+容量很小，仅适合少量补给。
+
+**包含模块**：`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`、`ModuleWeightDistributableCargo`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 22. SK-62 补给集装箱
+
+![SK-62 补给集装箱](thumbs/MountableSupPack.png)
+
+| 项 | 值 |
+|---|---|
+| 成本 | 770 |
+| 质量 | 0.06875t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：扁平化的补给包，贴在船壳上几乎不占空间。坎巴拉人的原则：只要还能外挂，就不算超重。
+
+### 功能
+SK-62 扁平补给集装箱：FSfuelSwitch 可在约 30 种资源间切换，容量约 550，带 Warehouse、RecycleBin、WeightDistributableCargo。
+
+### 使用场景
+贴壳几乎不占空间的补给包。
+
+### 注意事项
+可切换资源、容量小，适合补缺。
+
+**包含模块**：`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`、`ModuleWeightDistributableCargo`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 23. 核燃料储罐
+
+| 项 | 值 |
+|---|---|
+| 成本 | 269500 |
+| 质量 | 0.1t |
+| 制造商 | USI-后勤部门 |
+| 可存储 | 富铀(300) |
+
+**描述**：用于储存核燃料的专用储罐。
+
+### 功能
+核燃料储罐：存 EnrichedUranium（maxAmount 300），带 USI_ModuleResourceWarehouse、RecycleBin、WeightDistributableCargo。
+
+### 使用场景
+核反应堆/核热引擎的燃料供给。
+
+### 注意事项
+只装浓缩铀，不可切换资源。
+
+**包含模块**：`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`、`ModuleWeightDistributableCargo`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 24. 核燃料储罐（大型）
+
+| 项 | 值 |
+|---|---|
+| 成本 | 2156000 |
+| 质量 | 0.8t |
+| 制造商 | USI-后勤部门 |
+| 可存储 | 富铀(2400) |
+
+**描述**：用于储存核燃料的大型专用储罐。
+
+### 功能
+大型核燃料储罐：存 EnrichedUranium（maxAmount 2400），带 Warehouse/RecycleBin/WeightDistributableCargo，质量 0.8t。
+
+### 使用场景
+大型核动力基地/舰队的燃料库。
+
+### 注意事项
+仅装浓缩铀，不可切换。
+
+**包含模块**：`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`、`ModuleWeightDistributableCargo`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 25. MK-V 鞍式储罐
+
+| 项 | 值 |
+|---|---|
+| 成本 | 450 |
+| 质量 | 0.15625t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：当你只需要少量补给、又懒得改动主结构时，这东西就是救急用的。价格便宜到可以随便扔。
+
+### 功能
+MK-V 鞍式储罐：FSfuelSwitch 可在 8 种燃料/推进剂间切换，容量约 1250（LFO 为 112.5/137.5），径向贴壳安装。
+
+### 使用场景
+只需少量补给、不想改主结构的应急油罐。
+
+### 注意事项
+容量小、可切换资源；径向安装不占轴向节点。
+
+**包含模块**：`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`、`ModuleWeightDistributableCargo`、`ModuleCargoPart`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 26. MK-V 补给便携包
+
+| 项 | 值 |
+|---|---|
+| 成本 | 1750 |
+| 质量 | 0.15625t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：给短途任务准备的应急口粮包。设计初衷：让那些"再飞五分钟"的飞行员不至于饿着回来。
+
+### 功能
+MK-V 补给便携包：FSfuelSwitch 可在约 30 种资源间切换，容量 1250，带 Warehouse、RecycleBin 与 ModuleCargoPart（可被 KIS 收纳携带）。
+
+### 使用场景
+短途任务的应急口粮/补给。
+
+### 注意事项
+可切换资源；因带 CargoPart 可装进库存随身带。
+
+**包含模块**：`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`、`ModuleWeightDistributableCargo`、`ModuleCargoPart`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 27. 集装箱储罐 - 圆形（0.313m）
+
+| 项 | 值 |
+|---|---|
+| 成本 | 95 |
+| 质量 | 0.05625t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于运输各类货物的货运集装箱。
+
+### 功能
+圆形燃料罐：FSfuelSwitch 可在 11 种燃料资源间切换，容量 450，带 USI_ModuleResourceWarehouse。
+
+### 使用场景
+轨道拖船、着陆器、深空加油站的储罐。
+
+### 注意事项
+仅燃料类资源；大罐容积大气罐质量也高。
+
+**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 28. 集装箱储罐 - 圆形（1.8m）
+
+| 项 | 值 |
+|---|---|
+| 成本 | 405 |
+| 质量 | 0.4375t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于运输各类货物的货运集装箱。
+
+### 功能
+圆形燃料罐：FSfuelSwitch 可在 11 种燃料资源间切换，容量 3500，带 USI_ModuleResourceWarehouse。
+
+### 使用场景
+轨道拖船、着陆器、深空加油站的储罐。
+
+### 注意事项
+仅燃料类资源；大罐容积大气罐质量也高。
+
+**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 29. 集装箱储罐 - 圆形（3.75m）
+
+| 项 | 值 |
+|---|---|
+| 成本 | 2640 |
+| 质量 | 3.75t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于运输各类货物的货运集装箱。
+
+### 功能
+圆形燃料罐：FSfuelSwitch 可在 11 种燃料资源间切换，容量 30000，带 USI_ModuleResourceWarehouse。
+
+### 使用场景
+轨道拖船、着陆器、深空加油站的储罐。
+
+### 注意事项
+仅燃料类资源；大罐容积大气罐质量也高。
+
+**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 30. 集装箱储罐 - 圆形（5.6m）
+
+| 项 | 值 |
+|---|---|
+| 成本 | 8875 |
+| 质量 | 12.5t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于运输各类货物的货运集装箱。
+
+### 功能
+圆形燃料罐：FSfuelSwitch 可在 11 种燃料资源间切换，容量 100000，带 USI_ModuleResourceWarehouse。
+
+### 使用场景
+轨道拖船、着陆器、深空加油站的储罐。
+
+### 注意事项
+仅燃料类资源；大罐容积大气罐质量也高。
+
+**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 31. 集装箱储罐 - 圆形（7.5m）
+
+| 项 | 值 |
+|---|---|
+| 成本 | 20400 |
+| 质量 | 28.75t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于运输各类货物的货运集装箱。
+
+### 功能
+圆形燃料罐：FSfuelSwitch 可在 11 种燃料资源间切换，容量 230000，带 USI_ModuleResourceWarehouse。
+
+### 使用场景
+轨道拖船、着陆器、深空加油站的储罐。
+
+### 注意事项
+仅燃料类资源；大罐容积大气罐质量也高。
+
+**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 32. 集装箱储罐 - 圆形（11m）
+
+![集装箱储罐 - 圆形（11m）](thumbs/C3_RTank_06.png)
+
+| 项 | 值 |
+|---|---|
+| 成本 | 66600 |
+| 质量 | 93.75t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于运输各类货物的货运集装箱。
+
+### 功能
+圆形燃料罐：FSfuelSwitch 可在 11 种燃料资源间切换，容量 750000，带 USI_ModuleResourceWarehouse。
+
+### 使用场景
+轨道拖船、着陆器、深空加油站的储罐。
+
+### 注意事项
+仅燃料类资源；大罐容积大气罐质量也高。
+
+**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 33. 集装箱储罐 - 圆形（15m）
+
+| 项 | 值 |
+|---|---|
+| 成本 | 159750 |
+| 质量 | 225t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于运输各类货物的货运集装箱。
+
+### 功能
+圆形燃料罐：FSfuelSwitch 可在 11 种燃料资源间切换，容量 1800000，带 USI_ModuleResourceWarehouse。
+
+### 使用场景
+轨道拖船、着陆器、深空加油站的储罐。
+
+### 注意事项
+仅燃料类资源；大罐容积大气罐质量也高。
+
+**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 34. 集装箱收纳包
+
+| 项 | 值 |
+|---|---|
+| 成本 | 95 |
+| 质量 | 0.05625t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于运输各类货物的径向收纳包。
+
+### 功能
+集装箱收纳包：FSfuelSwitch 可在约 30 种资源间切换，容量约 250，带 Warehouse 与 RecycleBin。
+
+### 使用场景
+贴壳的小件储运包。
+
+### 注意事项
+容量小、可切换资源。
+
+**包含模块**：`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`、`ModuleWeightDistributableCargo`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 35. 集装箱储罐（1.25m）
+
+| 项 | 值 |
+|---|---|
+| 成本 | 345 |
+| 质量 | 0.3125t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于运输各类货物的货运集装箱。
+
+### 功能
+标准圆筒燃料罐：FSfuelSwitch 可在 11 种燃料资源间切换，容量 2500，带 USI_ModuleResourceWarehouse。
+
+### 使用场景
+着陆器、地面站的主油箱。
+
+### 注意事项
+仅燃料类资源；大罐自重大，注意发射/着陆质量。
+
+**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 36. 集装箱储罐（2.5m）
+
+| 项 | 值 |
+|---|---|
+| 成本 | 1770 |
+| 质量 | 2.5t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于运输各类货物的货运集装箱。
+
+### 功能
+标准圆筒燃料罐：FSfuelSwitch 可在 11 种燃料资源间切换，容量 20000，带 USI_ModuleResourceWarehouse。
+
+### 使用场景
+着陆器、地面站的主油箱。
+
+### 注意事项
+仅燃料类资源；大罐自重大，注意发射/着陆质量。
+
+**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 37. 集装箱储罐（3.75m）
+
+| 项 | 值 |
+|---|---|
+| 成本 | 5770 |
+| 质量 | 8.125t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于运输各类货物的货运集装箱。
+
+### 功能
+标准圆筒燃料罐：FSfuelSwitch 可在 11 种燃料资源间切换，容量 65000，带 USI_ModuleResourceWarehouse。
+
+### 使用场景
+着陆器、地面站的主油箱。
+
+### 注意事项
+仅燃料类资源；大罐自重大，注意发射/着陆质量。
+
+**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+
+## 38. 集装箱储罐（5m）
+
+| 项 | 值 |
+|---|---|
+| 成本 | 14200 |
+| 质量 | 20t |
+| 制造商 | USI-后勤部门 |
+
+**描述**：用于运输各类货物的货运集装箱。
+
+### 功能
+标准圆筒燃料罐：FSfuelSwitch 可在 11 种燃料资源间切换，容量 160000，带 USI_ModuleResourceWarehouse。
+
+### 使用场景
+着陆器、地面站的主油箱。
+
+### 注意事项
+仅燃料类资源；大罐自重大，注意发射/着陆质量。
+
+**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+
+**右键菜单**（`USI_ModuleResourceWarehouse`）：
+
+- 读数：行星仓库
+- 读数：本地仓库
+
+---
+

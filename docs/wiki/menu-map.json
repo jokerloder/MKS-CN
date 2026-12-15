@@ -1,0 +1,345 @@
+{
+ "USI_SwappableBay": {
+  "menu": [
+   "字段 · 配方：",
+   "事件 · B1：安装 [无]",
+   "事件 · B1：下一个配置",
+   "事件 · B1：上一个配置"
+  ],
+  "actions": []
+ },
+ "ModulePowerDistributor": {
+  "menu": [
+   "字段 · PDU 范围"
+  ],
+  "actions": []
+ },
+ "ModulePowerCoupler": {
+  "menu": [
+   "字段 · 电力耦合器"
+  ],
+  "actions": []
+ },
+ "USI_ModuleResourceWarehouse": {
+  "menu": [
+   "字段 · 行星仓库",
+   "字段 · 本地仓库"
+  ],
+  "actions": []
+ },
+ "USI_ModuleRecycleablePart": {
+  "menu": [
+   "事件 · 报废部件"
+  ],
+  "actions": []
+ },
+ "USI_ModuleDemolition": {
+  "menu": [
+   "事件 · 报废部件",
+   "事件 · 报废舱段",
+   "事件 · 报废飞行器"
+  ],
+  "actions": []
+ },
+ "USIAnimation": {
+  "menu": [
+   "字段 · 已展开",
+   "事件 · 展开",
+   "事件 · 收回"
+  ],
+  "actions": [
+   "动作组 · Deploy Module",
+   "动作组 · Retract Module",
+   "动作组 · Toggle Module"
+  ]
+ },
+ "AbstractDeployModule": {
+  "menu": [
+   "字段 · 支付",
+   "事件 · 部署脚架",
+   "事件 · 存储资源",
+   "事件 · 收回脚架"
+  ],
+  "actions": [
+   "动作组 · 部署脚架",
+   "动作组 · 存储资源",
+   "动作组 · 收回脚架",
+   "动作组 · 切换部署脚架/收回脚架"
+  ]
+ },
+ "FloaterModule": {
+  "menu": [
+   "字段 · 浮力",
+   "字段 · 泵速",
+   "字段 · 当前浮力",
+   "事件 · 展开",
+   "事件 · 收回"
+  ],
+  "actions": [
+   "动作组 · 展开",
+   "动作组 · Retract",
+   "动作组 · Toggle",
+   "动作组 · More Buoyancy",
+   "动作组 · Less Buoyancy"
+  ]
+ },
+ "LifeBoat": {
+  "menu": [
+   "事件 · 充气救生艇"
+  ],
+  "actions": [
+   "动作组 · Evacuate"
+  ]
+ },
+ "ModuleAirbag": {
+  "menu": [
+   "事件 · 充气气囊",
+   "事件 · 放气气囊"
+  ],
+  "actions": [
+   "动作组 · Inflate",
+   "动作组 · Deflate",
+   "动作组 · Disconnect"
+  ]
+ },
+ "ModuleAnimationExtended": {
+  "menu": [],
+  "actions": [
+   "动作组 · Increase Clamp",
+   "动作组 · Decrease Clamp"
+  ]
+ },
+ "ModuleBallast": {
+  "menu": [
+   "字段 · 压载"
+  ],
+  "actions": []
+ },
+ "ModuleWeightDistributor": {
+  "menu": [
+   "事件 · 关闭重量转移",
+   "事件 · 启用重量转移"
+  ],
+  "actions": []
+ },
+ "USIModuleHitch": {
+  "menu": [
+   "事件 · 解锁铰链"
+  ],
+  "actions": [
+   "动作组 · Lock Hinge",
+   "动作组 · Unlock Hinge",
+   "动作组 · Toggle Hinge Lock"
+  ]
+ },
+ "USIModuleRotator": {
+  "menu": [
+   "字段 · 速度",
+   "字段 · 扭矩",
+   "事件 · 反向",
+   "事件 · 启动"
+  ],
+  "actions": [
+   "动作组 · Forward Direction",
+   "动作组 · Reverse Direction",
+   "动作组 · Toggle Direction",
+   "动作组 · Start Rotation",
+   "动作组 · Stop Rotation",
+   "动作组 · Toggle Rotation"
+  ]
+ },
+ "USI_BaseAnchor": {
+  "menu": [
+   "事件 · 放下锚",
+   "事件 · 收起锚"
+  ],
+  "actions": []
+ },
+ "USI_DropTank": {
+  "menu": [
+   "事件 · 关闭自动抛弃"
+  ],
+  "actions": []
+ },
+ "USI_InertialDampener": {
+  "menu": [
+   "事件 · 地面系绳"
+  ],
+  "actions": [
+   "动作组 · 关闭地面系绳",
+   "动作组 · 启用地面系绳",
+   "动作组 · 切换地面系绳"
+  ]
+ },
+ "USI_ModuleFieldRepair": {
+  "menu": [
+   "事件 · 执行维护"
+  ],
+  "actions": []
+ },
+ "USI_ModuleTorchDrive": {
+  "menu": [
+   "字段 · 火炬引擎节流（%）"
+  ],
+  "actions": []
+ },
+ "USI_PulseDrive": {
+  "menu": [
+   "事件 · 上一种燃料",
+   "事件 · 下一种燃料"
+  ],
+  "actions": []
+ },
+ "MKSModule": {
+  "menu": [
+   "字段 · 效率调节"
+  ],
+  "actions": []
+ },
+ "ModuleOrbitalLogistics": {
+  "menu": [
+   "字段 · 可用传输积分",
+   "事件 · 轨道物流"
+  ],
+  "actions": []
+ },
+ "ModuleColonyRewards": {
+  "menu": [
+   "事件 · 查看殖民地奖励"
+  ],
+  "actions": []
+ },
+ "ModuleResourceSurveyor": {
+  "menu": [
+   "事件 · 扫描资源矿脉"
+  ],
+  "actions": []
+ },
+ "SpaceAcademy": {
+  "menu": [
+   "事件 · 进行训练"
+  ],
+  "actions": []
+ },
+ "ModuleCryoFreezer": {
+  "menu": [
+   "字段 · 低温舱已激活？",
+   "字段 · 低温舱计时：",
+   "字段 · 低温舱稳定性：",
+   "事件 · 进入低温冷冻"
+  ],
+  "actions": []
+ },
+ "USILS_KolonyGrowthModule": {
+  "menu": [
+   "字段 · 殖民地繁衍",
+   "字段 · 下个生日"
+  ],
+  "actions": []
+ },
+ "ModuleKonFabricator": {
+  "menu": [
+   "事件 · 建造机"
+  ],
+  "actions": []
+ },
+ "ModuleDekonstructor": {
+  "menu": [
+   "事件 · 拆解回收"
+  ],
+  "actions": []
+ },
+ "ModuleWeldablePort": {
+  "menu": [
+   "事件 · 压缩部件",
+   "事件 · 压缩部件（旋转）",
+   "事件 · 重置获取",
+   "事件 · 多重焊接",
+   "字段 · 端口力度",
+   "字段 · 端口扭矩",
+   "字段 · 端口滚转",
+   "字段 · 端口范围",
+   "字段 · 角度",
+   "字段 · 吸附"
+  ],
+  "actions": []
+ },
+ "ModuleMagneticNode": {
+  "menu": [
+   "字段 · 磁力强度",
+   "事件 · 启用磁铁",
+   "事件 · 停用磁铁",
+   "事件 · 启用瞄准",
+   "事件 · 停用瞄准"
+  ],
+  "actions": [
+   "动作组 · Increase Power",
+   "动作组 · Decrease Power",
+   "动作组 · Toggle Magnets"
+  ]
+ },
+ "ModuleGroundAnchor": {
+  "menu": [
+   "事件 · 锚定",
+   "事件 · 解除锚定"
+  ],
+  "actions": []
+ },
+ "ModuleCounterweight": {
+  "menu": [
+   "事件 · 装载压舱物",
+   "事件 · 卸载压舱物"
+  ],
+  "actions": []
+ },
+ "ModuleServo": {
+  "menu": [],
+  "actions": [
+   "动作组 · Increase Speed",
+   "动作组 · Decrease Speed"
+  ]
+ },
+ "ModulePiston": {
+  "menu": [
+   "事件 · 伸出",
+   "事件 · 收回"
+  ],
+  "actions": [
+   "动作组 · Extend Piston",
+   "动作组 · Retract Piston"
+  ]
+ },
+ "ModuleFlexiLegServo": {
+  "menu": [
+   "字段 · 角度"
+  ],
+  "actions": []
+ },
+ "ModuleServoConfig": {
+  "menu": [
+   "事件 · 设置配置"
+  ],
+  "actions": [
+   "动作组 · Set Config"
+  ]
+ },
+ "ModuleKonstructionForeman": {
+  "menu": [
+   "事件 · 启用建造系统"
+  ],
+  "actions": []
+ },
+ "AbstractKonstructorModule": {
+  "menu": [
+   "事件 · 打开建造工坊"
+  ],
+  "actions": []
+ },
+ "ModuleFlexiLegController": {
+  "menu": [
+   "事件 · 启用控制器",
+   "事件 · 停用控制器"
+  ],
+  "actions": []
+ }
+}
