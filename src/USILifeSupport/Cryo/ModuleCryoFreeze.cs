@@ -40,16 +40,16 @@ namespace LifeSupport.Cryo
         [KSPField(isPersistant = true)]
         public bool FirstFreeze = false;    //Was this our first time use?
 
-        [KSPField(guiName = "CryoTank Active?", guiActive = true, isPersistant = true)]
+        [KSPField(guiName = "#LOC_USI_Cryo_Active", guiActive = true, isPersistant = true)]
         public bool FreezerEngaged = false; //Is the freezer on?
 
-        [KSPField(guiName = "CryoTank Timer:", guiActive = true)]
+        [KSPField(guiName = "#LOC_USI_Cryo_Timer", guiActive = true)]
         public string CryoTime;
 
-        [KSPField(guiName = "CryoTank Stability:", guiActive = true)]
+        [KSPField(guiName = "#LOC_USI_Cryo_Stability", guiActive = true)]
         public string CryoMargin;
 
-        [KSPEvent(guiActive = true, guiName = "Enter CryoFreeze", active = true)]
+        [KSPEvent(guiActive = true, guiName = "#LOC_USI_Cryo_Enter", active = true)]
         public void CryoFreeze()
         {
             ToggleFreezer(!FreezerEngaged);
@@ -110,9 +110,9 @@ namespace LifeSupport.Cryo
         private void SetMenu()
         {
             if (FreezerEngaged)
-                Events["CryoFreeze"].guiName = "Unfreeze Kerbals";
+                Events["CryoFreeze"].guiName = "#LOC_USI_Cryo_Unfreeze";
             else
-                Events["CryoFreeze"].guiName = "Freeze Kerbals";
+                Events["CryoFreeze"].guiName = "#LOC_USI_Cryo_Freeze";
 
             MonoUtilities.RefreshContextWindows(part); 
         }

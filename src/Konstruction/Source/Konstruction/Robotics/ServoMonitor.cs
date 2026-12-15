@@ -89,7 +89,7 @@ namespace Konstruction
 
         private void Ondraw()
         {
-            _windowPosition = GUILayout.Window(10, _windowPosition, OnWindow, "Servo Controller", _windowStyle);
+            _windowPosition = GUILayout.Window(10, _windowPosition, OnWindow, Localizer.Format("#LOC_USI_Konstruct_Servo_Title"), _windowStyle);
         }
 
         private void OnWindow(int windowId)

@@ -45,7 +45,7 @@ namespace Konstruction
             }
         }
 
-        [KSPEvent(guiName = "Extend", guiActive = true, externalToEVAOnly = true, guiActiveEditor = true, active = true, guiActiveUnfocused = true, unfocusedRange = 3.0f)]
+        [KSPEvent(guiName = "#LOC_USI_Piston_Extend", guiActive = true, externalToEVAOnly = true, guiActiveEditor = true, active = true, guiActiveUnfocused = true, unfocusedRange = 3.0f)]
         public void ExtendPiston()
         {
             if (aniTime < 1f)
@@ -56,7 +56,7 @@ namespace Konstruction
             }
         }
 
-        [KSPEvent(guiName = "Retract", guiActive = true, externalToEVAOnly = true, guiActiveEditor = false, active = true, guiActiveUnfocused = true, unfocusedRange = 3.0f)]
+        [KSPEvent(guiName = "#LOC_USI_Piston_Retract", guiActive = true, externalToEVAOnly = true, guiActiveEditor = false, active = true, guiActiveUnfocused = true, unfocusedRange = 3.0f)]
         public void RetractPiston()
         {
             if (aniTime > 0f)

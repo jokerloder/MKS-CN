@@ -14,7 +14,7 @@ namespace Konstruction
         //A series of transforms and their increments
         [KSPField] public string transformConfig;
 
-        [KSPField(guiName = "Angle", isPersistant = true, guiActive = true, guiActiveEditor = true),
+        [KSPField(guiName = "#LOC_USI_FL_Angle", isPersistant = true, guiActive = true, guiActiveEditor = true),
          UI_FloatRange(stepIncrement = 1f, maxValue = 100f, minValue = 0f)] public float servoPercent = 0f;
 
         [KSPField] public float servoSpeed = 0.1f;

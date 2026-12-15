@@ -13,19 +13,19 @@ namespace Konstruction
     [KSPModule("#LOC_USI_Module_WeldablePort")]
     public class ModuleWeldablePort : PartModule
     {
-        [KSPEvent(active = true, guiActive = true, guiActiveEditor = false, guiActiveUnfocused = true, unfocusedRange = 10, guiName = "Compress Parts")]
+        [KSPEvent(active = true, guiActive = true, guiActiveEditor = false, guiActiveUnfocused = true, unfocusedRange = 10, guiName = "#LOC_USI_Weld_Compress")]
         public void CompressParts()
         {
             MergeParts(true,false);
         }
 
-        [KSPEvent(active = true, guiActive = true, guiActiveEditor = false, guiActiveUnfocused = true, unfocusedRange = 10, guiName = "Compress Parts (Rotate)")]
+        [KSPEvent(active = true, guiActive = true, guiActiveEditor = false, guiActiveUnfocused = true, unfocusedRange = 10, guiName = "#LOC_USI_Weld_CompressRot")]
         public void CompressPartsRot()
         {
             MergeParts(true, true);
         }
 
-        [KSPEvent(active = true, guiActive = true, guiActiveEditor = false, guiActiveUnfocused = true, unfocusedRange = 10, guiName = "Reset Acquire")]
+        [KSPEvent(active = true, guiActive = true, guiActiveEditor = false, guiActiveUnfocused = true, unfocusedRange = 10, guiName = "#LOC_USI_Weld_Reset")]
         public void ResetAcquire()
         {
             //Clear the 'Other Node' on both ports
@@ -36,7 +36,7 @@ namespace Konstruction
             }
         }
 
-        [KSPEvent(active = true, guiActive = true, guiActiveEditor = false, guiActiveUnfocused = true, unfocusedRange = 10, guiName = "Multi-Weld")]
+        [KSPEvent(active = true, guiActive = true, guiActiveEditor = false, guiActiveUnfocused = true, unfocusedRange = 10, guiName = "#LOC_USI_Weld_Multi")]
         public void MultiWeld()
         {
             //we're going to start by welding every other port other than this.
@@ -66,16 +66,16 @@ namespace Konstruction
             }
         }
 
-        [KSPField(guiName = "Port Force", isPersistant = true, guiActive = true, guiActiveEditor = false), UI_FloatRange(stepIncrement = 0.5f, maxValue = 20f, minValue = 0f)]
+        [KSPField(guiName = "#LOC_USI_Weld_Force", isPersistant = true, guiActive = true, guiActiveEditor = false), UI_FloatRange(stepIncrement = 0.5f, maxValue = 20f, minValue = 0f)]
         public float portForce = 2;
 
-        [KSPField(guiName = "Port Torque", isPersistant = true, guiActive = true, guiActiveEditor = false), UI_FloatRange(stepIncrement = 0.5f, maxValue = 20, minValue = 0f)]
+        [KSPField(guiName = "#LOC_USI_Weld_Torque", isPersistant = true, guiActive = true, guiActiveEditor = false), UI_FloatRange(stepIncrement = 0.5f, maxValue = 20, minValue = 0f)]
         public float portTorque = 2;
 
-        [KSPField(guiName = "Port Roll", isPersistant = true, guiActive = true, guiActiveEditor = false), UI_FloatRange(stepIncrement = 0.5f, maxValue = 20, minValue = 0f)]
+        [KSPField(guiName = "#LOC_USI_Weld_Roll", isPersistant = true, guiActive = true, guiActiveEditor = false), UI_FloatRange(stepIncrement = 0.5f, maxValue = 20, minValue = 0f)]
         public float portRoll = 0;
 
-        [KSPField(guiName = "Port Range", isPersistant = true, guiActive = true, guiActiveEditor = false), UI_FloatRange(stepIncrement = 0.1f, maxValue = 5f, minValue = 0f)]
+        [KSPField(guiName = "#LOC_USI_Weld_Range", isPersistant = true, guiActive = true, guiActiveEditor = false), UI_FloatRange(stepIncrement = 0.1f, maxValue = 5f, minValue = 0f)]
         public float portRange = 0.5f;
 
         [KSPField(guiName = "#LOC_USI_Konstruct_Weld_Angle", isPersistant = true, guiActive = true, guiActiveEditor = false), UI_FloatRange(stepIncrement = 15f, maxValue = 180f, minValue = 0f)]

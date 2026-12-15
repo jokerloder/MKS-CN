@@ -21,7 +21,7 @@ namespace Konstruction
             SetConfig();
         }
 
-        [KSPEvent(guiName = "Set Config", guiActive = true, guiActiveEditor = true)]
+        [KSPEvent(guiName = "#LOC_USI_Servo_SetConfig", guiActive = true, guiActiveEditor = true)]
         public void SetConfig()
         {
              //We're essentially setting goals and turning on a bunch of servos.

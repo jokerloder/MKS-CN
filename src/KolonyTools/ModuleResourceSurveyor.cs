@@ -48,7 +48,7 @@ namespace KolonyTools
 
         private ModuleAnimationGroup _ani;
 
-        [KSPEvent(guiActive = true, guiName = "Scan for resource lodes", active = true)]
+        [KSPEvent(guiActive = true, guiName = "#LOC_USI_Surveyor_Scan", active = true)]
         public void ResourceScan()
         {
             PerformScan();

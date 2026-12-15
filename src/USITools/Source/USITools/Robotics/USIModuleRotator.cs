@@ -172,7 +172,7 @@ namespace USITools
         /// <summary>
         /// Starts and stops rotation.
         /// </summary>
-        [KSPEvent(guiActive = true, guiActiveEditor = false, guiName = "Start")]
+        [KSPEvent(guiActive = true, guiActiveEditor = false, guiName = "#LOC_USI_Tools_Rot_Start")]
         public void StartStopToggleEvent()
         {
             StartStopToggle(!IsRunning);

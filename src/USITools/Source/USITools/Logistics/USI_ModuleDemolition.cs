@@ -99,7 +99,7 @@ namespace USITools
                     var res = PartResourceLibrary.Instance.GetDefinition(ResourceName);
                     double resAmount = part.mass/res.density*Efficiency;
                     ScreenMessages.PostScreenMessage(
-                        String.Format("You disassemble the {0} into {1:0.00} units of {2}", part.partInfo.title,
+                        String.Format(Localizer.Format("#LOC_USI_Tools_Demolish_Into"), part.partInfo.title,
                             resAmount, ResourceName), 5f, ScreenMessageStyle.UPPER_CENTER);
                     PushResources(ResourceName, resAmount);
                 }
@@ -155,7 +155,7 @@ namespace USITools
             }
             if (amount > 1f)
             {
-                ScreenMessages.PostScreenMessage(String.Format("{0:0} units of {1} were lost due to lack of recycle space", amount, ResourceName), 5f, ScreenMessageStyle.UPPER_CENTER);
+                ScreenMessages.PostScreenMessage(String.Format(Localizer.Format("#LOC_USI_Tools_Demolish_Lost"), amount, ResourceName), 5f, ScreenMessageStyle.UPPER_CENTER);
             }
         }
     }

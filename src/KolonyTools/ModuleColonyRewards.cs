@@ -6,7 +6,7 @@ namespace KolonyTools
     [KSPModule("#LOC_USI_Module_ColonyRewards")]
     public class ModuleColonyRewards : PartModule
     {
-        [KSPEvent (active = true, guiActive = true, guiName = "Check Kolony Rewards")]
+        [KSPEvent (active = true, guiActive = true, guiName = "#LOC_USI_Kolony_Rewards_Check")]
         private void CheckRewards()
         {
             if (!HighLogic.LoadedSceneIsFlight)
@@ -40,7 +40,7 @@ namespace KolonyTools
                 if (sci > 1)
                 {
                     ResearchAndDevelopment.Instance.AddScience((float)sci, TransactionReasons.ContractReward);
-                    var msg = String.Format("Added {0:n2} Science", sci);
+                    var msg = String.Format(Localizer.Format("#LOC_USI_Kolony_AddedScience"), sci);
                     ScreenMessages.PostScreenMessage(msg, 5f, ScreenMessageStyle.UPPER_CENTER);
                 }
 
@@ -50,7 +50,7 @@ namespace KolonyTools
                 if (fun > 1)
                 {
                     Funding.Instance.AddFunds(fun, TransactionReasons.ContractReward);
-                    var msg = String.Format("Added {0:n2} Funds", fun);
+                    var msg = String.Format(Localizer.Format("#LOC_USI_Kolony_AddedFunds"), fun);
                     ScreenMessages.PostScreenMessage(msg, 5f, ScreenMessageStyle.UPPER_CENTER);
                 }
             }

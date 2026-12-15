@@ -26,7 +26,7 @@ namespace Konstruction
             anchorPoint = part.FindModelTransform(anchorTransform);
         }
 
-        [KSPEvent(guiActive = true, guiName = "Anchor")]
+        [KSPEvent(guiActive = true, guiName = "#LOC_USI_GA_Anchor")]
         private void Anchor()
         {
             isAnchored = true;
@@ -40,7 +40,7 @@ namespace Konstruction
             Events["UnAnchor"].guiActive = true;
         }
 
-        [KSPEvent(guiActive = false, guiName = "UnAnchor")]
+        [KSPEvent(guiActive = false, guiName = "#LOC_USI_GA_Unanchor")]
         private void UnAnchor()
         {
             isAnchored = false;

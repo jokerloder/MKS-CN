@@ -7,7 +7,7 @@ namespace Konstruction
     public class ModuleCounterweight : PartModule
     {
         //Quick and hacky...
-        [KSPEvent(guiActive = false, guiName = "Load Ballast")]
+        [KSPEvent(guiActive = false, guiName = "#LOC_USI_CW_Load")]
         public void LoadBallast()
         {
             ScreenMessages.PostScreenMessage(Localizer.Format("#LOC_USI_Konstruct_Counterweight_Load"));
@@ -15,7 +15,7 @@ namespace Konstruction
             ToggleLoadBallast(false);
         }
 
-        [KSPEvent(guiActive = false, guiName = "Unload Ballast")]
+        [KSPEvent(guiActive = false, guiName = "#LOC_USI_CW_Unload")]
         public void UnloadBallast()
         {
             ScreenMessages.PostScreenMessage(Localizer.Format("#LOC_USI_Konstruct_Counterweight_Unload"));

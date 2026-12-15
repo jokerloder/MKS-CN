@@ -16,7 +16,7 @@ namespace KolonyTools
         [KSPField]
         public int MaxLevelLanded = 3; //Any other body
 
-        [KSPEvent(guiActive = true, guiName = "Conduct Training", active = true)]
+        [KSPEvent(guiActive = true, guiName = "#LOC_USI_Academy_Train", active = true)]
         public void Training()
         {
             foreach (ProtoCrewMember crew in vessel.GetVesselCrew())

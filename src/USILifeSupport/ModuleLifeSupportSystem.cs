@@ -752,7 +752,7 @@ namespace LifeSupport
                 }
 
                 if (foundSupplies)
-                    ScreenMessages.PostScreenMessage("Supply containers unlocked...", 5f, ScreenMessageStyle.UPPER_CENTER);
+                    ScreenMessages.PostScreenMessage(Localizer.Format("#LOC_USI_LS_ContainersUnlocked"), 5f, ScreenMessageStyle.UPPER_CENTER);
             }
         }
 

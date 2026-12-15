@@ -9,14 +9,14 @@ namespace Konstruction
         [KSPField(isPersistant = true)]
         public bool isActiveController = false;
 
-        [KSPEvent(guiActive = true, guiActiveEditor = true, guiName = "Enable Controller")]
+        [KSPEvent(guiActive = true, guiActiveEditor = true, guiName = "#LOC_USI_FLC_On")]
         public void EnableController()
         {
             isActiveController = true;
             ToggleController();
         }
 
-        [KSPEvent(guiActive = false, guiActiveEditor = false, guiName = "Disable Controller")]
+        [KSPEvent(guiActive = false, guiActiveEditor = false, guiName = "#LOC_USI_FLC_Off")]
         public void DisableController()
         {
             isActiveController = false;

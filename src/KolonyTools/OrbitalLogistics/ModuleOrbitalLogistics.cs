@@ -19,7 +19,7 @@ namespace KolonyTools
         [KSPField(isPersistant = false, guiActive = false)]
         public float MaxTransferMass = 1000000f;
 
-        [KSPField(isPersistant = false, guiActive = true, guiName = "Available T-Credits")]
+        [KSPField(isPersistant = false, guiActive = true, guiName = "#LOC_USI_OL_TCredits")]
         public string TransportCredits;
         #endregion
 
@@ -39,7 +39,7 @@ namespace KolonyTools
         /// <summary>
         /// Click handler for right-click menu in game.
         /// </summary>
-        [KSPEvent(name = "Orbital Logistics", isDefault = false, guiActive = true, guiName = "Orbital Logistics")]
+        [KSPEvent(name = "Orbital Logistics", isDefault = false, guiActive = true, guiName = "#LOC_USI_OL_Title")]
         public void OpenWindow()
         {
             if (_mainGui == null)

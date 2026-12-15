@@ -40,7 +40,7 @@ namespace USITools
             if (!_blackList.Contains(part.partName))
             {
                 ScreenMessages.PostScreenMessage(
-                    String.Format("You disassemble the {0} into {1:0.00} units of {2}", part.name, resAmount,
+                    String.Format(Localizer.Format("#LOC_USI_Tools_Demolish_Into"), part.name, resAmount,
                         ResourceName), 5f, ScreenMessageStyle.UPPER_CENTER);
                 PushResources(ResourceName, resAmount);
             }
@@ -90,7 +90,7 @@ namespace USITools
             }
             if (amount > 1f)
             {
-                ScreenMessages.PostScreenMessage(String.Format("{0:0} units of {1} were lost due to lack of recycle space", amount, ResourceName), 5f, ScreenMessageStyle.UPPER_CENTER);
+                ScreenMessages.PostScreenMessage(String.Format(Localizer.Format("#LOC_USI_Tools_Demolish_Lost"), amount, ResourceName), 5f, ScreenMessageStyle.UPPER_CENTER);
             }
         }
     }

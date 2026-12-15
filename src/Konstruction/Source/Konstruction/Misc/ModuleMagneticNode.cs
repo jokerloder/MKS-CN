@@ -35,7 +35,7 @@ namespace Konstruction
         [KSPField]
         public bool partsOnly =true;
 
-        [KSPField(guiName = "Magnet Strength", isPersistant = true, guiActive = true, guiActiveEditor = false), UI_FloatRange(stepIncrement = 1f, maxValue = 100f, minValue = 0f)]
+        [KSPField(guiName = "#LOC_USI_MN_Strength", isPersistant = true, guiActive = true, guiActiveEditor = false), UI_FloatRange(stepIncrement = 1f, maxValue = 100f, minValue = 0f)]
         public float magPercent = 0f;
 
         [KSPField(isPersistant = true)]
@@ -71,27 +71,27 @@ namespace Konstruction
         }
 
 
-        [KSPEvent(guiActive = true, guiName = "Enable Magnet")]
+        [KSPEvent(guiActive = true, guiName = "#LOC_USI_MN_Enable")]
         public void EnableMagnet()
         {
             ToggleMagnet(true);
         }
 
 
-        [KSPEvent(guiActive = true, guiName = "Disable Magnet")]
+        [KSPEvent(guiActive = true, guiName = "#LOC_USI_MN_Disable")]
         public void DisableMagnet()
         {
             ToggleMagnet(false);
         }
 
-        [KSPEvent(guiActive = true, guiName = "Enable Targeting")]
+        [KSPEvent(guiActive = true, guiName = "#LOC_USI_MN_TargetOn")]
         public void EnableTargeting()
         {
             ToggleTarget(true);
         }
 
 
-        [KSPEvent(guiActive = true, guiName = "Disable Targeting")]
+        [KSPEvent(guiActive = true, guiName = "#LOC_USI_MN_TargetOff")]
         public void DisableTargeting()
         {
             ToggleTarget(false);
