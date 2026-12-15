@@ -1,14 +1,14 @@
-# Akita — 小型运输车
+﻿# Akita — 小型运输车
 
 > 本页由 cfg 自动生成，对应汉化版本。数值取自游戏内配置。
 
-MKS 通用部件：钻头、处理器、电源、枢纽等基础设备。
+Akita 系列是小型越野运输车，适合短途物资转运。
 
 ## 部件总览
 
 | # | 名称 | 说明 | 成本 | 质量(t) | 满电耗/分 | 乘员 | 可存储资源 |
 |---|---|---|---|---|---|---|---|
-| 01 | Akita Bed | An expandable flatbed for the Akita rover for all of your ca | 200 | 0.1 | — | — | 电力(50) |
-| 02 | Akita Core | The Akita Core has mounting locations for wheels, cargo rack | 200 | 0.12 | — | — | 电力(50)、MonoPropellant(40) |
-| 03 | Akita Command Seat | An external command site for the Akita Rover, also suitable  | 200 | 0.07 | — | 1 | — |
-| 04 | Akita Wheel | A small electric wheel for the Akita Rover | 200 | 0.05 | — | — | — |
+| 01 | Akita 车板 | 一个给秋田犬(Akita)漫游车使用的可展开平板，可以运送所有你需要的货物。 | 200 | 0.1 | — | — | 电量(50) |
+| 02 | Akita 核心舱 | 秋田犬(Akita)核心舱带有各种连接点，可以连接车轮、货物架和乘员舱。它也带有照明设备、集成单组元燃料发电机和地面固定模块。 | 200 | 0.12 | — | — | 电量(50), 单组元推进剂(40) |
+| 03 | Akita 控制座椅 | 一个给秋田犬(Akita)漫游车使用的外部控制座椅，也适合用于载人建筑设备。 | 200 | 0.07 | — | 1 | — |
+| 04 | Akita 车轮 | 给秋田犬(Akita)使用的小型电动车轮。 | 200 | 0.05 | — | — | 电量 |

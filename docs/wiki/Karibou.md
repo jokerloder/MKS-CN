@@ -1,48 +1,28 @@
-# Karibou — 远征漫游车
+﻿# Karibou — 远征漫游车
 
 > 本页由 cfg 自动生成，对应汉化版本。数值取自游戏内配置。
 
-MKS 通用部件：钻头、处理器、电源、枢纽等基础设备。
+Karibou 系列是双人/四人级远征漫游车模块，可组装成完整的移动基地。
 
 ## 部件总览
 
 | # | 名称 | 说明 | 成本 | 质量(t) | 满电耗/分 | 乘员 | 可存储资源 |
 |---|---|---|---|---|---|---|---|
-| 01 | Karibou Adapter Plate | A 2.5m adapter plate for the Karibou Expedition Rover featur | 2000 | 0.5 | — | — | — |
-| 02 | Karibou Cargo Bay | A large cargo bay designed for use with the Karibou Expediti | 4000 | 2.5 | — | — | — |
-| 03 | Karibou Cargo Crate | A flat storage crate designed as a payload module for the Ka | 1000 | 0.4 | — | — | — |
-| 04 | Karibou Crew Cab | This ruggedized crew cabin can keep four Kerbals comfortable | 2500 | 3 | — | 4 | 补给(500)、护根(500)、电力(150) |
-| 05 | Karibou Flatbed Wheel bay | This version of the Karibou's large wheel bay features a fla | 2500 | 1.25 | — | — | — |
-| 06 | Karibou UKS Multi-Hub | A module for the Karibou Expedition Rover that allows the at | 11650 | 1.5 | — | — | 电力(400)、机械(500)、补给(500)、护根(500) |
-| 07 | Karibou Cargo Storage Crate | A flat storage crate designed as a payload module for the Ka | 1000 | 0.4 | — | — | — |
-| 08 | Karibou Passenger Cabin | Some of the accountants were going over the numbers for the  | 2500 | 3 | — | 10 | 电力(150)、补给(500)、护根(500) |
-| 09 | Karibou Control Module | A 2.5m inline control module featuring a reaction wheel as w | 2000 | 0.8 | — | — | MonoPropellant(500)、电力(1000) |
-| 10 | Karibou Radial Probe | A small radial probe designed specifically for assisting in  | 1500 | 0.1 | — | — | 电力(10) |
-| 11 | Karibou Expedition Rover | The Karibou Expedition Rover is a ruggedized, long-range rov | 4500 | 3 | — | 3 | 电力(500)、补给(500)、护根(500) |
-| 12 | Karibou S.A.B.R.E. Engine | A radially mountable S.A.B.R.E. engine | 6000 | 3 | — | — | IntakeAir(2) |
-| 13 | Deployable Emergency Shelter | This emergency shelter can provide two Kerbals ample room fo | 2500 | .24 | — | 0 | — |
-| 14 | Karibou Cargo Tank | A flat storage tank designed as a payload module for the Kar | 1000 | 0.4 | — | — | — |
-| 15 | Karibou VTOL Descent Engine | A heavy twin VTOL engine designed to aid in landing the Kari | 2500 | 3 | — | — | LiquidFuel(180)、Oxidizer(220) |
-| 16 | Karibou Wheeled Storage Bay | This heavy wheel bay has slots for adding wheels to your Kar | 2500 | 2 | — | — | 电力(1000) |
-| 17 | Karibou Wheeled Storage Bay (short) | This wheel bay has slots for adding wheels to your Karibou r | 2000 | 1 | — | — | 电力(1000) |
-| 18 | Karibou Modular Wheel | A collapsible wheel designed for integration with the Karibo | 500 | 0.05 | — | — | — |
-
-## 转换器与居住选项
-
-### Karibou Crew Cab
-
-| 类型 | 选项 | 输入（/分钟） | 输出（/分钟） | 需求（阈值） |
-|---|---|---|---|---|
-| 居住 | Habitat | — | — | 乘员月 21 / 倍数 ×0 |
-
-### Karibou Expedition Rover
-
-| 类型 | 选项 | 输入（/分钟） | 输出（/分钟） | 需求（阈值） |
-|---|---|---|---|---|
-| 居住 | Habitat | — | — | 乘员月 1 / 倍数 ×0 |
-
-### Deployable Emergency Shelter
-
-| 类型 | 选项 | 输入（/分钟） | 输出（/分钟） | 需求（阈值） |
-|---|---|---|---|---|
-| 居住 | Habitat | — | — | 乘员月 1.2 / 倍数 ×0 |
+| 01 | Karibou 转接板 | 用于驯鹿(Karibou)远征漫游车的 2.5m 转接板，带一体化着陆支柱和少量存储空间。 | 2000 | 0.5 | — | — | — |
+| 02 | Karibou 货舱 | 为驯鹿(Karibou)远征漫游车设计的大型货舱。配有可展开坡道和充足的安装点。 | 4000 | 2.5 | — | — | — |
+| 03 | Karibou 货箱 | 为驯鹿(Karibou)远征漫游车设计的扁平储物箱，也可作为低矮的径向载荷使用。 | 1000 | 0.4 | — | — | — |
+| 04 | Karibou 乘员舱 | 这个强化乘员舱能让四名坎巴拉人还算舒适地待着。 | 2500 | 3 | — | 4 | 补给(500), 护根(500), 电量(150) |
+| 05 | Karibou 平板轮舱 | 驯鹿(Karibou)大型轮舱的平板版本，尤其适合安装不规则或笨重的部件以便运输。 | 2500 | 1.25 | — | — | — |
+| 06 | Karibou UKS 多向枢纽 | 用于驯鹿(Karibou)远征漫游车的模块，可安装标准 MKS Mark-V 模块，也可用于空间站。 | 11650 | 1.5 | — | — | 电量(400), 机械(500), 补给(500), 护根(500) |
+| 07 | Karibou 储物箱 | 为驯鹿(Karibou)远征漫游车设计的扁平储物箱，也可作为低矮的径向载荷使用。 | 1000 | 0.4 | — | — | — |
+| 08 | Karibou 客舱 | 一些会计在核算登月任务的数字时，纳闷为什么短途飞行需要那么多电视。于是比尔拆掉了一台，装上了座椅。现在它能装“宰”更多坎巴拉人，尽管有人抱怨这简直是“沙丁鱼罐头”。 | 2500 | 3 | — | 10 | 电量(150), 补给(500), 护根(500) |
+| 09 | Karibou 控制模块 | 2.5m 直列式控制模块，配有反作用轮和高推力 RCS 模块。 | 2000 | 0.8 | — | — | 电量(1000), 单组元推进剂(500) |
+| 10 | Karibou 径向探针 | 专门用于辅助对准 VTOL 飞行器（例如驯鹿(Karibou)漫游车）的小型径向探针。 | 1500 | 0.1 | — | — | 电量(10) |
+| 11 | Karibou 远征漫游车 | 驯鹿(Karibou)远征漫游车是一款强化、长程漫游车，能运货、探索并执行常规建造任务。 | 4500 | 3 | — | 3 | 电量(500), 补给(500), 护根(500) |
+| 12 | Karibou S.A.B.R.E. 引擎 | 可径向安装的 S.A.B.R.E. 引擎。 | 6000 | 3 | — | — | 进气(2) |
+| 13 | 可展开应急庇护所 | 这个应急庇护所可为两名坎巴拉人提供充足空间，适合短期任务或行星表面的应急居住。 | 2500 | .24 | — | 0 | — |
+| 14 | Karibou 货罐 | 为驯鹿(Karibou)远征漫游车设计的扁平储罐，也可作为低矮的径向载荷使用。 | 1000 | 0.4 | — | — | — |
+| 15 | Karibou VTOL 引擎 | 重型双联 VTOL 引擎，用于辅助驯鹿(Karibou)远征漫游车着陆。一体化设计。 | 2500 | 3 | — | — | 液体燃料(180), 氧化剂(220), 电量, 单组元推进剂 |
+| 16 | Karibou 轮式储物柜 | 这个轮舱有插槽，可以为你的驯鹿(Karibou)漫游车添加轮子，大型电池组，以及存储资源和其他物品的空间。 | 2500 | 2 | — | — | 电量(1000) |
+| 17 | Karibou 轮式储物舱（short） | 这个轮舱有插槽，可以为你的驯鹿(Karibou)漫游车添加轮子，大型电池组，以及存储资源和其他物品的空间。 | 2000 | 1 | — | — | 电量(1000) |
+| 18 | Karibou 模块化轮胎 | 一个可折叠的轮子，设计与驯鹿(Karibou)探险漫游者集成。 | 500 | 0.05 | — | — | 电量 |
