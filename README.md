@@ -37,13 +37,18 @@ MKS 系列模组（Modular Kolonization System 及其配套的 USI Tools、Konst
 
 ## 安装方式
 
-本项目**只发布改动过的程序集与中文词典**，不包含原模组的任何模型、贴图、零件配置——这些资源由原模组提供，本项目不分发。
+本项目以**覆盖安装**的方式发布，包含改动过的程序集、中文词典、修改后的部件 cfg 与补丁配置。请先通过官方渠道安装原版模组（[Spacedock](https://spacedock.info/) / [CKAN](https://ckan.github.io/) / [原作者 GitHub Releases](https://github.com/UmbraSpaceIndustries)）。
 
-1. 先通过官方渠道安装原版模组（[Spacedock](https://spacedock.info/) / [CKAN](https://ckan.github.io/) / [原作者 GitHub Releases](https://github.com/UmbraSpaceIndustries)）；
-2. 把本项目 `GameData/` 下的内容覆盖到游戏 `GameData/` 对应目录；
-3. 游戏语言设为**简体中文**。
+1. 退出游戏，安装原版模组，确认游戏语言为**简体中文**；
+2. 安装前备份会被覆盖的原始文件（DLL、cfg、词典；最省事是备份整个 `GameData` 目录）；
+3. 把本项目 `GameData/` 下的内容覆盖到游戏 `GameData/` 对应目录。
 
-**卸载**：删除本补丁覆盖的文件，或重新安装原版模组即可完全还原。
+**卸载 / 回滚**：
+
+1. 用安装前的备份恢复被覆盖的原始文件；如果没有备份，请重新安装原版模组覆盖回原始 DLL、cfg 和词典。
+2. 删除本补丁独有的 `GameData/MKS-CN/` 目录（内含 `Patches/ResourceAbbreviations.cfg`）。该目录不属于原版模组，重装原版不会删除它，会留下残留文件。
+
+不要直接删除被补丁覆盖的同名文件，否则会把原模组的 DLL、cfg 和词典一起删掉，导致模组残缺。
 
 ---
 
