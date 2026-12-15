@@ -18,3 +18,5 @@ build/
 *.tmp
 Thumbs.db
 desktop.ini
+# ---- 本地参考文档（不入库）----
+docs/KSP模组汉化通用手册.md
