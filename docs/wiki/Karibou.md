@@ -10,6 +10,8 @@ Karibou 系列是双人/四人级远征漫游车模块。
 
 ## 01. Karibou 转接板
 
+![Karibou 转接板](thumbs/KER_Adapter.png)
+
 | 项 | 值 |
 |---|---|
 | 成本 | 2000 |
@@ -40,6 +42,8 @@ Karibou 2.5m 转接板，带可展开着陆支柱（USIAnimation Deploy），内
 ---
 
 ## 02. Karibou 货舱
+
+![Karibou 货舱](thumbs/KER_CargoBay.png)
 
 | 项 | 值 |
 |---|---|
@@ -132,6 +136,8 @@ Karibou 强化乘员舱，CrewCapacity=4、vesselType=Rover，含乘员报告实
 
 ## 05. Karibou 平板轮舱
 
+![Karibou 平板轮舱](thumbs/KER_FlatBed.png)
+
 | 项 | 值 |
 |---|---|
 | 成本 | 2500 |
@@ -197,6 +203,8 @@ Machinery 用于 MKS 设备维护；多向节点多，装配时注意朝向。
 
 ## 07. Karibou 储物箱
 
+![Karibou 储物箱](thumbs/KER_INVCrate.png)
+
 | 项 | 值 |
 |---|---|
 | 成本 | 1000 |
@@ -219,6 +227,8 @@ Karibou 储物箱（库存型），ModuleInventoryPart 提供 24 个槽位、pac
 ---
 
 ## 08. Karibou 客舱
+
+![Karibou 客舱](thumbs/KER_PassengerCab.png)
 
 | 项 | 值 |
 |---|---|
@@ -253,6 +263,8 @@ Karibou 客舱，CrewCapacity=10（本身无可居模块）、vesselType=Rover�
 
 ## 09. Karibou 控制模块
 
+![Karibou 控制模块](thumbs/KER_RCSBlock.png)
+
 | 项 | 值 |
 |---|---|
 | 成本 | 2000 |
@@ -276,6 +288,8 @@ RCS 耗单组元燃料需储备；反作用轮耗电 0.6/s。
 ---
 
 ## 10. Karibou 径向探针
+
+![Karibou 径向探针](thumbs/KER_RadialProbe.png)
 
 | 项 | 值 |
 |---|---|
@@ -396,6 +410,8 @@ Karibou 可径向安装 S.A.B.R.E. 引擎，双模式：吸气 175kN（大气 IS
 
 ## 14. Karibou 货罐
 
+![Karibou 货罐](thumbs/KER_Tank.png)
+
 | 项 | 值 |
 |---|---|
 | 成本 | 1000 |
@@ -418,6 +434,8 @@ Karibou 扁平货罐，FS 燃料切换 8 种（LFO 225/275、水/化学品/护�
 ---
 
 ## 15. Karibou VTOL 引擎
+
+![Karibou VTOL 引擎](thumbs/KER_VTOL.png)
 
 | 项 | 值 |
 |---|---|
@@ -442,6 +460,8 @@ Karibou 重型双联 VTOL 引擎，单台 250kN、双喷管各 20° 矢量，附
 ---
 
 ## 16. Karibou 轮式储物柜
+
+![Karibou 轮式储物柜](thumbs/KER_WheelBay.png)
 
 | 项 | 值 |
 |---|---|
