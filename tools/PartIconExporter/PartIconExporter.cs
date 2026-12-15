@@ -106,18 +106,14 @@ namespace PartIconExporter
                 cam.nearClipPlane = 0.01f;
                 cam.farClipPlane = radius * 10f + 10f;
 
-                AddDirectionalLight(camGo.transform, "key",
-                    (cam.transform.forward - right * 0.35f - up * 0.55f).normalized,
-                    0.95f, new Color(1f, 0.97f, 0.92f));
-                AddDirectionalLight(camGo.transform, "fill",
-                    (cam.transform.forward + right * 0.65f + up * 0.2f).normalized,
-                    0.38f, new Color(0.85f, 0.92f, 1f));
-                AddDirectionalLight(camGo.transform, "rim",
-                    (cam.transform.forward + up * 0.8f - right * 0.2f).normalized,
-                    0.22f, Color.white);
+                // 光照完全对齐 KSP 官方 CraftThumbnail.TakePartSnapshot：
+                // 单盏 Spot 光，intensity 0.5，range 100，挂在与相机同一 GameObject 上。
+                // 三盏平行光叠加会把总强度推到 1.5 以上，浅色材质直接过曝。
+                AddSpotLight(camGo.transform, cam.transform.rotation, 0.5f);
 
+                // 环境光保持中性，不再额外提亮，避免叠加后整体偏白
                 RenderSettings.ambientMode = AmbientMode.Flat;
-                RenderSettings.ambientLight = new Color(0.34f, 0.34f, 0.34f);
+                RenderSettings.ambientLight = new Color(0.35f, 0.35f, 0.35f);
                 ambientChanged = true;
 
                 rt = RenderTexture.GetTemporary(res, res, 24, RenderTextureFormat.ARGB32, RenderTextureReadWrite.Default);
@@ -147,15 +143,20 @@ namespace PartIconExporter
             }
         }
 
-        private static void AddDirectionalLight(Transform parent, string name, Vector3 rayDirection, float intensity, Color color)
+        /// <summary>与 KSP CraftThumbnail 一致的聚光灯：type Spot、range 100、intensity 0.5。</summary>
+        private static void AddSpotLight(Transform parent, Quaternion rotation, float intensity)
         {
-            GameObject go = new GameObject("PartIconExporter_" + name);
+            GameObject go = new GameObject("PartIconExporter_spot");
             go.transform.SetParent(parent, false);
+            go.transform.rotation = rotation;
             Light l = go.AddComponent<Light>();
-            l.type = LightType.Directional;
+            l.type = LightType.Spot;
+            l.range = 100f;
             l.intensity = intensity;
-            l.color = color;
-            go.transform.rotation = Quaternion.LookRotation(rayDirection);
+            l.color = Color.white;
+            // Spot 默认 30° 锥角会切掉取景边缘，开到最大覆盖整个正交视野
+            l.spotAngle = 179f;
+            l.shadows = LightShadows.None;
         }
 
         private static void SetLayerRecursive(Transform t, int layer)
