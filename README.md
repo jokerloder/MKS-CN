@@ -1,4 +1,4 @@
-﻿# MKS 系列汉化
+# MKS 系列汉化
 
 **适用于 Umbra Space Industries 系列模组的非官方中文补丁**
 
@@ -135,7 +135,9 @@ USI-CN/                      （内部代号，对外称「MKS 系列汉化」�
 │   ├── 上游版本.md           各仓库基线版本与编译环境
 │   └── 改动清单.md           逐文件改动记录（随进度更新）
 ├── analysis/                前期分析：硬编码统计、原文对照、CRP 词典核对
-└── build/                   编译脚本
+├── build/                   编译脚本
+└── tools/                   可复用工具库
+    └── PartIconExporter/     KSP 部件图标批量导出器（任意模组通用，见其 README）
 ```
 
 ---
