@@ -22,15 +22,15 @@
 **描述**：用于在轨道上建造中小型飞船的轨道造船厂。
 
 ### 功能
-轨道造船厂：OrbitalKonstructorModule 在轨道建造飞船，ModuleKonFabricator（massLimit 10、volLimit 600）制造部件，ModuleInventoryPart 提供 12 格/1200L 库存，ModuleDekonstructor 以 0.8 比例拆解返还，并带 KonstructionForeman/Helper（建造点数 10）；部署需消耗 MaterialKits 4000。
+轨道造船厂，能在轨道上现场建造中小型飞船和部件，是空间站总装的核心设备。
 
 ### 使用场景
-空间站/轨道船坞的总装阶段：先用货运把 MaterialKits 等材料送上轨道，再现场建造中小型飞船与部件，可与材料仓库、物流消耗器配合补料。
+空间站或轨道船坞的总装阶段，先用货运把材料送上轨道，再配合材料仓库和物流消耗器补料。
 
 ### 注意事项
-必须处于 ORBITING 状态，且 200m（KEEPOUT_ZONE_RADIUS）内不得有其他飞船；建造要求船上有工程师（Engineer），材料不足或无空余库存槽会报错；本体质量 8t。
+必须处于轨道状态，200m 内不要有其他飞船。建造需要工程师，材料不足或库存槽不够会报错。
 
-**包含模块**：`OrbitalKonstructorModule`、`ModuleKonFabricator`、`ModuleInventoryPart`、`ModuleDekonstructor`、`ModuleKonstructionForeman`、`ModuleKonstructionHelper`、`USI_BasicDeployableModule`、`USI_DeployableMeshModule`、`USI_DeployableMeshModule`、`USI_DeployableMeshModule`、`USI_DeployableMeshModule`、`USI_DeployableMeshModule`
+**包含模块**：OrbitalKonstructorModule、建造机、库存格、拆解机、建造工头、建造辅助、USI_BasicDeployableModule、USI_DeployableMeshModule、USI_DeployableMeshModule、USI_DeployableMeshModule、USI_DeployableMeshModule、USI_DeployableMeshModule
 
 **右键菜单**（`ModuleKonFabricator`）：
 
@@ -60,15 +60,15 @@
 **描述**：可建造任意尺寸飞船的大型轨道造船厂。
 
 ### 功能
-大型轨道造船厂：同为 OrbitalKonstructorModule + ModuleKonFabricator（cfg 中 massLimit 10、volLimit 600）+ 12 格库存，Dekonstructor 返还率 0.9、Helper 建造点数 16，部署需消耗 MaterialKits 27000。
+大型轨道造船厂，能建造尺寸更大的飞船和部件，是后期轨道船坞的主力总装设备。
 
 ### 使用场景
-后期大型轨道船坞、殖民舰队总装；描述称可建造任意尺寸飞船，适合与大型材料仓库和物流网配套。
+后期大型轨道船坞与殖民舰队的总装，配合大型材料仓库和物流网使用。
 
 ### 注意事项
-质量 53t，需提前囤积大量 MaterialKits 部署；同样要求 ORBITING、200m 净空与船上工程师；单件质量/体积上限 cfg 实际仍写 10/600（与“任意尺寸”描述有出入，以 cfg 为准）。
+部署要消耗大量材料，需提前囤积。同样要求处于轨道、200m 内净空，并由工程师建造。
 
-**包含模块**：`OrbitalKonstructorModule`、`ModuleKonFabricator`、`ModuleInventoryPart`、`ModuleDekonstructor`、`ModuleKonstructionForeman`、`ModuleKonstructionHelper`、`USI_BasicDeployableModule`、`USI_DeployableMeshModule`、`USI_DeployableMeshModule`、`USI_DeployableMeshModule`、`USI_DeployableMeshModule`、`USI_DeployableMeshModule`
+**包含模块**：OrbitalKonstructorModule、建造机、库存格、拆解机、建造工头、建造辅助、USI_BasicDeployableModule、USI_DeployableMeshModule、USI_DeployableMeshModule、USI_DeployableMeshModule、USI_DeployableMeshModule、USI_DeployableMeshModule
 （另有 6 个）
 
 **右键菜单**（`ModuleKonFabricator`）：
@@ -100,15 +100,15 @@
 **描述**：建造机的制造单元，可将材料套装加工成各类建造部件。
 
 ### 功能
-地面工作坊（cfg 文件名 Konstruction_Workshop_250，内部 name 为 Kosntruction_Workshop_250）：ModuleKonFabricator 造件、ModuleDekonstructor 以 0.7 比例拆解、Foreman/Helper（点数 8）、12 格库存；另带 ModuleResourceConverter 用 Ore+ElectricCharge 加工出 MaterialKits（乐高式组装，受 ConstructionSkill 工程师加成），自存 EC600/MaterialKits200/SpecializedParts200。
+地面工作坊，能就地建造飞船和部件，也能把矿石炼成建造材料，是着陆基地的建造站。
 
 ### 使用场景
-地面基地的就地建造站：一边用矿石炼 MaterialKits，一边造船或造件，适合着陆型基地自给。
+地面基地的就地建造与自给，一边炼材料一边造件，适合着陆型基地。
 
 ### 注意事项
-按描述用于着陆状态（代码中着陆强制检查已被注释，实机不强制）；建造需工程师，加工需供电与 Ore；受库存槽与资源限制。
+建造需工程师，炼材料要供电和矿石；库存槽或材料不足会受限，实机不强制着陆状态。
 
-**包含模块**：`ModuleKonFabricator`、`ModuleDekonstructor`、`ModuleKonstructionForeman`、`ModuleKonstructionHelper`、`ModuleInventoryPart`、`ModuleResourceConverter`
+**包含模块**：建造机、拆解机、建造工头、建造辅助、库存格、资源转换器
 
 **可选配方**（1 种）：乐高式组装
 
@@ -139,15 +139,15 @@
 **描述**：全关节机械臂，可抓取、搬运部件，或把部件固定到位。不可用于营救坎巴拉人。
 
 ### 功能
-全关节机械爪，由多组 ModuleServo 组成肩/臂/肘/腕/夹钳关节，可抓取、搬运、固定部件，附 ModuleKonstructionHelper（KonstructionPoints 10）为 EVA 建造提供点数。
+全关节机械爪，由多组伺服关节组成肩、臂、肘、腕和夹钳，可抓取、搬运并固定部件。
 
 ### 使用场景
-PAL 建造车上抓取并摆放部件，或把部件压紧固定到位。
+装在 PAL 建造车上抓取摆放部件，或把部件压紧固定到位。
 
 ### 注意事项
-描述明确不能用于营救坎巴拉人；关节靠伺服模块驱动，需要电力。
+专用于建造，不适用于营救坎巴拉人；关节靠伺服驱动，需要电力。
 
-**包含模块**：`ModuleServoConfig`、`ModuleServoConfig`、`ModuleServoConfig`、`ModuleServoConfig`、`ModuleServo`、`ModuleServo`、`ModuleServo`、`ModuleServo`、`ModuleServo`、`ModuleServo`、`ModuleServo`、`ModuleServo`
+**包含模块**：伺服配置、伺服配置、伺服配置、伺服配置、伺服、伺服、伺服、伺服、伺服、伺服、伺服、伺服
 （另有 2 个）
 
 **右键菜单**（`ModuleServoConfig`）：
@@ -174,15 +174,15 @@ PAL 建造车上抓取并摆放部件，或把部件压紧固定到位。
 **描述**：用于建造载具的内置式配重。可在原地用本地材料（也就是太空石头和太空泥土！）装载与卸载。
 
 ### 功能
-内置配重：ModuleCounterweight 可原地装载/卸载 Rock（cfg 中 Rock 容量 1000）作压舱物，带 ModuleCommand（minimumCrew 0）与 EC100。
+内置配重块，可原地装载和卸载岩石作压舱物，帮助平衡 PAL 车身。
 
 ### 使用场景
 给 PAL 建造车提供轴向配重，防止吊装重物时前后倾翻。
 
 ### 注意事项
-装载的是本地岩石/泥土类资源；通过右键“装载压舱物/卸载压舱物”操作，不占库存格。
+装的是本地岩石类资源，通过右键装载或卸载，不占库存格。
 
-**包含模块**：`ModuleCommand`、`ModuleCounterweight`、`ModuleKonstructionHelper`
+**包含模块**：指令舱、配重、建造辅助
 
 **右键菜单**（`ModuleCounterweight`）：
 
@@ -205,15 +205,15 @@ PAL 建造车上抓取并摆放部件，或把部件压紧固定到位。
 **描述**：适合水平部署 2.5m模块的平台，配有可独立调节的稳定器。
 
 ### 功能
-2.5m 水平部署托架，含 4 条可独立调节的稳定支腿（ModuleAnimateGeneric），并带 ModuleCommand（minimumCrew 0）与 USI_InertialDampener、EC100。
+2.5m 水平部署托架，带四条可独立调节的稳定支腿，是水平组装模块的支撑平台。
 
 ### 使用场景
-水平放置、组装 2.5m 模块时的支撑平台。
+水平放置、组装 2.5m 模块时的支撑台。
 
 ### 注意事项
-支腿需逐条展开调平，消耗电力；无人可操作（minimumCrew 0）。
+支腿要逐条展开调平，消耗电力；无人也能操作。
 
-**包含模块**：`ModuleAnimateGeneric`、`ModuleAnimateGeneric`、`ModuleAnimateGeneric`、`ModuleAnimateGeneric`、`ModuleCommand`、`USI_InertialDampener`
+**包含模块**：通用动画、通用动画、通用动画、通用动画、指令舱、地面系绳
 
 **右键菜单**（`USI_InertialDampener`）：
 
@@ -237,15 +237,15 @@ PAL 建造车上抓取并摆放部件，或把部件压紧固定到位。
 **描述**：适合水平部署 3.75m模块的平台，配有可独立调节的稳定器。
 
 ### 功能
-3.75m 水平部署托架，同样 4 条可独立调节稳定支腿，带 ModuleCommand、USI_InertialDampener 与 EC100，质量 1.5t。
+3.75m 水平部署托架，带四条可独立调节的稳定支腿，是大模块的水平支撑平台。
 
 ### 使用场景
 水平部署 3.75m 大模块的支撑台。
 
 ### 注意事项
-同 Cradle250，需电力逐条调平；无人可操作。
+和小号托架一样，要耗电逐条调平，支腿到位后再放模块。
 
-**包含模块**：`ModuleAnimateGeneric`、`ModuleAnimateGeneric`、`ModuleAnimateGeneric`、`ModuleAnimateGeneric`、`ModuleCommand`、`USI_InertialDampener`
+**包含模块**：通用动画、通用动画、通用动画、通用动画、指令舱、地面系绳
 
 **右键菜单**（`USI_InertialDampener`）：
 
@@ -268,15 +268,15 @@ PAL 建造车上抓取并摆放部件，或把部件压紧固定到位。
 **描述**：带一体式磁铁的移动起重机，专门把东西从这里搬到那里！
 
 ### 功能
-移动式起重机：ModuleServo 控制转台/吊臂伸缩/水平/垂直，末端 ModuleMagneticNode（baseForce 1.5、raycastRange 15m、powerCost 0.0015）电磁铁吊运部件，附 Helper（点数 10）。
+移动式起重机，用伺服关节控制转台和吊臂伸缩、俯仰，末端电磁铁吊运部件。
 
 ### 使用场景
-PAL 车上把大型部件从一处吊到另一处。
+装在 PAL 车上，把大型部件从一处吊到另一处。
 
 ### 注意事项
-电磁铁持续耗电，需充足供电；抓取靠磁力节点对准目标（MagPad）。
+电磁铁持续耗电，需充足供电；要对准目标磁力垫才能抓取。
 
-**包含模块**：`ModuleServo`、`ModuleServo`、`ModuleServo`、`ModuleServo`、`ModuleMagneticNode`、`ModuleKonstructionHelper`
+**包含模块**：伺服、伺服、伺服、伺服、磁力节点、建造辅助
 
 **动作组**（`ModuleServo`）：Increase Speed、Decrease Speed
 
@@ -305,15 +305,15 @@ PAL 车上把大型部件从一处吊到另一处。
 **描述**：铰接式叉车，用于搬运大型部件。
 
 ### 功能
-铰接式叉车：多个 ModuleServo 关节（Pivot/Piston/Spreader 等）驱动可伸缩叉臂搬运大型部件，附 Helper（点数 10）。
+铰接式叉车，多个伺服关节驱动可伸缩叉臂，用来搬运大型部件。
 
 ### 使用场景
-地面搬运大型部件与集装箱。
+地面搬运大型部件与集装箱，适合场地内的短距转运。
 
 ### 注意事项
-叉臂动作靠伺服模块，需要电力。
+叉臂动作靠伺服驱动，需要电力。
 
-**包含模块**：`ModuleServoConfig`、`ModuleServoConfig`、`ModuleServo`、`ModuleServo`、`ModuleServo`、`ModuleServo`、`ModuleKonstructionHelper`
+**包含模块**：伺服配置、伺服配置、伺服、伺服、伺服、伺服、建造辅助
 
 **右键菜单**（`ModuleServoConfig`）：
 
@@ -338,15 +338,15 @@ PAL 车上把大型部件从一处吊到另一处。
 **描述**：全关节多节机械臂，末端装有一组磁力垫。非常适合把部件摆到正确位置。
 
 ### 功能
-全关节磁力机械臂：多节 ModuleServo + 末端 ModuleMagneticNode（baseForce 1、raycastRange 15m、powerCost 0.001）磁力垫，可把部件精确摆到位，附 Helper（点数 10）。
+全关节磁力机械臂，多节伺服加末端磁力垫，能把部件精确摆到位。
 
 ### 使用场景
-把部件精细对位到对接口或安装点。
+把部件精细对位到对接口或安装点，适合安装精度要求高的活。
 
 ### 注意事项
-磁力吸附耗电，需供电。
+磁力吸附耗电，需要持续供电。
 
-**包含模块**：`ModuleServoConfig`、`ModuleServoConfig`、`ModuleServoConfig`、`ModuleServoConfig`、`ModuleServo`、`ModuleServo`、`ModuleServo`、`ModuleServo`、`ModuleServo`、`ModuleServo`、`ModuleServo`、`ModuleServo`
+**包含模块**：伺服配置、伺服配置、伺服配置、伺服配置、伺服、伺服、伺服、伺服、伺服、伺服、伺服、伺服
 （另有 2 个）
 
 **右键菜单**（`ModuleServoConfig`）：
@@ -383,15 +383,15 @@ PAL 车上把大型部件从一处吊到另一处。
 **描述**：开放式短桁架段，可为绞盘、耦合器等提供更高的安装点。
 
 ### 功能
-PAL 驼峰式开放式高架短桁架（内部 name PAL_Humpback），为绞盘、耦合器等提供较高安装点，带 EC100、Helper（点数 4）。
+PAL 驼峰式开放式高架短桁架，为绞盘、耦合器等提供较高的安装点。
 
 ### 使用场景
-PAL 建造车的结构件，抬高安装位。
+装在 PAL 建造车上的结构件，用来抬高安装位，方便挂接设备。
 
 ### 注意事项
-结构桁架，非动力件；提供少量建造点数。
+属于结构桁架，不带动力，只提供少量建造点数。
 
-**包含模块**：`ModuleKonstructionHelper`
+**包含模块**：建造辅助
 
 ---
 
@@ -408,15 +408,15 @@ PAL 建造车的结构件，抬高安装位。
 **描述**：超长梯子，便于爬上基于 PAL 的建造载具。
 
 ### 功能
-超长可展开梯子（ModuleAnimateGeneric 控制升降），便于攀爬 PAL 建造车。
+超长可展开梯子，便于乘员攀爬 PAL 建造车，是车辆进出配件。
 
 ### 使用场景
-乘员/工程师上下 PAL 建造车。
+乘员和工程师上下 PAL 建造车时使用。
 
 ### 注意事项
-纯结构/动画件，无需电力。
+纯结构和动画件，不需要供电和其他消耗。
 
-**包含模块**：`ModuleAnimateGeneric`
+**包含模块**：通用动画
 
 ---
 
@@ -433,13 +433,13 @@ PAL 建造车的结构件，抬高安装位。
 **描述**：专用垫片，让磁铁瞄准飞行器上的特定点位。
 
 ### 功能
-磁铁瞄准板：为磁力节点提供飞行器上的特定瞄准点（专用垫片），本身无动力模块。
+磁铁瞄准板，为磁力节点提供飞行器上的专用瞄准点，是配合电磁铁使用的被动件。
 
 ### 使用场景
 贴在被吊部件上，作为磁吸的定位目标。
 
 ### 注意事项
-被动结构件，不带模块、不耗电。
+被动结构件，不带模块，也不耗电。
 
 ---
 
@@ -457,15 +457,15 @@ PAL 建造车的结构件，抬高安装位。
 **描述**：该模块底部装有强力电磁铁，可固定并搬运大型或笨重的部件。
 
 ### 功能
-磁力耦合器：底盘装 ModuleMagneticNode（baseForce 1.5、raycastRange 15m、powerCost 0.0015）强力电磁铁，可固定并搬运大型笨重部件，自存 EC1000，附 Helper（点数 8）。
+磁力耦合器，底盘装有强力电磁铁，可固定并搬运大型笨重部件。
 
 ### 使用场景
-固定或吊运大型/笨重部件。
+固定或吊运大型、笨重的部件。
 
 ### 注意事项
-电磁铁耗电，需保证 EC 充足。
+电磁铁耗电，要保证电量充足，抓取时对准目标。
 
-**包含模块**：`ModuleCommand`、`ModuleMagneticNode`、`ModuleKonstructionHelper`
+**包含模块**：指令舱、磁力节点、建造辅助
 
 **右键菜单**（`ModuleMagneticNode`）：
 
@@ -493,15 +493,15 @@ PAL 建造车的结构件，抬高安装位。
 **描述**：PAL 强化全地形车轮的小型版本。
 
 ### 功能
-小型全地形车轮：ModuleWheelBase/Suspension/Steering/Motor/Brakes 组合，附 Helper（点数 4）。
+小型全地形车轮，带悬架、转向、电机和刹车，是 PAL 车的小号行走轮。
 
 ### 使用场景
-PAL 建造车的小型行走轮。
+用作 PAL 建造车的小型行走轮，适合较轻的车体。
 
 ### 注意事项
-电机驱动需电力。
+电机驱动需要电力，不适合重载。
 
-**包含模块**：`ModuleWheelBase`、`ModuleWheelSuspension`、`ModuleWheelSteering`、`ModuleWheelMotor`、`ModuleWheelBrakes`、`ModuleKonstructionHelper`
+**包含模块**：车轮底座、车轮悬挂、车轮转向、车轮电机、车轮刹车、建造辅助
 
 ---
 
@@ -519,15 +519,15 @@ PAL 建造车的小型行走轮。
 **描述**：短桁架段，上下两侧都带安装点，建造更好用！
 
 ### 功能
-PAL 多安装点短桁架段（内部 name PAL_MultiMount），上下两侧都有安装点，可连接各种建造部件，带 EC100、Helper（点数 2）。
+PAL 多安装点短桁架段，上下两侧都有安装点，可转接各类建造部件。
 
 ### 使用场景
-PAL 车上转接/挂载各类建造部件的节点段。
+装在 PAL 车上转接和挂载各类建造部件的节点段。
 
 ### 注意事项
-结构件，提供少量建造点数。
+结构件，提供少量建造点数，本身不耗电。
 
-**包含模块**：`ModuleKonstructionHelper`
+**包含模块**：建造辅助
 
 ---
 
@@ -544,15 +544,15 @@ PAL 车上转接/挂载各类建造部件的节点段。
 **描述**：可展开的稳定器，能升降，也能伸出以提供水平稳定性。
 
 ### 功能
-可展开稳定器：多组 ModuleServo + ModuleServoGroup，可升降、伸出以保持水平稳定，附 Helper（点数 10）。
+可展开稳定器，多组伺服能升降伸出，帮助保持车身水平稳定。
 
 ### 使用场景
 支撑、调平 PAL 建造车，防止作业时晃动。
 
 ### 注意事项
-伺服驱动需电力。
+伺服驱动需要电力，调平后再开始吊装。
 
-**包含模块**：`ModuleServoConfig`、`ModuleServoConfig`、`ModuleServo`、`ModuleServo`、`ModuleServo`、`ModuleServo`、`ModuleServoGroup`、`ModuleKonstructionHelper`
+**包含模块**：伺服配置、伺服配置、伺服、伺服、伺服、伺服、伺服组、建造辅助
 
 **右键菜单**（`ModuleServoConfig`）：
 
@@ -578,13 +578,13 @@ PAL 车上转接/挂载各类建造部件的节点段。
 **描述**：大型结构桁架，可用来安装各种建造部件。
 
 ### 功能
-大型结构桁架，用于连接各种建造部件，带 EC100。
+大型结构桁架，用于连接各种建造部件，是 PAL 车的骨架件。
 
 ### 使用场景
-PAL 车或基地的骨架结构。
+用作 PAL 车或基地的骨架结构，承担连接与承力。
 
 ### 注意事项
-纯结构件，不提供建造点数。
+纯结构件，不提供建造点数，也不耗电。
 
 ---
 
@@ -602,15 +602,15 @@ PAL 车或基地的骨架结构。
 **描述**：强化全地形车轮，不用时可收起。
 
 ### 功能
-加固全地形车轮：ModuleWheelBase/Suspension/Steering/Motor/Brakes 及 ModuleWheelDeployment，不用时可收起。
+加固全地形车轮，带悬架、转向、电机和刹车，不用时可以收起。
 
 ### 使用场景
-PAL 建造车的主行走轮。
+用作 PAL 建造车的主行走轮。
 
 ### 注意事项
-电机驱动需电力；可收放。
+电机驱动需要电力；可收放，行驶前记得放下。
 
-**包含模块**：`ModuleWheelBase`、`ModuleWheelSuspension`、`ModuleWheelSteering`、`ModuleWheelMotor`、`ModuleWheelBrakes`、`ModuleWheelDeployment`
+**包含模块**：车轮底座、车轮悬挂、车轮转向、车轮电机、车轮刹车、车轮展开
 
 ---
 
@@ -628,15 +628,15 @@ PAL 建造车的主行走轮。
 **描述**：强化全地形车轮，不用时可收起。
 
 ### 功能
-PAL 可调节车轮（侧向）：车轮组件外加 ModuleServo/ServoGroup，可调整轮子横向姿态。
+PAL 可调节车轮，在车轮上加伺服关节，能调整轮子的横向姿态。
 
 ### 使用场景
-需要调节轮距/角度姿态的 PAL 车。
+用在需要调节轮距或横向角度的 PAL 车上。
 
 ### 注意事项
-伺服调节需电力。
+伺服调节需要电力，姿态调好后再行驶。
 
-**包含模块**：`ModuleWheelBase`、`ModuleWheelSuspension`、`ModuleWheelSteering`、`ModuleWheelMotor`、`ModuleWheelBrakes`、`ModuleServoConfig`、`ModuleServoConfig`、`ModuleServoConfig`、`ModuleServo`、`ModuleServo`、`ModuleServo`、`ModuleServoGroup`
+**包含模块**：车轮底座、车轮悬挂、车轮转向、车轮电机、车轮刹车、伺服配置、伺服配置、伺服配置、伺服、伺服、伺服、伺服组
 
 **右键菜单**（`ModuleServoConfig`）：
 
@@ -662,15 +662,15 @@ PAL 可调节车轮（侧向）：车轮组件外加 ModuleServo/ServoGroup，�
 **描述**：强化全地形车轮，不用时可收起。
 
 ### 功能
-PAL 可调节车轮（轴向）：车轮组件加 ModuleServo/ServoGroup，可沿轴向调整姿态。
+PAL 可调节车轮，在车轮上加伺服关节，能沿轴向调整轮子姿态。
 
 ### 使用场景
-需要纵向调节轮子姿态的 PAL 车。
+用在需要纵向调节轮子姿态的 PAL 车上。
 
 ### 注意事项
-伺服调节需电力。
+伺服调节需要电力，姿态调好后再行驶。
 
-**包含模块**：`ModuleWheelBase`、`ModuleWheelSuspension`、`ModuleWheelSteering`、`ModuleWheelMotor`、`ModuleWheelBrakes`、`ModuleServoConfig`、`ModuleServo`、`ModuleServo`、`ModuleServoGroup`
+**包含模块**：车轮底座、车轮悬挂、车轮转向、车轮电机、车轮刹车、伺服配置、伺服、伺服、伺服组
 
 **右键菜单**（`ModuleServoConfig`）：
 
@@ -695,15 +695,15 @@ PAL 可调节车轮（轴向）：车轮组件加 ModuleServo/ServoGroup，可�
 **描述**：经典 Clamp-O-Tron 对接口的变体，可压缩以便建造，并支持角度吸附。
 
 ### 功能
-小型建筑对接口（内部 name ConstructionPort0）：ModuleDockingNode（ConSize0）+ ModuleWeldablePort（portSnap false），可压缩使两个端口的母体永久连接并支持角度吸附。
+小型建筑对接口，可把两个端口压紧焊成永久连接，并支持角度吸附。
 
 ### 使用场景
 在轨道或地面把两个部件焊成刚性一体，消除对接晃动。
 
 ### 注意事项
-由 EVA 操作，交互距离 10m（unfocusedRange），代码未强制工程师；两侧都须是可焊接端口且各自连到别的部件，根部件不能焊，飞船至少 4 个部件。
+由出舱操作，10m 内可用。两侧都要是可焊接端口并各连到别的部件，根部件焊不了，飞船至少 4 个部件。
 
-**包含模块**：`ModuleDockingNode`、`ModuleWeldablePort`
+**包含模块**：对接口、焊接端口
 
 **右键菜单**（`ModuleWeldablePort`）：
 
@@ -733,15 +733,15 @@ PAL 可调节车轮（轴向）：车轮组件加 ModuleServo/ServoGroup，可�
 **描述**：经典 Clamp-O-Tron 对接口的变体，可压缩以便建造，并支持角度吸附。
 
 ### 功能
-标准建筑对接口（内部 name ConstructionPort1）：ModuleDockingNode（ConSize1）+ ModuleWeldablePort（portSnap false），可压缩永久焊接并角度吸附。
+标准建筑对接口，可把两个端口压紧永久焊接，并支持角度吸附。
 
 ### 使用场景
-把中型部件焊成一体。
+把中型部件焊成刚性一体，适合中等模块对接。
 
 ### 注意事项
-EVA 操作、10m 内可用，不限工程师但需满足两端口连接、非根部件、船≥4 部件等条件。
+由出舱操作，10m 内可用。需两侧端口相连、非根部件，飞船至少 4 个部件。
 
-**包含模块**：`ModuleDockingNode`、`ModuleWeldablePort`
+**包含模块**：对接口、焊接端口
 
 **右键菜单**（`ModuleWeldablePort`）：
 
@@ -771,15 +771,15 @@ EVA 操作、10m 内可用，不限工程师但需满足两端口连接、非根
 **描述**：经典 Clamp-O-Tron 对接口的变体，可压缩以便建造，并支持角度吸附。
 
 ### 功能
-大型建筑对接口（内部 name ConstructionPort2）：ModuleDockingNode（ConSize2）+ ModuleWeldablePort（portSnap false），可压缩永久焊接并角度吸附，质量 0.2t。
+大型建筑对接口，可把两个端口压紧永久焊接，并支持角度吸附。
 
 ### 使用场景
 把大型部件焊成刚性整体。
 
 ### 注意事项
-EVA 操作、10m 内可用，代码未强制工程师；须两端口相连、非根部件、船≥4 部件。
+由出舱操作，10m 内可用。需两侧端口相连、非根部件，飞船至少 4 个部件。
 
-**包含模块**：`ModuleDockingNode`、`ModuleWeldablePort`
+**包含模块**：对接口、焊接端口
 
 **右键菜单**（`ModuleWeldablePort`）：
 

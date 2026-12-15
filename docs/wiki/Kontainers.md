@@ -22,15 +22,15 @@
 **描述**：用于储存核废料的专用储罐。
 
 ### 功能
-核废料储罐：存 DepletedFuel（maxAmount 300），带 USI_ModuleResourceWarehouse、USI_ModuleRecycleBin 与 ModuleWeightDistributableCargo。
+核废料储罐，专门存放核反应堆和核引擎排出的废料，并能回收处理。
 
 ### 使用场景
-核反应堆/核引擎排出废料的暂存与回收。
+核动力设备的废料暂存与回收。
 
 ### 注意事项
-只能装核废料，不可切换资源；回收桶属性可用于处理废料。
+只装核废料，资源类型固定；带回收桶属性，可处理废料。
 
-**包含模块**：`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`、`ModuleWeightDistributableCargo`
+**包含模块**：资源仓库、回收桶、可分配重量货物
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -53,15 +53,15 @@
 **描述**：用于储存核废料的大型专用储罐。
 
 ### 功能
-大型核废料储罐：存 DepletedFuel（maxAmount 2400），带 Warehouse/RecycleBin/WeightDistributableCargo，质量 0.8t。
+大型核废料储罐，大容量存放核反应堆和核引擎排出的废料。
 
 ### 使用场景
 大型核动力基地的废料集中暂存。
 
 ### 注意事项
-仅存核废料，不可切换；大容量自重较高。
+只装核废料，资源类型固定；体积大、自重大。
 
-**包含模块**：`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`、`ModuleWeightDistributableCargo`
+**包含模块**：资源仓库、回收桶、可分配重量货物
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -83,15 +83,15 @@
 **描述**：用于运输各类货物的货运集装箱。
 
 ### 功能
-燃料/工质货罐：FSfuelSwitch 可在 11 种资源（Karborundum、XenonGas、ArgonGas、LFO、Water、Chemicals、Mulch、LqdHydrogen、LiquidFuel、MonoPropellant、Oxidizer）间切换，容量 600，并带 USI_ModuleResourceWarehouse。
+扁平燃料货罐，可在多种燃料和工质间切换，能贴舱壁安装省空间。
 
 ### 使用场景
-储备/运输推进剂与工质，可贴舱壁省空间。
+储备和运输推进剂与工质，扁平外形适合贴舱壁。
 
 ### 注意事项
-只能装上述 11 类燃料资源，不能装矿石/建造材料；资源类型可切换。
+只能装燃料类资源，装不了矿石和建造材料；资源类型可切换。
 
-**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+**包含模块**：燃料切换、贴图切换、贴图切换、资源仓库
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -113,15 +113,15 @@
 **描述**：用于运输各类货物的货运集装箱。
 
 ### 功能
-燃料/工质货罐：FSfuelSwitch 可在 11 种资源间切换，容量 4500，并带 USI_ModuleResourceWarehouse。
+中容量扁平燃料货罐，可在多种燃料和工质间切换，能贴舱壁安装。
 
 ### 使用场景
-储备/运输推进剂与工质，可贴舱壁省空间。
+储备和运输推进剂与工质，扁平外形适合贴舱壁。
 
 ### 注意事项
-只能装上述 11 类燃料资源，不能装矿石/建造材料；资源类型可切换。
+只能装燃料类资源，装不了矿石和建造材料；资源类型可切换。
 
-**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+**包含模块**：燃料切换、贴图切换、贴图切换、资源仓库
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -143,15 +143,15 @@
 **描述**：用于运输各类货物的货运集装箱。
 
 ### 功能
-燃料/工质货罐：FSfuelSwitch 可在 11 种资源间切换，容量 15000，并带 USI_ModuleResourceWarehouse。
+大容量扁平燃料货罐，可在多种燃料和工质间切换，能贴舱壁安装。
 
 ### 使用场景
-储备/运输推进剂与工质，可贴舱壁省空间。
+储备和运输推进剂与工质，扁平外形适合贴舱壁。
 
 ### 注意事项
-只能装上述 11 类燃料资源，不能装矿石/建造材料；资源类型可切换。
+只能装燃料类资源，装不了矿石和建造材料；资源类型可切换。
 
-**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+**包含模块**：燃料切换、贴图切换、贴图切换、资源仓库
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -173,15 +173,15 @@
 **描述**：用于运输各类货物的货运集装箱。
 
 ### 功能
-燃料/工质货罐：FSfuelSwitch 可在 11 种资源间切换，容量 37500，并带 USI_ModuleResourceWarehouse。
+超大容量扁平燃料货罐，可在多种燃料和工质间切换，能贴舱壁安装。
 
 ### 使用场景
-储备/运输推进剂与工质，可贴舱壁省空间。
+储备和运输推进剂与工质，扁平外形适合贴舱壁。
 
 ### 注意事项
-只能装上述 11 类燃料资源，不能装矿石/建造材料；资源类型可切换。
+只能装燃料类资源，装不了矿石和建造材料；资源类型可切换。
 
-**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+**包含模块**：燃料切换、贴图切换、贴图切换、资源仓库
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -203,15 +203,15 @@
 **描述**：用于运输各类货物的货运集装箱。
 
 ### 功能
-扁平货柜：FSfuelSwitch 可在约 30 种资源（矿石 MetallicOre、Uraninite、Minerals、Karbonite、Metals、MaterialKits、SpecializedParts、Supplies 等）间切换，容量 600，带 USI_ModuleResourceWarehouse、USI_ModuleRecycleBin。
+小型扁平货柜，可在矿石、金属、建造材料和补给等多种资源间切换，扁平外形贴舱壁。
 
 ### 使用场景
-基地建造材料/补给的就近储运，扁平外形贴舱壁。
+基地建造材料和补给的就近储运。
 
 ### 注意事项
-可切换资源类型；换装需先清空，装载后自重大。
+可切换资源类型，换装前要先清空；装满后自重大。
 
-**包含模块**：`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`
+**包含模块**：贴图切换、燃料切换、资源仓库、回收桶
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -233,15 +233,15 @@
 **描述**：用于运输各类货物的货运集装箱。
 
 ### 功能
-扁平货柜：FSfuelSwitch 可在约 30 种资源间切换，容量 4500，带 USI_ModuleResourceWarehouse、USI_ModuleRecycleBin。
+中容量扁平货柜，可在矿石、金属、建造材料和补给等多种资源间切换，扁平外形贴舱壁。
 
 ### 使用场景
-基地建造材料/补给的就近储运，扁平外形贴舱壁。
+基地建造材料和补给的就近储运。
 
 ### 注意事项
-可切换资源类型；换装需先清空，装载后自重大。
+可切换资源类型，换装前要先清空；装满后自重大。
 
-**包含模块**：`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`
+**包含模块**：贴图切换、燃料切换、资源仓库、回收桶
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -263,15 +263,15 @@
 **描述**：用于运输各类货物的货运集装箱。
 
 ### 功能
-扁平货柜：FSfuelSwitch 可在约 30 种资源间切换，容量 15000，带 USI_ModuleResourceWarehouse、USI_ModuleRecycleBin。
+大容量扁平货柜，可在矿石、金属、建造材料和补给等多种资源间切换，扁平外形贴舱壁。
 
 ### 使用场景
-基地建造材料/补给的就近储运，扁平外形贴舱壁。
+基地建造材料和补给的就近储运。
 
 ### 注意事项
-可切换资源类型；换装需先清空，装载后自重大。
+可切换资源类型，换装前要先清空；装满后自重大。
 
-**包含模块**：`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`
+**包含模块**：贴图切换、燃料切换、资源仓库、回收桶
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -293,15 +293,15 @@
 **描述**：用于运输各类货物的货运集装箱。
 
 ### 功能
-扁平货柜：FSfuelSwitch 可在约 30 种资源间切换，容量 37500，带 USI_ModuleResourceWarehouse、USI_ModuleRecycleBin。
+超大容量扁平货柜，可在矿石、金属、建造材料和补给等多种资源间切换，扁平外形贴舱壁。
 
 ### 使用场景
-基地建造材料/补给的就近储运，扁平外形贴舱壁。
+基地建造材料和补给的就近储运。
 
 ### 注意事项
-可切换资源类型；换装需先清空，装载后自重大。
+可切换资源类型，换装前要先清空；装满后自重大。
 
-**包含模块**：`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`
+**包含模块**：贴图切换、燃料切换、资源仓库、回收桶
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -323,15 +323,15 @@
 **描述**：用于运输各类资源货物的集装箱，可切换所装资源类型。
 
 ### 功能
-标准货物集装箱：FSfuelSwitch 可在约 30 种资源间切换，容量 2000，带 USI_ModuleResourceWarehouse、USI_ModuleRecycleBin（大箱另有 ModuleWeightDistributableCargo）。
+标准货物集装箱，可在多种资源间切换，是补给车队和基地的主力储运容器。
 
 ### 使用场景
 补给车队与基地的主储运容器。
 
 ### 注意事项
-可切换资源、容量大但自重高（如 04 约 16t），注意重心与推力。
+可切换资源类型，容量大但自重大，注意重心与推力。
 
-**包含模块**：`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`
+**包含模块**：贴图切换、燃料切换、资源仓库、回收桶
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -353,15 +353,15 @@
 **描述**：用于运输各类资源货物的集装箱，可切换所装资源类型。
 
 ### 功能
-标准货物集装箱：FSfuelSwitch 可在约 30 种资源间切换，容量 16000，带 USI_ModuleResourceWarehouse、USI_ModuleRecycleBin。
+中容量货物集装箱，可在多种资源间切换，是补给车队和基地的储运容器。
 
 ### 使用场景
 补给车队与基地的主储运容器。
 
 ### 注意事项
-可切换资源、容量大但自重高，注意重心与推力。
+可切换资源类型，容量大但自重大，注意重心与推力。
 
-**包含模块**：`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`
+**包含模块**：贴图切换、燃料切换、资源仓库、回收桶
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -383,15 +383,15 @@
 **描述**：用于运输各类资源货物的集装箱，可切换所装资源类型。
 
 ### 功能
-标准货物集装箱：FSfuelSwitch 可在约 30 种资源间切换，容量 54000，带 USI_ModuleResourceWarehouse、USI_ModuleRecycleBin、ModuleWeightDistributableCargo。
+大容量货物集装箱，可在多种资源间切换，是补给车队和基地的主力储运容器。
 
 ### 使用场景
 补给车队与基地的主储运容器。
 
 ### 注意事项
-可切换资源、容量大但自重高，注意重心与推力。
+可切换资源类型，容量大但自重大，注意重心与推力。
 
-**包含模块**：`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`、`ModuleWeightDistributableCargo`
+**包含模块**：贴图切换、燃料切换、资源仓库、回收桶、可分配重量货物
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -413,15 +413,15 @@
 **描述**：用于运输各类资源货物的集装箱，可切换所装资源类型。
 
 ### 功能
-标准货物集装箱：FSfuelSwitch 可在约 30 种资源间切换，容量 128000，带 USI_ModuleResourceWarehouse、USI_ModuleRecycleBin、ModuleWeightDistributableCargo。
+超大容量货物集装箱，可在多种资源间切换，是补给车队和基地的主力储运容器。
 
 ### 使用场景
 补给车队与基地的主储运容器。
 
 ### 注意事项
-可切换资源、容量大但自重高（约 16t），注意重心与推力。
+可切换资源类型，容量大但自重大，注意重心与推力。
 
-**包含模块**：`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`、`ModuleWeightDistributableCargo`
+**包含模块**：贴图切换、燃料切换、资源仓库、回收桶、可分配重量货物
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -443,15 +443,15 @@
 **描述**：用于存放物品部件的集装箱。
 
 ### 功能
-物品集装箱：ModuleInventoryPart 提供 20 个库存格、容量 2000L，存放 KIS 工具、部件与科学样本。
+小型物品集装箱，提供若干库存格存放工具、部件和科学样本，供出舱取用。
 
 ### 使用场景
-存放建造备件/工具/样本，供 EVA 取用。
+存放建造备件、工具和样本。
 
 ### 注意事项
-存的是“物品”而非资源，格数上限 20 格；超出格数/体积无法放入。
+存的是物品而非资源，格数有限，超出格数或体积放不进。
 
-**包含模块**：`ModuleInventoryPart`
+**包含模块**：库存格
 
 ---
 
@@ -468,15 +468,15 @@
 **描述**：用于存放物品部件的集装箱。
 
 ### 功能
-物品集装箱：ModuleInventoryPart 提供 40 个库存格、容量 16000L，存放 KIS 工具、部件与科学样本。
+中容量物品集装箱，提供较多库存格存放工具、部件和科学样本，供出舱取用。
 
 ### 使用场景
-存放建造备件/工具/样本，供 EVA 取用。
+存放建造备件、工具和样本。
 
 ### 注意事项
-存的是“物品”而非资源，格数上限 40 格；超出格数/体积无法放入。
+存的是物品而非资源，格数有限，超出格数或体积放不进。
 
-**包含模块**：`ModuleInventoryPart`
+**包含模块**：库存格
 
 ---
 
@@ -493,15 +493,15 @@
 **描述**：用于存放物品部件的集装箱。
 
 ### 功能
-物品集装箱：ModuleInventoryPart 提供 54 个库存格、容量 54000L，存放 KIS 工具、部件与科学样本。
+大容量物品集装箱，提供大量库存格存放工具、部件和科学样本，供出舱取用。
 
 ### 使用场景
-存放建造备件/工具/样本，供 EVA 取用。
+存放建造备件、工具和样本。
 
 ### 注意事项
-存的是“物品”而非资源，格数上限 54 格；超出格数/体积无法放入。
+存的是物品而非资源，格数有限，超出格数或体积放不进。
 
-**包含模块**：`ModuleInventoryPart`
+**包含模块**：库存格
 
 ---
 
@@ -518,15 +518,15 @@
 **描述**：用于存放物品部件的集装箱。
 
 ### 功能
-物品集装箱：ModuleInventoryPart 提供 128 个库存格、容量 128000L，存放 KIS 工具、部件与科学样本。
+超大容量物品集装箱，提供极多库存格存放工具、部件和科学样本，供出舱取用。
 
 ### 使用场景
-存放建造备件/工具/样本，供 EVA 取用。
+存放建造备件、工具和样本。
 
 ### 注意事项
-存的是“物品”而非资源，格数上限 128 格；超出格数/体积无法放入。
+存的是物品而非资源，格数有限，超出格数或体积放不进。
 
-**包含模块**：`ModuleInventoryPart`
+**包含模块**：库存格
 
 ---
 
@@ -543,15 +543,15 @@
 **描述**：用于存放物品部件的径向收纳包。
 
 ### 功能
-径向物品收纳包：ModuleInventoryPart 5 格、容量 500L，质量 0.08t，可贴外壳收纳物品部件。
+径向物品收纳包，库存格很少，可贴外壳收纳零散小件。
 
 ### 使用场景
-随身/贴壳的小型零件包。
+随身或贴壳的小型零件包，方便出舱时随手取用。
 
 ### 注意事项
-格数少（5 格），只适合装零散小件。
+格数少，只适合装零散小件；超出格数或体积就放不进。
 
-**包含模块**：`ModuleInventoryPart`
+**包含模块**：库存格
 
 ---
 
@@ -568,15 +568,15 @@
 **描述**：用于运输各类货物的货运集装箱。
 
 ### 功能
-四联圆桶燃料罐（1.8m×7.5m）：FSfuelSwitch 可在 11 种燃料资源间切换，容量 14000，带 USI_ModuleResourceWarehouse。
+四联圆桶燃料罐，可在多种燃料资源间切换，适合桁架式储运。
 
 ### 使用场景
-桁架式储运燃料/工质。
+桁架结构上的燃料和工质储运。
 
 ### 注意事项
-仅燃料类资源，不可装矿石/建造材料。
+只能装燃料类资源，装不了矿石和建造材料。
 
-**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+**包含模块**：燃料切换、贴图切换、贴图切换、资源仓库
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -598,15 +598,15 @@
 **描述**：一个能塞进狭缝的鼓形补给罐——空间不够时，工程师们总能在机翼根部找到地方。
 
 ### 功能
-SK-62L 鼓形补给罐：FSfuelSwitch 可在 8 种燃料/推进剂（LFO、Water、Chemicals、Mulch、LqdHydrogen、LiquidFuel、MonoPropellant、Oxidizer）间切换，容量约 550（LFO 为 49.5/60.5），带 Warehouse 与 RecycleBin。
+鼓形补给罐，可在多种燃料和推进剂间切换，适合贴缝安装、塞进狭窄缝隙。
 
 ### 使用场景
-塞进机翼根部等狭缝的应急补给罐。
+装进机翼根部等狭缝的应急补给罐。
 
 ### 注意事项
-容量很小，仅适合少量补给。
+容量很小，只适合少量补给，资源类型可切换。
 
-**包含模块**：`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`、`ModuleWeightDistributableCargo`
+**包含模块**：贴图切换、燃料切换、资源仓库、回收桶、可分配重量货物
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -628,15 +628,15 @@ SK-62L 鼓形补给罐：FSfuelSwitch 可在 8 种燃料/推进剂（LFO、Water
 **描述**：扁平化的补给包，贴在船壳上几乎不占空间。坎巴拉人的原则：只要还能外挂，就不算超重。
 
 ### 功能
-SK-62 扁平补给集装箱：FSfuelSwitch 可在约 30 种资源间切换，容量约 550，带 Warehouse、RecycleBin、WeightDistributableCargo。
+扁平补给集装箱，可在多种资源间切换，贴壳安装几乎不占空间。
 
 ### 使用场景
-贴壳几乎不占空间的补给包。
+贴壳的小型补给包，适合临时补缺、应急用。
 
 ### 注意事项
-可切换资源、容量小，适合补缺。
+可切换资源类型，容量小，不占存货空间。
 
-**包含模块**：`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`、`ModuleWeightDistributableCargo`
+**包含模块**：贴图切换、燃料切换、资源仓库、回收桶、可分配重量货物
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -659,15 +659,15 @@ SK-62 扁平补给集装箱：FSfuelSwitch 可在约 30 种资源间切换，容
 **描述**：用于储存核燃料的专用储罐。
 
 ### 功能
-核燃料储罐：存 EnrichedUranium（maxAmount 300），带 USI_ModuleResourceWarehouse、RecycleBin、WeightDistributableCargo。
+核燃料储罐，专门存放浓缩铀，为核反应堆和核热引擎供料。
 
 ### 使用场景
-核反应堆/核热引擎的燃料供给。
+核反应堆和核热引擎的燃料供给，按需补料。
 
 ### 注意事项
-只装浓缩铀，不可切换资源。
+只装浓缩铀，资源类型固定，用途单一。
 
-**包含模块**：`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`、`ModuleWeightDistributableCargo`
+**包含模块**：资源仓库、回收桶、可分配重量货物
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -690,15 +690,15 @@ SK-62 扁平补给集装箱：FSfuelSwitch 可在约 30 种资源间切换，容
 **描述**：用于储存核燃料的大型专用储罐。
 
 ### 功能
-大型核燃料储罐：存 EnrichedUranium（maxAmount 2400），带 Warehouse/RecycleBin/WeightDistributableCargo，质量 0.8t。
+大型核燃料储罐，大容量存放浓缩铀，供大型核动力设备使用。
 
 ### 使用场景
-大型核动力基地/舰队的燃料库。
+大型核动力基地和舰队的燃料库。
 
 ### 注意事项
-仅装浓缩铀，不可切换。
+只装浓缩铀，资源类型固定；体积大、自重大。
 
-**包含模块**：`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`、`ModuleWeightDistributableCargo`
+**包含模块**：资源仓库、回收桶、可分配重量货物
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -720,15 +720,15 @@ SK-62 扁平补给集装箱：FSfuelSwitch 可在约 30 种资源间切换，容
 **描述**：当你只需要少量补给、又懒得改动主结构时，这东西就是救急用的。价格便宜到可以随便扔。
 
 ### 功能
-MK-V 鞍式储罐：FSfuelSwitch 可在 8 种燃料/推进剂间切换，容量约 1250（LFO 为 112.5/137.5），径向贴壳安装。
+鞍式储罐，可在多种燃料和推进剂间切换，径向贴壳安装不占轴向节点。
 
 ### 使用场景
-只需少量补给、不想改主结构的应急油罐。
+只需少量补给、不想改动主结构的应急油罐。
 
 ### 注意事项
-容量小、可切换资源；径向安装不占轴向节点。
+容量小，可切换资源；径向安装。
 
-**包含模块**：`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`、`ModuleWeightDistributableCargo`、`ModuleCargoPart`
+**包含模块**：贴图切换、燃料切换、资源仓库、回收桶、可分配重量货物、货物部件
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -750,15 +750,15 @@ MK-V 鞍式储罐：FSfuelSwitch 可在 8 种燃料/推进剂间切换，容量�
 **描述**：给短途任务准备的应急口粮包。设计初衷：让那些"再飞五分钟"的飞行员不至于饿着回来。
 
 ### 功能
-MK-V 补给便携包：FSfuelSwitch 可在约 30 种资源间切换，容量 1250，带 Warehouse、RecycleBin 与 ModuleCargoPart（可被 KIS 收纳携带）。
+径向补给便携包，可在多种资源间切换，还能被 KIS 收纳随身携带。
 
 ### 使用场景
-短途任务的应急口粮/补给。
+短途任务的应急口粮和补给。
 
 ### 注意事项
-可切换资源；因带 CargoPart 可装进库存随身带。
+可切换资源类型；带货运属性，可装进库存随身带。
 
-**包含模块**：`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`、`ModuleWeightDistributableCargo`、`ModuleCargoPart`
+**包含模块**：贴图切换、燃料切换、资源仓库、回收桶、可分配重量货物、货物部件
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -780,15 +780,15 @@ MK-V 补给便携包：FSfuelSwitch 可在约 30 种资源间切换，容量 125
 **描述**：用于运输各类货物的货运集装箱。
 
 ### 功能
-圆形燃料罐：FSfuelSwitch 可在 11 种燃料资源间切换，容量 450，带 USI_ModuleResourceWarehouse。
+小型圆形燃料罐，可在多种燃料资源间切换，是拖船和着陆器的储罐。
 
 ### 使用场景
-轨道拖船、着陆器、深空加油站的储罐。
+轨道拖船、着陆器和深空加油站的储运。
 
 ### 注意事项
-仅燃料类资源；大罐容积大气罐质量也高。
+只能装燃料类资源；罐越大自重越高。
 
-**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+**包含模块**：燃料切换、贴图切换、贴图切换、资源仓库
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -810,15 +810,15 @@ MK-V 补给便携包：FSfuelSwitch 可在约 30 种资源间切换，容量 125
 **描述**：用于运输各类货物的货运集装箱。
 
 ### 功能
-圆形燃料罐：FSfuelSwitch 可在 11 种燃料资源间切换，容量 3500，带 USI_ModuleResourceWarehouse。
+中型圆形燃料罐，可在多种燃料资源间切换，是拖船和着陆器的储罐。
 
 ### 使用场景
-轨道拖船、着陆器、深空加油站的储罐。
+轨道拖船、着陆器和深空加油站的储运。
 
 ### 注意事项
-仅燃料类资源；大罐容积大气罐质量也高。
+只能装燃料类资源；罐越大自重越高。
 
-**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+**包含模块**：燃料切换、贴图切换、贴图切换、资源仓库
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -840,15 +840,15 @@ MK-V 补给便携包：FSfuelSwitch 可在约 30 种资源间切换，容量 125
 **描述**：用于运输各类货物的货运集装箱。
 
 ### 功能
-圆形燃料罐：FSfuelSwitch 可在 11 种燃料资源间切换，容量 30000，带 USI_ModuleResourceWarehouse。
+大容量圆形燃料罐，可在多种燃料资源间切换，是小飞船的主储罐。
 
 ### 使用场景
-轨道拖船、着陆器、深空加油站的储罐。
+轨道拖船、着陆器和深空加油站的储运。
 
 ### 注意事项
-仅燃料类资源；大罐容积大气罐质量也高。
+只能装燃料类资源；罐越大自重越高。
 
-**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+**包含模块**：燃料切换、贴图切换、贴图切换、资源仓库
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -870,15 +870,15 @@ MK-V 补给便携包：FSfuelSwitch 可在约 30 种资源间切换，容量 125
 **描述**：用于运输各类货物的货运集装箱。
 
 ### 功能
-圆形燃料罐：FSfuelSwitch 可在 11 种燃料资源间切换，容量 100000，带 USI_ModuleResourceWarehouse。
+大型圆形燃料罐，可在多种燃料资源间切换，供较大飞船使用。
 
 ### 使用场景
-轨道拖船、着陆器、深空加油站的储罐。
+轨道拖船、着陆器和深空加油站的储运。
 
 ### 注意事项
-仅燃料类资源；大罐容积大气罐质量也高。
+只能装燃料类资源；罐越大自重越高。
 
-**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+**包含模块**：燃料切换、贴图切换、贴图切换、资源仓库
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -900,15 +900,15 @@ MK-V 补给便携包：FSfuelSwitch 可在约 30 种资源间切换，容量 125
 **描述**：用于运输各类货物的货运集装箱。
 
 ### 功能
-圆形燃料罐：FSfuelSwitch 可在 11 种燃料资源间切换，容量 230000，带 USI_ModuleResourceWarehouse。
+大型圆形燃料罐，可在多种燃料资源间切换，适合轨道补给站。
 
 ### 使用场景
-轨道拖船、着陆器、深空加油站的储罐。
+轨道拖船、着陆器和深空加油站的储运。
 
 ### 注意事项
-仅燃料类资源；大罐容积大气罐质量也高。
+只能装燃料类资源；罐越大自重越高。
 
-**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+**包含模块**：燃料切换、贴图切换、贴图切换、资源仓库
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -930,15 +930,15 @@ MK-V 补给便携包：FSfuelSwitch 可在约 30 种资源间切换，容量 125
 **描述**：用于运输各类货物的货运集装箱。
 
 ### 功能
-圆形燃料罐：FSfuelSwitch 可在 11 种燃料资源间切换，容量 750000，带 USI_ModuleResourceWarehouse。
+超大型圆形燃料罐，可在多种燃料资源间切换，适合深空任务储运。
 
 ### 使用场景
-轨道拖船、着陆器、深空加油站的储罐。
+轨道拖船、着陆器和深空加油站的储运。
 
 ### 注意事项
-仅燃料类资源；大罐容积大气罐质量也高。
+只能装燃料类资源；罐越大自重越高。
 
-**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+**包含模块**：燃料切换、贴图切换、贴图切换、资源仓库
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -960,15 +960,15 @@ MK-V 补给便携包：FSfuelSwitch 可在约 30 种资源间切换，容量 125
 **描述**：用于运输各类货物的货运集装箱。
 
 ### 功能
-圆形燃料罐：FSfuelSwitch 可在 11 种燃料资源间切换，容量 1800000，带 USI_ModuleResourceWarehouse。
+巨型圆形燃料罐，可在多种燃料资源间切换，是深空燃料库的储罐。
 
 ### 使用场景
-轨道拖船、着陆器、深空加油站的储罐。
+轨道拖船、着陆器和深空加油站的储运。
 
 ### 注意事项
-仅燃料类资源；大罐容积大气罐质量也高。
+只能装燃料类资源；罐越大自重越高。
 
-**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+**包含模块**：燃料切换、贴图切换、贴图切换、资源仓库
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -990,15 +990,15 @@ MK-V 补给便携包：FSfuelSwitch 可在约 30 种资源间切换，容量 125
 **描述**：用于运输各类货物的径向收纳包。
 
 ### 功能
-集装箱收纳包：FSfuelSwitch 可在约 30 种资源间切换，容量约 250，带 Warehouse 与 RecycleBin。
+集装箱收纳包，可在多种资源间切换，是贴壳的小件储运包。
 
 ### 使用场景
-贴壳的小件储运包。
+贴壳的小件储运，适合临时放少量物资。
 
 ### 注意事项
-容量小、可切换资源。
+容量小，可切换资源类型，几乎不占空间。
 
-**包含模块**：`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`、`ModuleWeightDistributableCargo`
+**包含模块**：贴图切换、燃料切换、资源仓库、回收桶、可分配重量货物
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -1020,15 +1020,15 @@ MK-V 补给便携包：FSfuelSwitch 可在约 30 种资源间切换，容量 125
 **描述**：用于运输各类货物的货运集装箱。
 
 ### 功能
-标准圆筒燃料罐：FSfuelSwitch 可在 11 种燃料资源间切换，容量 2500，带 USI_ModuleResourceWarehouse。
+标准圆筒燃料罐，可在多种燃料资源间切换，是着陆器和地面站的主油箱。
 
 ### 使用场景
 着陆器、地面站的主油箱。
 
 ### 注意事项
-仅燃料类资源；大罐自重大，注意发射/着陆质量。
+只能装燃料类资源；罐大自重大，注意发射和着陆质量。
 
-**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+**包含模块**：燃料切换、贴图切换、贴图切换、资源仓库
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -1050,15 +1050,15 @@ MK-V 补给便携包：FSfuelSwitch 可在约 30 种资源间切换，容量 125
 **描述**：用于运输各类货物的货运集装箱。
 
 ### 功能
-标准圆筒燃料罐：FSfuelSwitch 可在 11 种燃料资源间切换，容量 20000，带 USI_ModuleResourceWarehouse。
+中容量圆筒燃料罐，可在多种燃料资源间切换，是着陆器和地面站的主油箱。
 
 ### 使用场景
 着陆器、地面站的主油箱。
 
 ### 注意事项
-仅燃料类资源；大罐自重大，注意发射/着陆质量。
+只能装燃料类资源；罐大自重大，注意发射和着陆质量。
 
-**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+**包含模块**：燃料切换、贴图切换、贴图切换、资源仓库
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -1080,15 +1080,15 @@ MK-V 补给便携包：FSfuelSwitch 可在约 30 种资源间切换，容量 125
 **描述**：用于运输各类货物的货运集装箱。
 
 ### 功能
-标准圆筒燃料罐：FSfuelSwitch 可在 11 种燃料资源间切换，容量 65000，带 USI_ModuleResourceWarehouse。
+大容量圆筒燃料罐，可在多种燃料资源间切换，是着陆器和地面站的主油箱。
 
 ### 使用场景
 着陆器、地面站的主油箱。
 
 ### 注意事项
-仅燃料类资源；大罐自重大，注意发射/着陆质量。
+只能装燃料类资源；罐大自重大，注意发射和着陆质量。
 
-**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+**包含模块**：燃料切换、贴图切换、贴图切换、资源仓库
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 
@@ -1110,15 +1110,15 @@ MK-V 补给便携包：FSfuelSwitch 可在约 30 种资源间切换，容量 125
 **描述**：用于运输各类货物的货运集装箱。
 
 ### 功能
-标准圆筒燃料罐：FSfuelSwitch 可在 11 种燃料资源间切换，容量 160000，带 USI_ModuleResourceWarehouse。
+超大容量圆筒燃料罐，可在多种燃料资源间切换，是大型地面站的主油箱。
 
 ### 使用场景
 着陆器、地面站的主油箱。
 
 ### 注意事项
-仅燃料类资源；大罐自重大，注意发射/着陆质量。
+只能装燃料类资源；罐大自重大，注意发射和着陆质量。
 
-**包含模块**：`FSfuelSwitch`、`FStextureSwitch2`、`FStextureSwitch2`、`USI_ModuleResourceWarehouse`
+**包含模块**：燃料切换、贴图切换、贴图切换、资源仓库
 
 **右键菜单**（`USI_ModuleResourceWarehouse`）：
 

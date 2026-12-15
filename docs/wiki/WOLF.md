@@ -19,7 +19,7 @@ WOLF 独立物流系统的部件。
 | 乘员容量 | 0 |
 | 可存储 | 电量(1000) |
 
-**包含模块**：`WOLF_ConverterModule`、`WOLF_RecipeOptionController`、`WOLF_RecipeOption`、`WOLF_RecipeOption`
+**包含模块**：WOLF_ConverterModule、WOLF_RecipeOptionController、WOLF_RecipeOption、WOLF_RecipeOption
 
 ---
 
@@ -34,7 +34,7 @@ WOLF 独立物流系统的部件。
 | 乘员容量 | 0 |
 | 可存储 | 电量(1000) |
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`USI_InertialDampener`、`WOLF_ConverterModule`、`WOLF_RecipeOptionController`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、地面系绳、WOLF_ConverterModule、WOLF_RecipeOptionController、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption
 
 **右键菜单**（`USI_InertialDampener`）：
 
@@ -56,7 +56,7 @@ WOLF 独立物流系统的部件。
 
 **描述**：用于在运输路线中确定该路线的载荷。
 
-**包含模块**：`WOLF_CargoModule`
+**包含模块**：WOLF_CargoModule
 
 ---
 
@@ -72,7 +72,7 @@ WOLF 独立物流系统的部件。
 
 **描述**：用于在运输路线中确定该路线的载荷。
 
-**包含模块**：`WOLF_CargoModule`
+**包含模块**：WOLF_CargoModule
 
 ---
 
@@ -88,7 +88,7 @@ WOLF 独立物流系统的部件。
 
 **描述**：用于在运输路线中确定该路线的载荷。
 
-**包含模块**：`WOLF_CargoModule`
+**包含模块**：WOLF_CargoModule
 
 ---
 
@@ -104,7 +104,7 @@ WOLF 独立物流系统的部件。
 
 **描述**：用于在运输路线中确定该路线的载荷。
 
-**包含模块**：`WOLF_CargoModule`
+**包含模块**：WOLF_CargoModule
 
 ---
 
@@ -117,7 +117,7 @@ WOLF 独立物流系统的部件。
 | 成本 | 800 |
 | 质量 | 0.005t |
 
-**包含模块**：`WOLF_ConnectorModule`
+**包含模块**：WOLF_ConnectorModule
 
 ---
 
@@ -133,7 +133,7 @@ WOLF 独立物流系统的部件。
 
 **描述**：用于在乘员运输路线中确定该路线的铺位。
 
-**包含模块**：`WOLF_CrewCargoModule`
+**包含模块**：WOLF_CrewCargoModule
 
 ---
 
@@ -149,7 +149,7 @@ WOLF 独立物流系统的部件。
 
 **描述**：用于在乘员运输路线中确定该路线的铺位。
 
-**包含模块**：`WOLF_CrewCargoModule`
+**包含模块**：WOLF_CrewCargoModule
 
 ---
 
@@ -165,7 +165,7 @@ WOLF 独立物流系统的部件。
 
 **描述**：用于在乘员运输路线中确定该路线的铺位。
 
-**包含模块**：`WOLF_CrewCargoModule`
+**包含模块**：WOLF_CrewCargoModule
 
 ---
 
@@ -181,7 +181,7 @@ WOLF 独立物流系统的部件。
 
 **描述**：用于在乘员运输路线中确定该路线的铺位。
 
-**包含模块**：`WOLF_CrewCargoModule`
+**包含模块**：WOLF_CrewCargoModule
 
 ---
 
@@ -196,7 +196,7 @@ WOLF 独立物流系统的部件。
 | 乘员容量 | 0 |
 | 可存储 | 电量(1000) |
 
-**包含模块**：`WOLF_DepotModule`
+**包含模块**：WOLF_DepotModule
 
 ---
 
@@ -211,7 +211,7 @@ WOLF 独立物流系统的部件。
 | 乘员容量 | 0 |
 | 可存储 | 电量(1000) |
 
-**包含模块**：`WOLF_ConverterModule`、`WOLF_RecipeOptionController`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`
+**包含模块**：WOLF_ConverterModule、WOLF_RecipeOptionController、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption
 
 ---
 
@@ -226,7 +226,7 @@ WOLF 独立物流系统的部件。
 | 乘员容量 | 0 |
 | 可存储 | 电量(1000) |
 
-**包含模块**：`WOLF_ConverterModule`、`WOLF_RecipeOptionController`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`
+**包含模块**：WOLF_ConverterModule、WOLF_RecipeOptionController、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption
 
 ---
 
@@ -241,7 +241,7 @@ WOLF 独立物流系统的部件。
 | 乘员容量 | 0 |
 | 可存储 | 电量(1000) |
 
-**包含模块**：`WOLF_ConverterModule`
+**包含模块**：WOLF_ConverterModule
 
 ---
 
@@ -255,7 +255,7 @@ WOLF 独立物流系统的部件。
 | 质量 | 5t |
 | 乘员容量 | 0 |
 
-**包含模块**：`WOLF_HarvesterModule`、`WOLF_RecipeOptionController`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`
+**包含模块**：WOLF_HarvesterModule、WOLF_RecipeOptionController、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption
 （另有 3 个）
 
 ---
@@ -270,7 +270,7 @@ WOLF 独立物流系统的部件。
 | 质量 | 5t |
 | 乘员容量 | 0 |
 
-**包含模块**：`WOLF_HarvesterModule`、`WOLF_RecipeOptionController`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`
+**包含模块**：WOLF_HarvesterModule、WOLF_RecipeOptionController、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption
 （另有 3 个）
 
 ---
@@ -285,7 +285,7 @@ WOLF 独立物流系统的部件。
 | 质量 | 3.457t |
 | 乘员容量 | 0 |
 
-**包含模块**：`USI_InertialDampener`、`USI_SwapController`、`WOLF_HopperBay`、`WOLF_HopperModule`、`ModuleStructuralNode`、`ModuleStructuralNode`
+**包含模块**：地面系绳、配方切换、WOLF_HopperBay、WOLF_HopperModule、结构节点、结构节点
 
 **可选配方**（8 种）：料斗、#autoLOC_502026、#autoLOC_500999、#autoLOC_501002、#autoLOC_501003、液态氢、液态氧、#autoLOC_501000
 
@@ -307,7 +307,7 @@ WOLF 独立物流系统的部件。
 | 质量 | 3.457t |
 | 乘员容量 | 0 |
 
-**包含模块**：`USI_InertialDampener`、`USI_SwapController`、`WOLF_HopperBay`、`WOLF_HopperModule`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`
+**包含模块**：地面系绳、配方切换、WOLF_HopperBay、WOLF_HopperModule、结构节点、结构节点、结构节点、结构节点
 
 **可选配方**（8 种）：料斗、#autoLOC_502026、#autoLOC_500999、#autoLOC_501002、#autoLOC_501003、液态氢、液态氧、#autoLOC_501000
 
@@ -329,7 +329,7 @@ WOLF 独立物流系统的部件。
 | 质量 | 3.457t |
 | 乘员容量 | 0 |
 
-**包含模块**：`USI_InertialDampener`、`USI_SwapController`、`WOLF_HopperBay`、`WOLF_HopperModule`、`ModuleStructuralNode`、`ModuleStructuralNode`
+**包含模块**：地面系绳、配方切换、WOLF_HopperBay、WOLF_HopperModule、结构节点、结构节点
 
 **可选配方**（12 种）：料斗、污垢、奇异矿物、石膏、水合物、金属矿物、矿产、#autoLOC_501007、稀有金属、硅酸盐
 …共 12 种
@@ -352,7 +352,7 @@ WOLF 独立物流系统的部件。
 | 质量 | 3.457t |
 | 乘员容量 | 0 |
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`USI_InertialDampener`、`USI_SwapController`、`WOLF_HopperBay`、`WOLF_HopperModule`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、地面系绳、配方切换、WOLF_HopperBay、WOLF_HopperModule
 
 **可选配方**（12 种）：料斗、污垢、奇异矿物、石膏、水合物、金属矿物、矿产、#autoLOC_501007、稀有金属、硅酸盐
 …共 12 种
@@ -375,7 +375,7 @@ WOLF 独立物流系统的部件。
 | 质量 | 3.457t |
 | 乘员容量 | 0 |
 
-**包含模块**：`USI_InertialDampener`、`USI_SwapController`、`WOLF_HopperBay`、`WOLF_HopperModule`、`ModuleStructuralNode`、`ModuleStructuralNode`
+**包含模块**：地面系绳、配方切换、WOLF_HopperBay、WOLF_HopperModule、结构节点、结构节点
 
 **可选配方**（9 种）：料斗、化学制品、机械、材料套装、金属、聚合物、精炼奇异矿物、硅、专业零件
 
@@ -397,7 +397,7 @@ WOLF 独立物流系统的部件。
 | 质量 | 3.457t |
 | 乘员容量 | 0 |
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`USI_InertialDampener`、`USI_SwapController`、`WOLF_HopperBay`、`WOLF_HopperModule`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、地面系绳、配方切换、WOLF_HopperBay、WOLF_HopperModule
 
 **可选配方**（9 种）：料斗、化学制品、机械、材料套装、金属、聚合物、精炼奇异矿物、硅、专业零件
 
@@ -420,7 +420,7 @@ WOLF 独立物流系统的部件。
 | 乘员容量 | 0 |
 | 可存储 | 电量(1000) |
 
-**包含模块**：`WOLF_ConverterModule`
+**包含模块**：WOLF_ConverterModule
 
 ---
 
@@ -435,7 +435,7 @@ WOLF 独立物流系统的部件。
 | 乘员容量 | 0 |
 | 可存储 | 电量(1000) |
 
-**包含模块**：`WOLF_ConverterModule`
+**包含模块**：WOLF_ConverterModule
 
 ---
 
@@ -450,7 +450,7 @@ WOLF 独立物流系统的部件。
 | 乘员容量 | 0 |
 | 可存储 | 电量(1000) |
 
-**包含模块**：`WOLF_ConverterModule`、`WOLF_RecipeOptionController`、`WOLF_RecipeOption`、`WOLF_RecipeOption`
+**包含模块**：WOLF_ConverterModule、WOLF_RecipeOptionController、WOLF_RecipeOption、WOLF_RecipeOption
 
 ---
 
@@ -465,7 +465,7 @@ WOLF 独立物流系统的部件。
 | 乘员容量 | 0 |
 | 可存储 | 电量(1000) |
 
-**包含模块**：`WOLF_ConverterModule`、`WOLF_RecipeOptionController`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`
+**包含模块**：WOLF_ConverterModule、WOLF_RecipeOptionController、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption、WOLF_RecipeOption
 
 ---
 
@@ -480,7 +480,7 @@ WOLF 独立物流系统的部件。
 | 乘员容量 | 0 |
 | 可存储 | 电量(1000) |
 
-**包含模块**：`WOLF_ConverterModule`
+**包含模块**：WOLF_ConverterModule
 
 ---
 
@@ -498,7 +498,7 @@ WOLF 独立物流系统的部件。
 
 **描述**：坎巴拉人搭乘 WOLF 运输路线的候车点。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModuleProbeControlPoint`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、指令舱、ModuleProbeControlPoint
 （另有 6 个）
 
 **右键菜单**（`ModulePowerCoupler`）：
@@ -536,7 +536,7 @@ WOLF 独立物流系统的部件。
 
 **描述**：坎巴拉人搭乘 WOLF 运输路线的候车点。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModuleScienceContainer`、`ModulePowerCoupler`、`USI_InertialDampener`、`MKSModule`、`WOLF_TerminalModule`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、指令舱、ModuleScienceContainer、电力耦合器、地面系绳、殖民地模块、WOLF_TerminalModule
 
 **右键菜单**（`ModulePowerCoupler`）：
 
@@ -565,7 +565,7 @@ WOLF 独立物流系统的部件。
 | 乘员容量 | 0 |
 | 可存储 | 电量(1000) |
 
-**包含模块**：`WOLF_ConverterModule`
+**包含模块**：WOLF_ConverterModule
 
 ---
 
@@ -580,7 +580,7 @@ WOLF 独立物流系统的部件。
 | 乘员容量 | 0 |
 | 可存储 | 电量(1000) |
 
-**包含模块**：`WOLF_ConverterModule`
+**包含模块**：WOLF_ConverterModule
 
 ---
 
@@ -593,7 +593,7 @@ WOLF 独立物流系统的部件。
 | 成本 | 800 |
 | 质量 | 0.005t |
 
-**包含模块**：`WOLF_CrewTransporterModule`、`WOLF_TransporterModule`
+**包含模块**：WOLF_CrewTransporterModule、WOLF_TransporterModule
 
 ---
 

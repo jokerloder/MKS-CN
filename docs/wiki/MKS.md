@@ -21,15 +21,15 @@ MKS 全部部件（含 Duna/Tundra/Atlas/Ranger 各系列）。
 **描述**：这种爆破装药可用来拆解并回收单个部件、清除已连接的部件，或者直接摧毁整艘飞行器。切勿食用。
 
 ### 功能
-爆破装置（成本100、质量0.001 t、货舱体积10）挂载两个 USI_ModuleDemolition 模块：一个把被拆部件的质量换算为 Recyclables（Efficiency=0.8），另一个换算为 MaterialKits（Efficiency=0.5）。每个模块都提供 EVA 菜单的 part／attached parts／vessel 三种拆解范围；USI_ModuleDemolition.cs 按「部件质量÷资源密度×Efficiency」发放产物，并只存入2000 m内装有 USI_ModuleRecycleBin 且能容纳该资源的回收仓。
+爆破装置，可在舱外把待拆部件炸成回收物或材料套装，用于基地改建时清理旧舱段。
 
 ### 使用场景
-适合基地扩建后拆除旧舱段、清理冗余部件，把废件现场回收成 Recyclables 或 MaterialKits；先布置好能接收对应资源的回收仓再拆。
+基地扩建后拆除旧舱段、清理冗余部件时使用，拆前要先在附近摆好能接收对应物资的回收仓。
 
 ### 注意事项
-事件均 externalToEVAOnly、作用距离5 m，触发即爆炸并摧毁目标部件，属不可逆操作，先存档；产出没有被回收仓接收的部分会损失（余量大于1时会提示），模块本身不耗电、不耗燃料，也没有技能检查。
+拆解不可逆，触发即爆炸并摧毁目标，动手前先存档；回收仓超过2000m接收不到的部分会白白损失，装置本身不耗电也不需技能。
 
-**包含模块**：`USI_ModuleDemolition`、`USI_ModuleDemolition`、`ModuleCargoPart`
+**包含模块**：拆解工具、拆解工具、货物部件
 
 **右键菜单**（`USI_ModuleDemolition`）：
 
@@ -54,15 +54,15 @@ MKS 全部部件（含 Duna/Tundra/Atlas/Ranger 各系列）。
 **描述**：这个模块为您的殖民地带来了更先进的农业技术。虽然它自身的空间有限，但它可以利用其他更具拓展性的模块，通过各种农业途径来帮助您补充物资。
 
 ### 功能
-农业模块，含5种转换配方：Agroponics（覆盖物Mulch+肥料→物资Supplies）、CultivateByS/D（基质/污垢+水+肥料→物资）、AgricultureByS/D（基质/污垢→有机物Organics）；存电1000、机械100、回收物100、有机物100；可展开、可控制，带MKS效率件（EfficiencyMultiplier≈1.163，ScienceBoost）。
+可展开的农业模块，把回收废料、本地基质和污垢加工成食物补给与有机物。
 
 ### 使用场景
-早期前哨的补给生产核心，用回收废料或本地基质/污垢造食物，与精炼、回收模块配套。
+早期前哨的食物生产核心，配合回收模块和储罐组成闭合补给链。
 
 ### 注意事项
-主配方依赖生物学家(BotanySkill)/农业专家(AgronomySkill)在场才满效率，且持续消耗肥料、水与机械；可展开需先部署。
+主要配方需要生物学家或农业专家在场才满效率，并持续消耗肥料、水和机械。可展开，落地后要先部署。
 
-**包含模块**：`ModuleCommand`、`ModulePowerCoupler`、`USI_InertialDampener`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Converter`、`ModuleScienceContainer`、`ModuleAnimateGeneric`、`USIAnimation`、`ModuleWeightDistributor`
+**包含模块**：指令舱、电力耦合器、地面系绳、殖民地模块、配方切换、可换舱段、转换器、ModuleScienceContainer、通用动画、展开动画、ModuleWeightDistributor
 
 **可选配方**（5 种）：空气种植、耕种(基质)、耕种(污垢)、有机农业(基质)、有机农业(污垢)
 
@@ -117,15 +117,15 @@ MKS 全部部件（含 Duna/Tundra/Atlas/Ranger 各系列）。
 **描述**：坎巴拉太空家园为您带来家一般的舒适体验，而且我们保证，与竞争对手相比，其爆炸性减压的可能性至少降低了30%。它可以设置为生命维持资源回收器（独立式或行星水过滤系统），或者作为您的坎巴拉人的共享生活空间。
 
 ### 功能
-居住模块，可切换再循环器(Recycler)、水净化器(Purifier)、居住环境(Habitat：BaseHabMultiplier 1.4、CrewCapacity 4)；存电1000；可展开、可控制。
+可展开的居住模块，提供再循环、水净化和居住三种模式，可住4人并提升居住舒适度。
 
 ### 使用场景
-早期基地住人核心，提供居住乘数加成与生命维持回收，配合农业模块维持长期驻留。
+早期基地的住人核心，配合农业和医疗模块维持长期驻留。
 
 ### 注意事项
-居住/回收选项挂在 USILS 下，需装 USI Life Support 才出现；居住加成是乘数而非月数，长期驻留仍需叠加生活空间。
+居住和回收功能要装生命维持扩展才生效；居住加成只是乘数，长期驻留还得靠更多生活空间。
 
-**包含模块**：`ModuleCommand`、`ModulePowerCoupler`、`USI_InertialDampener`、`MKSModule`、`ModuleScienceContainer`、`ModuleAnimateGeneric`、`USIAnimation`、`ModuleWeightDistributor`
+**包含模块**：指令舱、电力耦合器、地面系绳、殖民地模块、ModuleScienceContainer、通用动画、展开动画、ModuleWeightDistributor
 
 **右键菜单**（`ModulePowerCoupler`）：
 
@@ -171,15 +171,15 @@ MKS 全部部件（含 Duna/Tundra/Atlas/Ranger 各系列）。
 **描述**：这个先进的殖民模块专为长期定居设计，提供了充足的空间和生活设施以供长期居住。可支持一名坎巴拉人生活。
 
 ### 功能
-单人殖民模块，CrewCapacity 1；含LivingModule生命维持扩展选项（耗电+殖民地用品ColonySupplies）；存电1000；可展开、可控制。
+小型单人殖民舱，能容纳1名坎巴拉人，并提供基本的生活维持扩展。
 
 ### 使用场景
-早期最小居住单元，容纳1名坎巴拉人维持基本生活。
+早期最小的居住单元，用来安置第一名驻守队员。
 
 ### 注意事项
-只有生活维持扩展、无生育/殖民增长模块；依赖 USI Life Support 与殖民地用品补给。
+只提供生活维持，没有生育和殖民增长功能；需要殖民地用品补给，并依赖生命维持扩展。
 
-**包含模块**：`ModuleCommand`、`USI_InertialDampener`、`ModulePowerCoupler`、`MKSModule`、`ModuleScienceContainer`、`ModuleAnimateGeneric`、`USIAnimation`、`ModuleWeightDistributor`
+**包含模块**：指令舱、地面系绳、电力耦合器、殖民地模块、ModuleScienceContainer、通用动画、展开动画、ModuleWeightDistributor
 
 **右键菜单**（`USI_InertialDampener`）：
 
@@ -225,15 +225,15 @@ MKS 全部部件（含 Duna/Tundra/Atlas/Ranger 各系列）。
 **描述**：物资补给中心使飞船（以及直接连接在其上的物资仓库）能够参与行星物资调配，从行星库存中取用或储存物资。
 
 ### 功能
-物资补给中心，含物流传送转换器(TransportCredits：材料+燃料→物流点)；带行星/轨道物流、资源分配器、探测控制点；存物流点100000；可展开、可控制。
+基地物流中心，把材料和燃料转换成物流点，并参与行星与轨道间的物资调配。
 
 ### 使用场景
-基地物流枢纽，把本地材料转成物流点数，参与行星/轨道物资调配（取用或存储）。
+基地扩张期的物流枢纽，把本地产出转运到其他基地或轨道站。
 
 ### 注意事项
-物流转换无指定专业技能加成；物流点需与殖民地库存联动，且要持续供给材料与电。
+物流转换没有专业技能加成，但要持续供给材料和电，物流点还要与殖民地库存联动才能用。
 
-**包含模块**：`ModuleCommand`、`ModuleProbeControlPoint`、`ModulePowerCoupler`、`ModuleResourceDistributor`、`ModulePlanetaryLogistics`、`USI_InertialDampener`、`ModuleOrbitalLogistics`、`MKSModule`、`USI_Converter`、`ModuleScienceContainer`、`ModuleAnimateGeneric`、`USIAnimation`
+**包含模块**：指令舱、ModuleProbeControlPoint、电力耦合器、ModuleResourceDistributor、行星物流、地面系绳、轨道物流、殖民地模块、转换器、ModuleScienceContainer、通用动画、展开动画
 （另有 1 个）
 
 **可选配方**（1 种）：物流传送
@@ -287,15 +287,15 @@ MKS 全部部件（含 Duna/Tundra/Atlas/Ranger 各系列）。
 **描述**：当您的坎巴拉人遭遇不幸，或是思乡情切时，只需将他们送入医疗舱，您船上的科学家就能帮助他们重拾快乐与健康。此功能仅对舱内的坎巴拉人有效，且会消耗殖民地物资。该医疗舱可容纳2名坎巴拉人接受治疗。
 
 ### 功能
-医疗舱，含MedBay选项（耗电+殖民地用品，治疗/恢复舱内乘员）；CrewCapacity 2、BonusEffect=RepBoost；存电1000；可展开、可控制。
+小型医疗舱，能容纳2人，为舱内乘员提供日常的治疗与恢复服务。
 
 ### 使用场景
-早期基地医疗保障，配合居住/农业维持乘员健康与快乐，兼提供声望研究加成。
+早期基地的医疗保障，配合居住模块维持乘员健康。
 
 ### 注意事项
-仅对舱内乘员生效，需持续消耗殖民地用品；依赖 USI Life Support。
+只对舱内乘员生效，并持续消耗殖民地用品和电；需要生命维持扩展。
 
-**包含模块**：`ModuleCommand`、`USI_InertialDampener`、`ModulePowerCoupler`、`MKSModule`、`ModuleScienceContainer`、`ModuleAnimateGeneric`、`USIAnimation`、`ModuleWeightDistributor`
+**包含模块**：指令舱、地面系绳、电力耦合器、殖民地模块、ModuleScienceContainer、通用动画、展开动画、ModuleWeightDistributor
 
 **右键菜单**（`USI_InertialDampener`）：
 
@@ -341,15 +341,15 @@ MKS 全部部件（含 Duna/Tundra/Atlas/Ranger 各系列）。
 **描述**：该模块配备有远程电力分配系统，包括大容量蓄电池组和小型核电站。但不包含散热器。
 
 ### 功能
-能源调配模块，内置核反应堆转换器(富集铀EnrichedUranium→贫化燃料DepletedFuel+氙气XenonGas+电)、15000电储、电力分配器；含ModuleCoreHeat产热；可展开、可控制。
+核电调配模块，用富集铀发电，附带氙气副产物和15000电量储能。
 
 ### 使用场景
-早期前哨电源中心，为基地供电并副产氙气。
+早期前哨的电源中心，可为整座基地供电并副产氙气。
 
 ### 注意事项
-cfg不含散热器，堆芯产热需外接散热否则过热停机；需补给富集铀并处理贫化燃料。
+反应堆产热，必须外接散热器，否则会过热停机；还要定期补给富集铀并处理贫化燃料。
 
-**包含模块**：`ModuleCommand`、`ModuleOverheatDisplay`、`ModuleCoreHeat`、`USI_InertialDampener`、`ModulePowerCoupler`、`ModulePowerDistributor`、`MKSModule`、`USI_Converter`、`ModuleScienceContainer`、`ModuleAnimateGeneric`、`USIAnimation`、`ModuleWeightDistributor`
+**包含模块**：指令舱、过热显示、堆芯热量、地面系绳、电力耦合器、ModulePowerDistributor、殖民地模块、转换器、ModuleScienceContainer、通用动画、展开动画、ModuleWeightDistributor
 
 **可选配方**（1 种）：核反应堆
 
@@ -401,15 +401,15 @@ cfg不含散热器，堆芯产热需外接散热否则过热停机；需补给�
 **描述**：作为长期殖民地的首批组建模块之一，先遣模块具备本地物资补给能力、基础训练设施、生命维持资源回收设施、KerbNet 接入功能，以及用于外星建造的勘测站功能。
 
 ### 功能
-先遣模块，含Recycler再循环、KerbNet接入、经验管理、Konstruction工头/助手、资源勘测、殖民奖励；存机械400、回收物400、电1000；可展开、可控制。
+可展开的先遣模块，集补给回收、建造辅助、资源勘测和殖民奖励于一身，是基地的起点。
 
 ### 使用场景
-首批着陆的开拓核心，集补给回收、建造与勘测于一体，适合做基地起点。
+首批着陆时的开拓核心，适合作为基地的第一块拼图。
 
 ### 注意事项
-不含行星/轨道物流（物流另配LogCenter）；回收选项依赖 USI Life Support；自身不发电需外部供电。
+自身不发电，需要外部供电；不带行星物流，物流要另配补给中心；回收功能依赖生命维持扩展。
 
-**包含模块**：`ModuleCommand`、`ModuleProbeControlPoint`、`ModulePowerCoupler`、`ModuleKerbNetAccess`、`ModuleExperienceManagement`、`ModuleKonstructionForeman`、`ModuleKonstructionHelper`、`ModuleResourceDistributor`、`ModuleColonyRewards`、`ModuleResourceSurveyor`、`USI_InertialDampener`、`MKSModule`
+**包含模块**：指令舱、ModuleProbeControlPoint、电力耦合器、ModuleKerbNetAccess、ModuleExperienceManagement、建造工头、建造辅助、ModuleResourceDistributor、殖民地奖励、资源勘测、地面系绳、殖民地模块
 （另有 4 个）
 
 **右键菜单**（`ModulePowerCoupler`）：
@@ -468,15 +468,15 @@ cfg不含散热器，堆芯产热需外接散热否则过热停机；需补给�
 **描述**：一款可完全展开的、便携式的照明套件。内置有太阳能板。当太阳能板电力不足时，也可以使用电力耦合装置供电。
 
 ### 功能
-“向日葵”便携式照明套件（成本500、质量0.01 t、CrewCapacity=0）由 USIAnimation 的 Deploy 动画展开，内置 chargeRate=1.5/s 的 ModuleDeployableSolarPanel、耗电的 ModuleLight（resourceAmount=0.01）、100 EC 储能、持续耗电0.02777778/s 的 ModuleCommand（minimumCrew=0）、ModulePowerCoupler 与 ModuleLogisticsConsumer，兼作可部署灯具、太阳能电源和无人指挥节点。
+“向日葵”便携式照明套件，展开后当灯具用，自带小太阳能板给100电量电池充电，也能兼作无人指挥节点。
 
 ### 使用场景
-早期行星前哨、临时营地和基地外侧的便携照明兼应急电源，白天靠自带非追踪太阳能板回充100 EC电池，夜间或阴影区给作业面补光。
+早期行星前哨、临时营地和基地外侧的补光与应急电源，白天充电、夜里给作业面照明。
 
 ### 注意事项
-照明和无人 ModuleCommand 都耗电，长时间无光时留意余量。cfg 的 PowerCouplingRange=250 在所给 ModulePowerCoupler 源码中未被使用，实际取电由 ModuleLogisticsConsumer 在已着陆时寻找带 ModulePowerDistributor 的PDU并按 ActiveDistributionRange 判定，不是写了250就能隔250 m随便取电。
+照明和无人指挥都持续耗电，长期不见光要留意电量；实际取电要看附近配电节点的工作范围，别指望隔很远也能供电。
 
-**包含模块**：`ModuleDeployableSolarPanel`、`USIAnimation`、`ModuleLight`、`ModulePowerCoupler`、`ModuleLogisticsConsumer`、`ModuleCommand`、`ModuleCargoPart`
+**包含模块**：ModuleDeployableSolarPanel、展开动画、ModuleLight、电力耦合器、物流消耗器、指令舱、货物部件
 
 **右键菜单**（`USIAnimation`）：
 
@@ -505,17 +505,17 @@ cfg不含散热器，堆芯产热需外接散热否则过热停机；需补给�
 **描述**：MEU-100 脉冲式钻机可用于从星球表面开采有价值的资源。由于其配备有各种型号的可更换钻头，该钻机可以专注于开采某一特定资源，也可以同时开采所有资源，后续再进行分类。
 
 ### 功能
-MEU-100 脉冲式钻机（成本1112、质量0.2 t）是地表 USI_Harvester，工作时耗 ElectricCharge 12.2/s、ImpactRange=7，带 ModuleCoreHeat（CoreTempGoal=500、CoreShutdownTemp=1000、MaxCoolant=50）并产热。它由 USI_SwappableBay 选择一个 USI_HarvesterSwapOption：Dirt 的 Efficiency=6.1，其余基础配方均为1.22，可选 Dirt、Gypsum、Minerals、Substrate、MetallicOre、Water、Hydrates、Uraninite、RareMetals、ExoticMinerals、Silicates、Rock、Ore；每个选项只把采集器设为一种 ResourceName。cfg 另有 NEEDS[Karbonite] 的 Karbonite、Karborundum 选项（同为1.22），当前 MM 缓存未包含。
+MEU-100脉冲式钻机，紧凑型地表采矿机，可从多种矿物中选一种开采，是早期基地的矿石来源。
 
 ### 使用场景
-早中期行星表面基地的紧凑采矿机，成本低、质量小，适合先采 Dirt 或 Ore 等一种当地资源给后续产线，用小型着陆器运上地表或装在基地边缘。
+早中期行星表面基地的紧凑采矿机，先采一种当地矿物供给产线，可装在小着陆器或基地边缘。
 
 ### 注意事项
-非A型选项全部 UseSpecialistBonus=true、ExperienceEffect=DrillSkill（另有 SpecialistEfficiencyFactor=0.2、SpecialistBonusBase=0.05），可吃对应专家加成；它产热且 AutoShutdown=true，cfg 的 ThermalEfficiency 在500处峰值1、偏离即下降，要配散热器和供电。飞行中切换配方默认需具 RepairSkill 的乘员 EVA 操作，并消耗 SpecializedParts 1、MaterialKits 5、ElectricCharge 5（USI_ConverterOptions 默认成本倍率1）。
+钻探专家能提高效率；工作产热，需配散热器和供电，过热会自动停机。飞行中换配方要维修职业乘员出舱，消耗专业零件和材料套装。
 
-**包含模块**：`ModuleAnimationGroup`、`ModuleOverheatDisplay`、`ModuleCoreHeat`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Harvester`
+**包含模块**：动画组、过热显示、堆芯热量、殖民地模块、配方切换、可换舱段、采掘器
 
-**可选配方**（13 种）：污垢、石膏、矿产(Minerals)、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
+**可选配方**（13 种）：污垢、石膏、矿产、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
 …共 13 种
 
 **右键菜单**（`MKSModule`）：
@@ -544,17 +544,17 @@ MEU-100 脉冲式钻机（成本1112、质量0.2 t）是地表 USI_Harvester，�
 **描述**：这是MEU-100 脉冲式钻机的自动化型号，可用于从星球表面开采有价值的资源。由于其配备有各种型号的可更换钻头，该钻机可以专注于开采某一特定资源，也可以同时开采所有资源，后续再进行分类。
 
 ### 功能
-MEU-100A 是 MEU-100 的自动化型号（成本1223、质量0.278 t），USI_Harvester 耗 ElectricCharge 8/s、ImpactRange=7、产热且 AutoShutdown=true，核心热参数 CoreTempGoal=500、CoreShutdownTemp=1000、MaxCoolant=50。USI_HarvesterSwapOption 的 Efficiency 为 Dirt=4、其余基础选项=0.8，13种基础 ResourceName 与01相同；cfg 另有 NEEDS[Karbonite] 的 Karbonite、Karborundum（0.8，当前 MM 缓存未启用）。
+MEU-100A自动化钻机，MEU-100的无人型号，不依赖钻探专家，仍可开采多种矿物。
 
 ### 使用场景
-无人值守前哨或想把钻探专家留给别处的早期自动化采矿区，以较低的效率参数换取不依赖专家加成。
+无人值守前哨或想把专家留给别处的早期采矿区，用较低效率换取自动化运行。
 
 ### 注意事项
-cfg 明确关闭专家加成（USI_Harvester UseSpecialistBonus=false，所有选项也未启用），但仍耗电并产热，不能当成免散热版本。切换配方同样默认需 RepairSkill 乘员 EVA，消耗 SpecializedParts 1、MaterialKits 5、ElectricCharge 5；编辑器内切换不扣资源。
+不享受专家加成，但照样耗电产热，散热不能省；飞行中换配方仍需维修职业乘员出舱，消耗专业零件和材料套装。
 
-**包含模块**：`ModuleAnimationGroup`、`ModuleOverheatDisplay`、`ModuleCoreHeat`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Harvester`
+**包含模块**：动画组、过热显示、堆芯热量、殖民地模块、配方切换、可换舱段、采掘器
 
-**可选配方**（13 种）：污垢、石膏、矿产(Minerals)、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
+**可选配方**（13 种）：污垢、石膏、矿产、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
 …共 13 种
 
 **右键菜单**（`MKSModule`）：
@@ -583,17 +583,17 @@ cfg 明确关闭专家加成（USI_Harvester UseSpecialistBonus=false，所有�
 **描述**：MEU-500 脉冲式钻机可用于从星球表面开采有价值的资源。由于其配备有各种型号的可更换钻头，该钻机可以专注于开采某一特定资源，也可以同时开采所有资源，后续再进行分类。每个钻头的产热量、功率和产量都是独立的。
 
 ### 功能
-MEU-500 脉冲式钻机（成本7997、质量0.984 t，模型有灰红、灰绿、灰黄、灰白和Stock涂装变体）是地表 USI_Harvester，耗 ElectricCharge 20/s、ImpactRange=5，产热且 AutoShutdown=true，核心热参数 CoreTempGoal=500、CoreShutdownTemp=1000、MaxCoolant=100。其 USI_HarvesterSwapOption 的 Efficiency 为 Dirt=10、其余基础配方=2，ResourceName 有 Dirt、Gypsum、Minerals、Substrate、MetallicOre、Water、Hydrates、Uraninite、RareMetals、ExoticMinerals、Silicates、Rock、Ore；cfg 另列 NEEDS[Karbonite] 的 Karbonite、Karborundum（2，当前 MM 缓存未启用）。
+MEU-500脉冲式钻机，中期工业级地表采矿机，产量比MEU-100更高，可从多种矿物中选一种开采。
 
 ### 使用场景
-中期地表工业基地的采矿主力，比01型单位时间产出更高；适合与加工机、较大储罐和稳定发电散热配套，持续供应某种地表矿物。
+中期地表工业基地的采矿主力，配合加工机、大储罐和稳定发电散热，持续供应一种矿物。
 
 ### 注意事项
-非A型选项 UseSpecialistBonus=true、ExperienceEffect=DrillSkill，可获钻探专家加成；工作产热，ThermalEfficiency 在500处峰值1，AutoShutdown=true，应按 MaxCoolant=100 配散热（cfg 注释50≈一台小型散热器）。飞行中换配方默认需 RepairSkill 乘员 EVA，消耗 SpecializedParts 2、MaterialKits 10、ElectricCharge 10；编辑器内免费。
+钻探专家能提高效率；工作产热强，要配足散热器，过热会自动停机。飞行中换配方需维修职业乘员出舱，消耗专业零件和材料套装。
 
-**包含模块**：`ModuleAnimationGroup`、`ModuleOverheatDisplay`、`ModuleCoreHeat`、`ModulePartVariants`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Harvester`
+**包含模块**：动画组、过热显示、堆芯热量、外观变体、殖民地模块、配方切换、可换舱段、采掘器
 
-**可选配方**（13 种）：污垢、石膏、矿产(Minerals)、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
+**可选配方**（13 种）：污垢、石膏、矿产、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
 …共 13 种
 
 **右键菜单**（`MKSModule`）：
@@ -622,17 +622,17 @@ MEU-500 脉冲式钻机（成本7997、质量0.984 t，模型有灰红、灰绿�
 **描述**：这是MEU-500 脉冲式钻机的自动化型号，可用于从星球表面开采有价值的资源。由于其配备有各种型号的可更换钻头，该钻机可以专注于开采某一特定资源，也可以同时开采所有资源，后续再进行分类。每个钻头的产热量、功率和产量都是独立的。
 
 ### 功能
-MEU-500A 自动化脉冲式钻机（成本8796、质量0.983 t）是耗 ElectricCharge 13.1/s、ImpactRange=5 的产热 USI_Harvester，AutoShutdown=true，CoreTempGoal=500、CoreShutdownTemp=1000、MaxCoolant=100。其选项 Efficiency 为 Dirt=6.55、其余基础 ResourceName=1.31，13种基础矿种与02相同；cfg 另有 NEEDS[Karbonite] 的 Karbonite、Karborundum（1.31，当前 MM 缓存未启用）。
+MEU-500A自动化钻机，MEU-500的无人型号，无需钻探专家也能稳定采矿。
 
 ### 使用场景
-无人前哨的中型自动采矿或中期不想给钻机配专家的基地，适合接替01A上量，并接入加工机和储罐组成的供矿线。
+无人前哨的中型自动采矿区，用来接替MEU-100A上量，接入加工机和储罐组成的供矿线。
 
 ### 注意事项
-cfg 关闭专家加成（USI_Harvester UseSpecialistBonus=false，选项未启用），Efficiency 全面低于02，但耗电也降到13.1/s；仍会产热且 AutoShutdown=true，散热不能省。换配方默认要 RepairSkill 乘员 EVA，耗 SpecializedParts 2、MaterialKits 10、ElectricCharge 10；编辑器内不扣。
+效率比MEU-500低，耗电少些，但照样产热并会自动停机，散热不能省；换配方需维修职业乘员出舱，消耗专业零件和材料套装。
 
-**包含模块**：`ModuleAnimationGroup`、`ModuleOverheatDisplay`、`ModuleCoreHeat`、`ModulePartVariants`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Harvester`
+**包含模块**：动画组、过热显示、堆芯热量、外观变体、殖民地模块、配方切换、可换舱段、采掘器
 
-**可选配方**（13 种）：污垢、石膏、矿产(Minerals)、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
+**可选配方**（13 种）：污垢、石膏、矿产、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
 …共 13 种
 
 **右键菜单**（`MKSModule`）：
@@ -661,17 +661,17 @@ cfg 关闭专家加成（USI_Harvester UseSpecialistBonus=false，选项未启�
 **描述**：这款工业条带采矿机可用于从星球表面开采有价值的资源。由于其配备有各种型号的可更换钻头，该钻机可以专注于开采某一特定资源，也可以同时开采所有资源，后续再进行分类。每个钻头的产热量、功率和产量都是独立的。
 
 ### 功能
-工业条带采矿机（成本6000、质量8.332 t，模型放大2倍并有多色涂装变体）的 USI_Harvester 耗 ElectricCharge 60/s、ImpactRange=15，产热且 AutoShutdown=true，CoreTempGoal=500、CoreShutdownTemp=1000、MaxCoolant=200。其选项 Efficiency 为 Dirt=30、其余基础矿种=6，13种基础 ResourceName 同02（Dirt、Gypsum、Minerals、Substrate、MetallicOre、Water、Hydrates、Uraninite、RareMetals、ExoticMinerals、Silicates、Rock、Ore）；cfg 另列 NEEDS[Karbonite] 的 Karbonite、Karborundum（6，当前 MM 缓存未启用）。
+工业条带采矿机，大型地表采矿设备，可长时间连续开采一种矿物，产量远高于脉冲式钻机。
 
 ### 使用场景
-中后期大型行星基地的工业级持续供矿，适合给多台加工机和大储罐喂料；要按 EC60/s 与 MaxCoolant=200 的体量准备发电和散热阵列。
+中后期大型行星基地的工业供矿主力，给多台加工机和大储罐喂料，要配大功率发电和散热阵列。
 
 ### 注意事项
-非A型选项 UseSpecialistBonus=true、ExperienceEffect=DrillSkill，可吃钻探专家加成；它自质量大、产热强，AutoShutdown=true，散热不足会降效甚至停机。换配方默认需 RepairSkill 乘员 EVA，消耗 SpecializedParts 8、MaterialKits 40、ElectricCharge 40；编辑器内切换不扣。
+钻探专家能提高效率；设备产热很强，散热不足会降效甚至停机。换配方要维修职业乘员出舱，消耗专业零件和材料套装。
 
-**包含模块**：`ModuleAnimationGroup`、`ModuleOverheatDisplay`、`ModuleCoreHeat`、`ModulePartVariants`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Harvester`
+**包含模块**：动画组、过热显示、堆芯热量、外观变体、殖民地模块、配方切换、可换舱段、采掘器
 
-**可选配方**（13 种）：污垢、石膏、矿产(Minerals)、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
+**可选配方**（13 种）：污垢、石膏、矿产、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
 …共 13 种
 
 **右键菜单**（`MKSModule`）：
@@ -700,17 +700,17 @@ cfg 关闭专家加成（USI_Harvester UseSpecialistBonus=false，选项未启�
 **描述**：这款自动化工业条带采矿机可用于从星球表面开采有价值的资源。由于其配备有各种型号的可更换钻头，该钻机可以专注于开采某一特定资源，也可以同时开采所有资源，后续再进行分类。每个钻头的产热量、功率和产量都是独立的。
 
 ### 功能
-自动化工业条带采矿机（成本43993、质量6.55 t）的 USI_Harvester 耗 ElectricCharge 52.4/s、ImpactRange=15，产热且 AutoShutdown=true，CoreTempGoal=500、CoreShutdownTemp=1000、MaxCoolant=200。其选项 Efficiency 为 Dirt=26.2、其余基础矿种=5.24，13种基础 ResourceName 同03；cfg 另有 NEEDS[Karbonite] 的 Karbonite、Karborundum（5.24，当前 MM 缓存未启用）。
+自动化工业条带采矿机，无需钻探专家的大型采矿设备，适合无人值守的规模化供矿。
 
 ### 使用场景
-大型前哨的自动化规模采矿，适合后期要稳定大批量供矿、又不想把钻探专家绑在钻机上的基地；配合三型加工设备和大型散热阵列使用。
+后期大型前哨的自动化采矿，配合多台加工设备和大型散热阵列，稳定供应大批量矿物。
 
 ### 注意事项
-A型的 USI_Harvester UseSpecialistBonus=false，选项也不启用专家加成，定位是关闭这项依赖的自动化型号；与03比 Dirt26.2低于30、其余5.24低于6，耗电52.4/s略低，但仍产热并 AutoShutdown=true，散热不可省。换配方默认需 RepairSkill 乘员 EVA，耗 SpecializedParts 7、MaterialKits 35、ElectricCharge 35；编辑器内不扣。
+效率略低于工业条带采矿机，耗电也稍少，但产热依旧强，散热不能省；换配方仍需维修职业乘员出舱，消耗专业零件和材料套装。
 
-**包含模块**：`ModuleAnimationGroup`、`ModuleOverheatDisplay`、`ModuleCoreHeat`、`ModulePartVariants`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Harvester`
+**包含模块**：动画组、过热显示、堆芯热量、外观变体、殖民地模块、配方切换、可换舱段、采掘器
 
-**可选配方**（13 种）：污垢、石膏、矿产(Minerals)、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
+**可选配方**（13 种）：污垢、石膏、矿产、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
 …共 13 种
 
 **右键菜单**（`MKSModule`）：
@@ -739,15 +739,15 @@ A型的 USI_Harvester UseSpecialistBonus=false，选项也不启用专家加成�
 **描述**：可扩展、可弯曲、可连接的管状通道，长度可达50m。需要KAS模组才能正常使用。
 
 ### 功能
-MKS柔性管道（成本200、质量0.05 t）在原始 cfg 中是两端 size1／可堆叠并可表面连接的管段，fuelCrossFeed=True，带可开关发光的 ModuleColorChanger（_EmissiveColor），未包含柔性伸缩或 KAS 连接模块。中文本地化虽称它是可伸缩、弯曲、连接至50 m且需要KAS的通道，但当前安装的 MM 缓存中也没有 KASLinkSourceInteractive，仅见颜色控制等模块。
+MKS柔性管道，短管段结构件，可表面连接和堆叠，带可开关的发光装饰。
 
 ### 使用场景
-可作为基地或空间站的固定短管连接／装饰；只有另装KAS并确认补丁实际生效后才按可伸缩通道使用，当前环境按硬质结构管规划。
+基地或空间站的固定短管连接和装饰；当前环境按硬质结构管规划，别指望它自动伸缩。
 
 ### 注意事项
-按原始 cfg 与最近 MM 缓存核对，它当前没有自动弯曲、抓钩对接或乘员通道逻辑，不能指望它跨接间隙；描述中的50 m和KAS依赖是本地化说明，实机柔性行为（未核实）。
+目前没有自动弯曲、抓钩对接或乘员通行功能，跨接间隙要用别的部件；别把它当可伸缩通道。
 
-**包含模块**：`ModuleColorChanger`
+**包含模块**：颜色调整
 
 ---
 
@@ -765,15 +765,15 @@ MKS柔性管道（成本200、质量0.05 t）在原始 cfg 中是两端 size1／
 **描述**：一个充气式液燃液氧储罐！
 
 ### 功能
-充气式燃料罐（成本500、质量0.25 t）是普通 FuelTank，RESOURCE 储量 LiquidFuel=315、Oxidizer=385，初始 amount 均为0，资源流动模式为 STACK_PRIORITY_FLOW。USIAnimatedFuelTank 每个 FixedUpdate 按「已装资源总量÷总容量」驱动 Inflate 充气动画，ModuleFuelJettison 提供燃料抛射／泄放。
+充气式燃料罐，轻量油箱，装满时提供315L液体燃料和385L氧化剂，罐体随油量充气。
 
 ### 使用场景
-给以 LiquidFuel/Oxidizer 为推进剂的着陆器或上升级当轻量充气油箱，适合空罐运输、到轨或到面后加注再使用。
+给以液体燃料和氧化剂为推进剂的着陆器或上升级当油箱，适合空罐运输，到轨或落地后再加注。
 
 ### 注意事项
-充气外观只是油量指示（动画归一化时间=usedCap/totCap），没有手动部署步骤，也不是扩容魔法；它确实有315+385的固定容量。ModuleFuelJettison 泄放推进剂不可逆，着陆前或基地旁使用前先确认剩余油量。
+充气外观只是油量指示，不是手动展开，也不会凭空扩容；泄放燃料不可逆，着陆前先确认剩余油量。
 
-**包含模块**：`USIAnimatedFuelTank`、`ModuleFuelJettison`
+**包含模块**：USIAnimatedFuelTank、ModuleFuelJettison
 
 ---
 
@@ -790,15 +790,15 @@ MKS柔性管道（成本200、质量0.05 t）在原始 cfg 中是两端 size1／
 **描述**：一个大型稳定器，能确保你的载荷或基地组件安全着陆，非常适合在你找不到平坦地面降落时使用！
 
 ### 功能
-着陆稳定器（成本100、质量0.053 t）带 ModuleAnimateGeneric 的 Deploy 动画，可反复切换展开／收起稳定器，并安装 USI_InertialDampener 提供地面系留（Ground tether）。它没有轮子、引擎或储能，是纯支撑加稳定部件。
+着陆稳定器，可反复展开和收起，用来支撑着陆器或基地舱，并提供地面系留固定。
 
 ### 使用场景
-行星着陆器、基地舱的着陆支承和落地固定，尤其适合不平坦地表的基地组件；降落后展开，并由EVA菜单或动作组启用Ground tether防滑移。
+行星着陆器、基地舱的着陆支承，尤其适合不平坦地表；落地后展开并开启地面系留防滑移。
 
 ### 注意事项
-USI_InertialDampener 的 isActive 初值为false，需在部件菜单EVA切换或用动作组开启，切换会同步整船所有同类模块；cfg 没有为它声明耗电、耗材或展开条件，但稳定性来自接地系留，它本身不提供轮组机动或发电。
+地面系留默认关闭，要在部件菜单或动作组里手动开启，切换会同步整船同类部件；它不带轮子、引擎或发电，只负责支撑稳定。
 
-**包含模块**：`ModuleAnimateGeneric`、`USI_InertialDampener`
+**包含模块**：通用动画、地面系绳
 
 **右键菜单**（`USI_InertialDampener`）：
 
@@ -822,15 +822,15 @@ USI_InertialDampener 的 isActive 初值为false，需在部件菜单EVA切换�
 **描述**：一个小型车轮，用于移动基地组件。
 
 ### 功能
-着陆模块化轮组（成本100、质量0.05 t）是半径0.16的小型电动脚轮：ModuleWheelBase 标注 Motorized，含悬挂（suspensionDistance=0.1、springRatio=5、damperRatio=1.0）、转向（steeringResponse=1.5）、驱动（wheelSpeedMax=11、driveResponse=2）、制动（maxBrakeTorque=0.34）及可收放的 ModuleWheelDeployment。ModuleWheelMotor 声明 ElectricCharge rate=1、idleDrain=0，轮组本身无EC储量。
+着陆模块化轮组，小型电动脚轮，带悬挂、转向、驱动和制动，可收放，用来在地面搬移基地模块。
 
 ### 使用场景
-用于在地面搬移已着陆的基地模块、小车或摆渡底座，配合展开的支腿低速定位，而不是高速长途行驶。
+已着陆基地模块、小车或摆渡底座的短途移动，配合展开的支腿低速定位，不适合高速长途行驶。
 
 ### 注意事项
-驱动会耗电，脱离基地电网前确认供电；cfg 的 idleDrain=0 只说明怠速排放为零，不代表行驶不耗电，也没有自带发电机。部署／收起通过 ModuleWheelDeployment 切换 LandingWheel 动画状态，wheelSpeedMax=11 的设定适合小车，别拿它当高速越野轮。
+驱动耗电，脱离基地电网前先确认供电；它没有自带发电机和电量储备，收起和展开通过部件菜单切换。
 
-**包含模块**：`ModuleWheelBase`、`ModuleWheelSuspension`、`ModuleWheelSteering`、`ModuleWheelMotor`、`ModuleWheelBrakes`、`ModuleWheelDeployment`
+**包含模块**：车轮底座、车轮悬挂、车轮转向、车轮电机、车轮刹车、车轮展开
 
 ---
 
@@ -847,15 +847,15 @@ USI_InertialDampener 的 isActive 初值为false，需在部件菜单EVA切换�
 **描述**：允许通过微波来传递电能。这项先进技术足够可靠，即使在没有技术人员留守的偏远基地也能正常运作。
 
 ### 功能
-微波电能收发器（成本3800、质量0.1 t）带 ModulePowerDistributor（PowerDistributionRange=2000，cfg 把 RequiredSkill 置空，所以 isDistributingPower 恒为真）、ModulePowerCoupler（PowerCouplingRange=2000）和 ModuleLogisticsConsumer，是远距离电力物流的PDU节点，本身没有EC储量也不发电。
+微波电能收发器，远距离配电节点，把富余电量送给附近已着陆的用电设备，本身不发电也不储电。
 
 ### 使用场景
-行星表面分散基地之间的电力调度：让已着陆、带 ModulePowerCoupler 的用电设备从2000 m内装有此 PDU 的富电飞行器取EC，可配合太阳能／反应堆、储能仓给LightGlobe等远征设备补电。
+行星表面分散基地之间的电力调度，跨基地给带耦合器的设备补电，适合搭配太阳能、反应堆和储能仓。
 
 ### 注意事项
-所给源码中 ModulePowerCoupler 本身只负责状态显示，PowerCouplingRange 字段未被读取；真正搬运的是 ModuleLogisticsConsumer，它只对已着陆（LandedOrSplashed）目标工作，扫描活动PDU的 ActiveDistributionRange，在EC低于50%时从PDU所在飞行器分批补到约60%。不能给在轨或飞行中目标送电，也不要把它当电池。
+只对已着陆的目标起作用，在轨或飞行中的设备送不了电；别把它当电池，实际供电范围取决于配电节点的工作范围。
 
-**包含模块**：`ModulePowerDistributor`、`ModulePowerCoupler`、`ModuleLogisticsConsumer`
+**包含模块**：ModulePowerDistributor、电力耦合器、物流消耗器
 
 **右键菜单**（`ModulePowerDistributor`）：
 
@@ -880,15 +880,15 @@ USI_InertialDampener 的 isActive 初值为false，需在部件菜单EVA切换�
 **描述**：允许通过物理电缆来传输电能。
 
 ### 功能
-电力耦合器（成本3800、质量0.05 t）是短程配电PDU，带 ModulePowerDistributor（PowerDistributionRange=500）、ModulePowerCoupler（PowerCouplingRange=500）和 ModuleLogisticsConsumer，没有自带EC储量或发电，定位为基地内部／近距设备配电节点。
+电力耦合器，短程配电节点，在同一基地或近距离设备之间调配电量，本身不发电也不储电。
 
 ### 使用场景
-同一基地或相距较近的地面设备之间调配EC，给500 m内带耦合器的部件供电；可与2000 m的MKS_PowerAntenna分工，近距用PowerBox、跨基地用天线。
+基地内部和相近地面设备之间的配电，500m内给带耦合器的部件供电；跨基地则用微波电能收发器。
 
 ### 注意事项
-与PowerAntenna不同，cfg 没把 RequiredSkill 置空，ModulePowerDistributor 源码默认值为 ConverterSkill；附近没有具备该技能的乘员时 ActiveDistributionRange=0，PDU不工作并提示 No Engineer。它同样只在已着陆时由LogisticsConsumer搬运EC、本身不储电；源码距离判定用 ActiveDistributionRange，cfg 的 PowerCouplingRange 只是声明字段。
+附近没有工程师时不会工作，并会提示缺少工程师；只在已着陆时供电，别把它当电池。
 
-**包含模块**：`ModulePowerDistributor`、`ModulePowerCoupler`、`ModuleLogisticsConsumer`
+**包含模块**：ModulePowerDistributor、电力耦合器、物流消耗器
 
 **右键菜单**（`ModulePowerDistributor`）：
 
@@ -914,15 +914,15 @@ USI_InertialDampener 的 isActive 初值为false，需在部件菜单EVA切换�
 **描述**：材料加工设备（ MPU ）使您能够快速将星球资源加工成有用的产品。它既可独立使用，也可用于提高苔原(Tundra)系列精炼机的生产效率。MPU还具备先进的自动化控制功能，可在无需人员在场的情况下高效运行。
 
 ### 功能
-1.25m材料加工设备（成本10000、质量0.031 t）有1个 USI_Converter 和1个 USI_SwappableBay，内部储 Machinery 90、Recyclables 90；工作产热，CoreTempGoal=1000、CoreShutdownTemp=2000、MaxCoolant=250，UseSpecialistBonus=false 且 MKSModule.ApplyBonuses=false。以下为满效率理论值，资源按 cfg 的 Ratio×21600秒换算为每KSP日、EC按每秒：LFO 用 Ore 280.8/日→LiquidFuel 25.272/日＋Oxidizer 30.888/日、耗EC1.56/s；LiquidFuel 或 MonoPropellant 各为 Ore 280.8/日→产物56.16/日、EC1.56/s；Chemicals 为 Minerals 28.08/日→Chemicals 5.616/日、EC1.56/s；Metals 为 MetallicOre 28.08/日→Metals 5.616/日、EC1.56/s；Polymers 为 Substrate 28.08/日→Polymers 5.616/日、EC1.56/s；肥料为 Gypsum 17.712/日→Fertilizer 8.856/日耗EC1.23/s，或 Minerals 28.08/日→Fertilizer 5.616/日耗EC1.56/s；Silicon 为 Silicates 28.08/日→Silicon 5.616/日、EC1.56/s。所有普通配方及两种助推模式还伴随 Machinery 0.00972/日→Recyclables 0.00972/日，并须保有 Machinery≥90；[破碎机]（EfficiencyTag=Crusher）与[熔炼炉]（Smelter）都是 USI_EfficiencyBoosterSwapOption，EfficiencyMultiplier=0.481、耗ElectricCharge 2.405/s及同量Machinery维护，给匹配标签的转换器提供效率加成而不直接生产普通物料。
+1.25m材料加工设备，小型加工机，能把当地矿石加工成推进剂、金属、聚合物和肥料等多种产物。
 
 ### 使用场景
-小型前哨或早期基地的入门加工机，可把当地 Ore 就地变成 LFO／单组元推进剂，或把 Minerals、MetallicOre、Substrate、Gypsum、Silicates 做成 Chemicals、Metals、Polymers、Fertilizer、Silicon；后期可切[破碎机]或[熔炼炉]给带对应 EfficiencyTag 的工业设备做效率助推。
+小型前哨或早期基地的入门加工设备，就地取材供油供建材；后期可切换破碎机或熔炼炉模式做效率助推。
 
 ### 注意事项
-cfg 原值 AutoShutdown=true，但当前 000_USITools/Patches/Converters.cfg 把本机唯一的 USI_Converter 改为 AutoShutdown=false（最近MM缓存确认），不能依赖自动停机控温；ThermalEfficiency 在1000附近为峰值1，转换器也不吃专家加成，必须自备散热并保障EC。切换配方默认需具 RepairSkill 的乘员EVA（USI_ConverterOptions 默认开启EVA与技能要求），每次耗 SpecializedParts 2、MaterialKits 10、ElectricCharge 10，成本倍率默认1，编辑器内不扣；实际产量受温度、原料和供电影响，Recyclables 的 DumpExcess=true。cfg 中 LFO／LiquidFuel／MonoPropellant 三条 NEEDS[ART] 的 Rock 副产各56.16/日只在安装ART时生效，本机最近MM缓存未保留这些节点。
+工作时产热，且本机不会自动停机，必须自备散热和稳定供电；换配方要维修职业乘员出舱，消耗专业零件、材料套装和电量。
 
-**包含模块**：`ModuleOverheatDisplay`、`ModuleCoreHeat`、`USI_InertialDampener`、`ModulePlanetaryLogistics`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Converter`
+**包含模块**：过热显示、堆芯热量、地面系绳、行星物流、殖民地模块、配方切换、可换舱段、转换器
 
 **可选配方**（11 种）：液体燃料/氧化剂、液体燃料、单组元推进剂、化学制品、金属、聚合物、肥料(石膏)、肥料(矿产Mineral)、硅、[破碎机]
 …共 11 种
@@ -960,15 +960,15 @@ cfg 原值 AutoShutdown=true，但当前 000_USITools/Patches/Converters.cfg 把
 **描述**：材料加工设备（ MPU ）使您能够快速将星球资源加工成有用的产品。它既可独立使用，也可用于提高苔原(Tundra)系列精炼机的生产效率。MPU还具备先进的自动化控制功能，可在无需人员在场的情况下高效运行。
 
 ### 功能
-2.5m材料加工设备（成本20000、质量0.887 t）有2个 USI_Converter 和2个 USI_SwappableBay，内部储 Machinery 650、Recyclables 650；工作产热，CoreTempGoal=1000、CoreShutdownTemp=3000、MaxCoolant=1000，UseSpecialistBonus=false 且 MKSModule.ApplyBonuses=false。以下为满效率理论值，资源按 Ratio×21600秒换算为每KSP日、EC按每秒：LFO 用 Ore 1015.2/日→LiquidFuel 91.368/日＋Oxidizer 111.672/日、耗EC5.64/s；LiquidFuel 或 MonoPropellant 各为 Ore 1015.2/日→产物203.04/日、EC5.64/s；Chemicals 为 Minerals 101.52/日→Chemicals 20.304/日、EC5.64/s；Metals 为 MetallicOre 101.52/日→Metals 20.304/日、EC5.64/s；Polymers 为 Substrate 101.52/日→Polymers 20.304/日、EC5.64/s；肥料为 Gypsum 64.8/日→Fertilizer 32.4/日耗EC4.5/s，或 Minerals 101.52/日→Fertilizer 20.304/日耗EC5.64/s；Silicon 为 Silicates 101.52/日→Silicon 20.304/日、EC5.64/s。所有普通配方及两种助推模式还伴随 Machinery 0.0702/日→Recyclables 0.0702/日，并须保有 Machinery≥650；[破碎机]（EfficiencyTag=Crusher）与[熔炼炉]（Smelter）两种 USI_EfficiencyBoosterSwapOption 的 EfficiencyMultiplier 各为1.728，耗ElectricCharge 17.282/s及同量Machinery维护，匹配对应标签时给转换器加成。
+2.5m材料加工设备，中型加工机，双转换器可并行出料，把矿石加工成推进剂、金属、聚合物和肥料等产物。
 
 ### 使用场景
-中等规模殖民地的主加工设备，适合已有多路采矿和稳定电力／散热的中期基地；两个转换模块可分别选不同配方并行加工（例如一路LFO、一路建材），也可留一个做[破碎机]／[熔炼炉]助推、另一个继续出料。
+中等规模殖民地的主加工设备，适合已有采矿和电力散热基础的中期基地，两路可分别选不同配方。
 
 ### 注意事项
-本型号是双转换器：cfg 原值均 AutoShutdown=true，但当前 USI 的 Converters.cfg 补丁只把首个 USI_Converter 改为 AutoShutdown=false，最近MM缓存显示第二个仍为true，热管理不能只看第一个；ThermalEfficiency 在1000附近峰值1、CoreShutdownTemp=3000、MaxCoolant=1000，转换器均不吃专家加成。切换配方默认需 RepairSkill 乘员EVA，每次耗 SpecializedParts 9、MaterialKits 45、ElectricCharge 45（倍率默认1，编辑器内不扣），实际产量受温度、原料和供电影响。cfg 中 LFO／LiquidFuel／MonoPropellant 三条 NEEDS[ART] 的 Rock 副产各203.04/日只在装ART时生效，本机MM缓存未保留这些节点。
+首个转换器不会自动停机，第二个仍会停机，散热别只盯一处；换配方要维修职业乘员出舱，消耗专业零件、材料套装和电量。
 
-**包含模块**：`ModuleOverheatDisplay`、`ModuleCoreHeat`、`USI_InertialDampener`、`ModulePlanetaryLogistics`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_SwappableBay`、`USI_Converter`、`USI_Converter`
+**包含模块**：过热显示、堆芯热量、地面系绳、行星物流、殖民地模块、配方切换、可换舱段、可换舱段、转换器、转换器
 
 **可选配方**（11 种）：液体燃料/氧化剂、液体燃料、单组元推进剂、化学制品、金属、聚合物、肥料(石膏)、肥料(矿产Mineral)、硅、[破碎机]
 …共 11 种
@@ -1006,15 +1006,15 @@ cfg 原值 AutoShutdown=true，但当前 000_USITools/Patches/Converters.cfg 把
 **描述**：材料加工设备（ MPU ）使您能够快速将星球资源加工成有用的产品。它既可独立使用，也可用于提高苔原(Tundra)系列精炼机的生产效率。MPU还具备先进的自动化控制功能，可在无需人员在场的情况下高效运行。
 
 ### 功能
-3.75m材料加工设备（成本50000、质量2.901 t）有3个 USI_Converter 和3个 USI_SwappableBay，内部储 Machinery 2000、Recyclables 2000；工作产热，CoreTempGoal=1500、CoreShutdownTemp=4000、MaxCoolant=2000，各 USI_Converter 模块未显式写 UseSpecialistBonus，MKSModule.ApplyBonuses=false。以下为满效率理论值，资源按 Ratio×21600秒换算为每KSP日、EC按每秒：LFO 用 Ore 2160/日→LiquidFuel 194.4/日＋Oxidizer 237.6/日、耗EC12/s；LiquidFuel 或 MonoPropellant 各为 Ore 2160/日→产物432/日、EC12/s；Chemicals 为 Minerals 216/日→Chemicals 43.2/日、EC12/s；Metals 为 MetallicOre 216/日→Metals 43.2/日、EC12/s；Polymers 为 Substrate 216/日→Polymers 43.2/日、EC12/s；肥料为 Gypsum 129.6/日→Fertilizer 64.8/日、EC12/s，或 Minerals 216/日→Fertilizer 43.2/日、EC12/s；Silicon 为 Silicates 216/日→Silicon 43.2/日、EC12/s。所有普通配方及两种助推模式还伴随 Machinery 0.216/日→Recyclables 0.216/日，并须保有 Machinery≥2000；[破碎机]（EfficiencyTag=Crusher）与[熔炼炉]（Smelter）两种 USI_EfficiencyBoosterSwapOption 的 EfficiencyMultiplier 各为3.767，耗ElectricCharge 56.501/s及同量Machinery维护，匹配对应标签时给转换器加成。
+3.75m材料加工设备，大型加工机，三台转换器可各自选配方并行出料，是后期加工中心主力。
 
 ### 使用场景
-大规模工业殖民地或大型加工中心的后期旗舰设备，3个槽位可各选一种配方并行加工，适合大功率发电、强散热和大量原料储备齐全的基地；也可分出模块做[破碎机]／[熔炼炉]助推，其余继续生产。
+大规模工业殖民地或大型加工中心，适合电力、散热和原料储备充足的后基地；也能分出槽位做破碎或熔炼助推。
 
 ### 注意事项
-本型号有3个转换器：cfg 原值均 AutoShutdown=true，当前 USI 的 Converters.cfg 补丁只把首个改为 AutoShutdown=false，最近MM缓存显示第二、第三个仍为true；ThermalEfficiency 在1500附近峰值1、CoreShutdownTemp=4000、MaxCoolant=2000，仍需按高热耗配散热，不能因为部分模块自动停机就忽略控温。切换配方默认需 RepairSkill 乘员EVA，每次耗 SpecializedParts 18、MaterialKits 90、ElectricCharge 90（倍率默认1，编辑器内不扣），3个槽位可独立选型。cfg 中 LFO／LiquidFuel／MonoPropellant 三条 NEEDS[ART] 的 Rock 副产各432/日只在装ART时生效，本机MM缓存未保留这些节点。
+三台转换器中只有第一台不会自动停机，另外两台过热会停；换配方要维修职业乘员出舱，消耗专业零件、材料套装和电量。
 
-**包含模块**：`ModuleOverheatDisplay`、`ModuleCoreHeat`、`USI_InertialDampener`、`ModulePlanetaryLogistics`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_SwappableBay`、`USI_SwappableBay`、`USI_Converter`、`USI_Converter`、`USI_Converter`
+**包含模块**：过热显示、堆芯热量、地面系绳、行星物流、殖民地模块、配方切换、可换舱段、可换舱段、可换舱段、转换器、转换器、转换器
 
 **可选配方**（11 种）：液体燃料/氧化剂、液体燃料、单组元推进剂、化学制品、金属、聚合物、肥料(石膏)、肥料(矿产Mineral)、硅、[破碎机]
 …共 11 种
@@ -1052,15 +1052,15 @@ cfg 原值 AutoShutdown=true，但当前 000_USITools/Patches/Converters.cfg 把
 **描述**：一台空中吊车，配备有4个可展开的引擎。
 
 ### 功能
-空中吊车（成本800、质量0.65 t）由 ModuleAnimateGeneric 的 Deploy 菜单控制引擎展开／收起；ModuleEngines 以 LiquidFuel／Oxidizer 为推进剂（ratio=0.9／1.1、maxThrust=100、heatProduction=150、真空Isp290／海平面250）且 exhaustDamage=true。另带 Pitch／Yaw／Roll 各15的 ModuleReactionWheel（耗EC0.45/s）、内部1000 EC储能、ModuleKonstructionHelper（KonstructionPoints=8），无自带燃料或乘员舱。
+空中吊车，可展开引擎的反推吊装设备，用来在行星表面吊装、空投或原位放置基地模块。
 
 ### 使用场景
-行星表面吊装、空投或原位放置基地模块时的空中吊车，用反推和姿控低速定位；配合 Konstruction 施工链，或给带 ModuleKonstructionForeman 的舱（如Salamander）贡献8个施工点。
+基地模块的吊装和空投，用反推和姿控低速定位；配合施工链，或给带施工指挥舱的飞船贡献施工点。
 
 ### 注意事项
-先用 Deploy 展开引擎再点火（菜单为展开／收起引擎，allowAnimationWhileShielded=False），引擎自耗 LiquidFuel／Oxidizer，1000 EC只是姿控等电源而不是燃料；工作 heatProduction=150 且 exhaustDamage=true，要防自身过热和尾焰损坏周围部件。它的8点只写在 ModuleKonstructionHelper，需由附近的 ModuleKonstructionForeman 汇总才会计入 Konstruction 的施工重量上限，单独放它不会改限值。
+先展开引擎再点火；引擎自耗液体燃料和氧化剂，自带电量只够姿控，不是燃料。工作时产热大，尾焰还会损伤周围部件。
 
-**包含模块**：`ModuleAnimateGeneric`、`ModuleEngines`、`ModuleReactionWheel`、`ModuleKonstructionHelper`
+**包含模块**：通用动画、ModuleEngines、ModuleReactionWheel、建造辅助
 
 ---
 
@@ -1077,15 +1077,15 @@ cfg 原值 AutoShutdown=true，但当前 000_USITools/Patches/Converters.cfg 把
 **描述**：内置旋转功能的大跨度着陆器，适用于紧凑型载荷。
 
 ### 功能
-大跨度着陆器（成本200、质量0.05 t）以三个 ModuleAnimateGeneric 分别控制 WideLegCW（顺时针向下／逆时针向上）、WideLegCCW（逆时针向下／顺时针向上）两向旋转，以及 DeployLeg（展开／收起稳定器）；另有 USI_InertialDampener 地面系留，没有自带能源或动力。
+大跨度着陆器，宽支腿支撑部件，支腿可两向旋转对准落点，再展开稳定器固定。
 
 ### 使用场景
-紧凑型着陆载荷、基座或需要从不同方向放下宽支腿的地面基地：先用两向旋转把支腿对准落点，再展开稳定器，降落后启用 Ground tether 防漂移。
+紧凑型着陆载荷、基座或需要从不同方向放下宽支腿的地面基地，落地后配合地面系留防漂移。
 
 ### 注意事项
-三个动画都可反复切换，旋转与稳定是独立动作，展开时按地形选方向避免穿模（实际碰撞体行为未核实）；USI_InertialDampener 初值关闭，需EVA菜单或动作组开启并会同步整船同类模块。cfg 的 crashTolerance=6、breakingForce／breakingTorque=20，强度不高，别把它当重型硬着陆缓冲。
+旋转和展开是独立动作，按地形选方向避免穿模；地面系留默认关闭，需手动开启。结构强度不高，别当重型硬着陆缓冲。
 
-**包含模块**：`ModuleAnimateGeneric`、`ModuleAnimateGeneric`、`ModuleAnimateGeneric`、`USI_InertialDampener`
+**包含模块**：通用动画、通用动画、通用动画、地面系绳
 
 **右键菜单**（`USI_InertialDampener`）：
 
@@ -1110,15 +1110,15 @@ cfg 原值 AutoShutdown=true，但当前 000_USITools/Patches/Converters.cfg 把
 **描述**：一种可展开和收回的温室，可以配置为基于藻类的农场和生物过滤器，利用回收废料（呕！）或本地资源（如基质或土壤，加上水）维持运行。需要消耗化肥，并可用来辅助更大型的温室模块。为了达到最佳效率，请确保有经验丰富的科学家参与。
 
 ### 功能
-可展开温室，含Agroponics、CultivateByS/D三种配方（造物资Supplies），并带温室效率增幅件(EfficiencyMultiplier 3.47)；存物资/肥料/覆盖物/机械/回收物/建材；可展开。
+可展开温室，用废料或基质加水生产食物补给，自带温室效率增幅。
 
 ### 使用场景
-Ranger小基地的食物生产单元，靠废料或基质+水维持，配合大型温室增效。
+Ranger小基地的食物生产单元，配合储罐和回收模块维持补给。
 
 ### 注意事项
-持续消耗肥料(Fertilizer)，生物学家在场效率更佳；可展开，Ranger系列通常需EVA由工程师部署。
+持续消耗肥料，有生物学家在场效率更高；可展开，Ranger系列通常要工程师出舱部署。
 
-**包含模块**：`ModuleColorChanger`、`USIAnimation`、`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Converter`、`ModuleCargoPart`
+**包含模块**：颜色调整、展开动画、可分配重量货物、地面系绳、殖民地模块、配方切换、可换舱段、转换器、货物部件
 
 **可选配方**（4 种）：空气种植、耕种(基质)、耕种(污垢)、[温室]
 
@@ -1163,15 +1163,15 @@ Ranger小基地的食物生产单元，靠废料或基质+水维持，配合大�
 **描述**：一个小型气闸，适用于 MKS 游侠(Ranger)或'Duna'系列模块
 
 ### 功能
-小型气闸通道，无转换器、无控制核心、无资源存储，仅作连接与出入。
+小型气闸通道，用来连接基地模块并提供出舱口，本身没有其他功能。
 
 ### 使用场景
-连接Ranger/Duna模块、提供EVA出入口的过渡件。
+连接Ranger与Duna模块、给基地加一个EVA出入口的过渡件。
 
 ### 注意事项
-本身不提供指挥控制或电力，需与带ModuleCommand的模块相连。
+不提供指挥控制和电力，必须接到带控制核心的模块上才能用。
 
-**包含模块**：`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`ModuleCargoPart`
+**包含模块**：可分配重量货物、地面系绳、货物部件
 
 **右键菜单**（`USI_InertialDampener`）：
 
@@ -1196,15 +1196,15 @@ Ranger小基地的食物生产单元，靠废料或基质+水维持，配合大�
 **描述**：一个小型的充气式枢纽，用于连接管道——此版本配备了着陆支架，并内置一个小型探测器核心，非常适合作为基地的起始点。
 
 ### 功能
-充气式锚定枢纽，内置ModuleCommand（小型探测核心）并配着陆支架，用于连接管道。
+充气式锚定枢纽，自带小型探测核心和着陆支架，是基地扎根地面的起点。
 
 ### 使用场景
-基地起始锚点，先落地再向外扩展管道与模块。
+基地起始锚点，先落稳再向外扩展管道与模块。
 
 ### 注意事项
-自带探测核心但需电力与天线；作为起点后仍需补电源与生产模块。
+自带控制核心但需要电力和天线；落地后还得补电源和生产模块。
 
-**包含模块**：`ModuleCommand`、`ModuleColorChanger`、`ModuleWeightDistributor`、`USI_InertialDampener`、`ModuleCargoPart`
+**包含模块**：指令舱、颜色调整、ModuleWeightDistributor、地面系绳、货物部件
 
 **右键菜单**（`ModuleWeightDistributor`）：
 
@@ -1234,15 +1234,15 @@ Ranger小基地的食物生产单元，靠废料或基质+水维持，配合大�
 **描述**：当你没有空间容纳完整的指挥舱时，这个辅助控制模块提供了单人使用的基础飞行控制和仪表功能。
 
 ### 功能
-辅助控制模块，提供单人基础飞行控制(ModuleCommand、CrewCapacity 1)与电力分配/耦合；存电500。
+小型辅助控制舱，提供基础飞行控制与电力分配，可容纳1名乘员。
 
 ### 使用场景
-没有完整指挥舱时的低成本控制点，给小型Ranger基地提供指令与配电。
+没有完整指挥舱时的低成本控制点，给小基地提供指令与配电。
 
 ### 注意事项
-仅基础控制、功能有限；需外部供电。
+只提供基础控制，功能有限，而且自身不发电，需要外部供电。
 
-**包含模块**：`ModuleScienceContainer`、`ModuleCommand`、`ModulePowerDistributor`、`ModulePowerCoupler`、`MKSModule`、`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`ModuleCargoPart`
+**包含模块**：ModuleScienceContainer、指令舱、ModulePowerDistributor、电力耦合器、殖民地模块、可分配重量货物、地面系绳、货物部件
 
 **右键菜单**（`ModulePowerDistributor`）：
 
@@ -1277,15 +1277,15 @@ Ranger小基地的食物生产单元，靠废料或基质+水维持，配合大�
 **描述**：一个小型充气式枢纽，用于连接管道。
 
 ### 功能
-充气式球形枢纽，用于汇接多条管道，无转换器/无控制/无存储。
+充气式球形枢纽，用来汇接多条管道，本身没有任何控制和存储功能。
 
 ### 使用场景
-多方向扩展基地时的连接节点。
+多方向扩展基地时的连接节点，适合做管道分叉。
 
 ### 注意事项
-纯结构件，不供电不控制，需连到有电源/控制的模块。
+纯结构件，不供电也不控制，必须连到有电源和控制模块的一侧。
 
-**包含模块**：`USI_InertialDampener`、`ModuleColorChanger`、`ModuleCargoPart`
+**包含模块**：地面系绳、颜色调整、货物部件
 
 **右键菜单**（`USI_InertialDampener`）：
 
@@ -1309,15 +1309,15 @@ Ranger小基地的食物生产单元，靠废料或基质+水维持，配合大�
 **描述**：为您耗电量巨大的殖民地运营准备的外置电池组！
 
 ### 功能
-外置电池组，储电6000，无转换器。
+外置电池组，可储电6000，专门给耗电较大的Ranger小基地做缓冲。
 
 ### 使用场景
-给耗电较大的Ranger小基地做缓冲储能。
+Ranger小基地的储能单元，用来削峰填谷。
 
 ### 注意事项
-只储电不发电，需配合PowerPack/PDU等电源充电。
+只储电不发电，必须接在发电或供电模块上持续充电才行。
 
-**包含模块**：`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`ModuleCargoPart`
+**包含模块**：可分配重量货物、地面系绳、货物部件
 
 **右键菜单**（`USI_InertialDampener`）：
 
@@ -1342,15 +1342,15 @@ Ranger小基地的食物生产单元，靠废料或基质+水维持，配合大�
 **描述**：一个小型实验室，集成了通信功能，适合用于行星早期探索和持续研究。尽管其性能不如 MPL ，但鉴于其设计紧凑、质量较低，仍然不失为一个有吸引力的选择。
 
 ### 功能
-通信实验室，含ModuleScienceLab+ScienceConverter（研究转换）+DataTransmitter；CrewCapacity 1、存电500；带展开动画。
+小型通信实验室，可容纳1名科研人员做实验，并把研究成果持续回传。
 
 ### 使用场景
-Ranger早期科研点，做实验与持续研究并回传数据，适合行星初期探索。
+Ranger早期科研点，适合行星初期边探索边攒科技。
 
 ### 注意事项
-性能不如大型MPL实验室，需科学家驻留提高研究速率；需电力与通信链路。
+性能不如大型实验室，需要科学家驻留提升研究速度，还要电力和通信链路。
 
-**包含模块**：`ModuleScienceContainer`、`ModuleAnimateGeneric`、`ModuleScienceLab`、`ModuleScienceConverter`、`ModuleDataTransmitter`、`MKSModule`、`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`ModuleCargoPart`
+**包含模块**：ModuleScienceContainer、通用动画、科学实验室、科学研究、数据发射器、殖民地模块、可分配重量货物、地面系绳、货物部件
 
 **可选配方**（1 种）：科研
 
@@ -1380,15 +1380,15 @@ Ranger早期科研点，做实验与持续研究并回传数据，适合行星�
 **描述**：一种轻便的多资源提取器，适用于农业用途。可设置为将石膏或原矿转化为化肥。为保证最佳效率，请安排经验丰富的工程师在场操作。
 
 ### 功能
-便携粉碎机，含FertilizerByG/M两种配方（石膏Gypsum或矿产Minerals→肥料Fertilizer）；存机械30、回收物30；带粉碎效率增幅(0.83)。
+便携式粉碎机，能把石膏或矿产就地磨成肥料，直接供给温室使用。
 
 ### 使用场景
-早期把石膏/矿产就地转成肥料，喂给温室。
+早期肥料来源，配合温室解决偏远基地的肥料补给。
 
 ### 注意事项
-效率增幅系数仅0.83，工程师在场更佳；持续耗机械与电；只产肥料。
+效率偏低，有工程师在场更好；持续消耗机械和电，只能产肥料。
 
-**包含模块**：`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Converter`、`ModuleCargoPart`
+**包含模块**：可分配重量货物、地面系绳、殖民地模块、配方切换、可换舱段、转换器、货物部件
 
 **可选配方**（3 种）：肥料(石膏)、肥料(矿产Mineral)、[破碎机]
 
@@ -1426,15 +1426,15 @@ Ranger早期科研点，做实验与持续研究并回传数据，适合行星�
 **描述**：灵活便捷，扩展性强，带给你家一般的舒适。可配置为私人生活空间，或改装为共享生活空间。
 
 ### 功能
-可展开居住模块，含HabCommon(BaseHabMultiplier 5.2、CrewCapacity 4)与HabQuarters(BaseKerbalMonths 83.6)两种居住选项；展开后CrewCapacity 4；存物资/覆盖物/机械/回收物/建材；可展开。
+可展开的居住舱，提供群居加成和私人舱位两种模式，展开后可住4人。
 
 ### 使用场景
-Ranger基地主力住人单元，兼顾群居加成与私人舱位。
+Ranger基地的主力住人单元，兼顾居住加成和长期驻留。
 
 ### 注意事项
-居住选项依赖 USI Life Support；可展开需EVA；持续消耗机械与电。
+居住功能依赖生命维持扩展；可展开，需要出舱部署，并持续消耗机械和电。
 
-**包含模块**：`USIAnimation`、`ModuleColorChanger`、`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`MKSModule`、`ModuleCargoPart`
+**包含模块**：展开动画、颜色调整、可分配重量货物、地面系绳、殖民地模块、货物部件
 
 **右键菜单**（`USIAnimation`）：
 
@@ -1470,15 +1470,15 @@ Ranger基地主力住人单元，兼顾群居加成与私人舱位。
 **描述**：该模块利用地热井来转移热量，将多余的热量储存在行星表面。在寒冷的环境或夜间，该模块可发挥出更佳的效果。
 
 ### 功能
-热控系统，ModuleHeatPump利用地热井把余热存入地表，无转换器。
+地热热泵，用来把模块产生的多余热量持续排到地表，本身不发电。
 
 ### 使用场景
-给产热模块（反应堆/钻机）散热，寒冷环境或夜间效果更佳。
+给反应堆、钻机等产热模块散热，寒冷环境或夜间效果更好。
 
 ### 注意事项
-需电力驱动，仅转移热量不产电；着陆接触地表时效果更好。
+需要电力驱动，只转移热量不产电；着陆器贴地时散热效果更好。
 
-**包含模块**：`ModuleHeatPump`、`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`ModuleCargoPart`
+**包含模块**：热泵、可分配重量货物、地面系绳、货物部件
 
 **右键菜单**（`USI_InertialDampener`）：
 
@@ -1501,15 +1501,15 @@ Ranger基地主力住人单元，兼顾群居加成与私人舱位。
 **描述**：MKS ILM 的小型版本，适合存储少量材料。
 
 ### 功能
-充气式储存模块，含资源仓库(USI_ModuleResourceWarehouse)+FSfuelSwitch（可选存储多种资源）与回收桶；可展开，无固定资源。
+小型充气式储存模块，展开后可按需存放多种资源，还带一个回收桶。
 
 ### 使用场景
-Ranger基地弹性仓储，按需存放不同物资。
+Ranger基地的弹性仓储，随任务需要切换存储内容。
 
 ### 注意事项
-需先展开；存储资源类型需在切换中选定；本身不生产。
+要先展开，存储的资源类型也要提前设定；本身不生产任何东西。
 
-**包含模块**：`USIAnimation`、`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`、`ModuleColorChanger`、`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`ModuleCargoPart`
+**包含模块**：展开动画、贴图切换、燃料切换、资源仓库、回收桶、颜色调整、可分配重量货物、地面系绳、货物部件
 
 **右键菜单**（`USIAnimation`）：
 
@@ -1546,15 +1546,15 @@ Ranger基地弹性仓储，按需存放不同物资。
 **描述**：游侠(Ranger)系列居住模块的小型版本，适合短期居住或紧急使用。在满员情况下可提供10个月的可居时间。
 
 ### 功能
-小型居住模块，含Habitat选项(BaseKerbalMonths 10)；展开后CrewCapacity 2；可展开。
+小型居住舱，展开后内部可容纳2人，提供约10个月的可居时间。
 
 ### 使用场景
-短期居住或紧急住宿，满员约10个月可居时间。
+短期居住或紧急住宿，适合过渡期的小队使用。
 
 ### 注意事项
-可居月数仅10，长期驻留需更大居住模块；依赖 USI Life Support；可展开需EVA。
+可居时间只有10个月，长期驻留要换更大的居住模块；依赖生命维持扩展，展开需出舱。
 
-**包含模块**：`USIAnimation`、`ModuleColorChanger`、`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`MKSModule`、`ModuleCargoPart`
+**包含模块**：展开动画、颜色调整、可分配重量货物、地面系绳、殖民地模块、货物部件
 
 **右键菜单**（`USIAnimation`）：
 
@@ -1590,15 +1590,15 @@ Ranger基地弹性仓储，按需存放不同物资。
 **描述**：一个方便的连接口，适用于 MKS 游侠(Ranger)系列部件。可轻松定位舱外安装的小型模块（如科学设备等）。还附带额外的电池电量补给。
 
 ### 功能
-舱外安装连接口，附带1000电储，用于外挂小型模块（科学设备等）。
+舱外安装接口，自带1000电量储备，用来外挂科学仪器等小型设备。
 
 ### 使用场景
-在Ranger环上挂载小型仪器或设备的安装点。
+在Ranger环上挂载仪器或小型模块的安装点。
 
 ### 注意事项
-只提供电储与安装位，不提供控制/生产。
+只提供安装位置和电量储备，不提供任何控制或生产功能。
 
-**包含模块**：`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`ModuleCargoPart`
+**包含模块**：可分配重量货物、地面系绳、货物部件
 
 **右键菜单**（`USI_InertialDampener`）：
 
@@ -1622,15 +1622,15 @@ Ranger基地弹性仓储，按需存放不同物资。
 **描述**：这个独立的电力模块采用实验性技术，可以为你的殖民地提供数年的稳定电力供应，但其电力输出会随时间逐渐减少。不可添加燃料。如果有工程师在场，还可搭配延长线以为附近的其他模块供电。
 
 ### 功能
-独立核电模块，USI_Converter以钚-238(Plutonium-238)→电，储电1000；带电力分配/耦合器。
+独立核电池模块，用钚-238发电，适合给偏远基地提供长期电力。
 
 ### 使用场景
-给偏远Ranger小基地提供数年稳定电力。
+偏远Ranger小基地的电源，一装能用好几年。
 
 ### 注意事项
-输出随时间衰减且不可加燃料；有工程师在场可拉延长线给邻近模块供电；钚-238仅20单位。
+输出会随时间衰减且无法补充燃料；有工程师在场可拉延长线给邻近模块供电。
 
-**包含模块**：`ModulePowerDistributor`、`ModulePowerCoupler`、`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`MKSModule`、`USI_Converter`、`ModuleCargoPart`
+**包含模块**：ModulePowerDistributor、电力耦合器、可分配重量货物、地面系绳、殖民地模块、转换器、货物部件
 
 **可选配方**（1 种）：发电机
 
@@ -1668,15 +1668,15 @@ Ranger基地弹性仓储，按需存放不同物资。
 **描述**：铲一把土，晃动把手，筛出有用的东西。由于重量较轻，在初步探索时非常有用。但仅限于筛选含量超过1%的星球资源。
 
 ### 功能
-表层筛分器，含Sifter(污垢Dirt→石头Rock+回收物)与LodeHarvester(ResourceLode→…)两种批量配方；存机械50、回收物50；带动画组。
+表层筛分器，能就地把污垢筛成石头和回收物，也能处理资源矿脉。
 
 ### 使用场景
-早期轻量勘探时就地筛土取有用成分。
+早期轻量勘探时就地筛土，顺手攒点石头和回收物。
 
 ### 注意事项
-只能筛选含量>1%的星球资源；批量转换耗电与机械；地质学家(GeologySkill)在场更佳。
+只能筛含量高于1%的星球资源；批量转换耗电和机械，有地质学家在场更好。
 
-**包含模块**：`ModuleAnimationGroup`、`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Converter`、`ModuleCargoPart`
+**包含模块**：动画组、可分配重量货物、地面系绳、殖民地模块、配方切换、可换舱段、转换器、货物部件
 
 **可选配方**（2 种）：筛分器、矿石采集器
 
@@ -1713,15 +1713,15 @@ Ranger基地弹性仓储，按需存放不同物资。
 **描述**：一款为工业用途设计的轻便型多功能冶炼炉。能够将矿产、金属矿石和基质转化为有用的产品。为保证最佳效率，请安排经验丰富的工程师在场操作。
 
 ### 功能
-便携冶炼炉，含Chemicals(矿产Minerals)、Metals(金属矿MetallicOre)、Polymers(基质Substrate)三种配方；存机械30、回收物30；带冶炼效率增幅(0.83)。
+便携冶炼炉，把矿产、金属矿或基质就地炼成化学品、金属和聚合物。
 
 ### 使用场景
-早期把矿产/金属矿/基质就地炼成化学品/金属/聚合物。
+早期就地精炼，给建造和制造模块提供基础材料。
 
 ### 注意事项
-效率增幅仅0.83，工程师在场更佳；持续耗机械与电；只做初级精炼。
+效率偏低，有工程师在场更好；持续消耗机械和电，只能做初级精炼。
 
-**包含模块**：`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Converter`、`ModuleCargoPart`
+**包含模块**：可分配重量货物、地面系绳、殖民地模块、配方切换、可换舱段、转换器、货物部件
 
 **可选配方**（4 种）：化学制品、金属、聚合物、[熔炼炉]
 
@@ -1757,15 +1757,15 @@ Ranger基地弹性仓储，按需存放不同物资。
 **描述**：将较小的环连接到MKS游侠(Ranger)球形枢纽或锚定枢纽的顶部。这样，您就可以在苔原(Tundra)大型桁架上构建一个与之垂直的 MKS 基地，同时仍然能够与2.5m部件连接，并且不会浪费锚定/球形枢纽上的后部连接节点。
 
 ### 功能
-垂直转接器，含分离器(ModuleDecouple)与交叉供油开关，无转换/无存储。
+垂直转接器，带分离器和交叉供油开关，用来把基地模块竖向叠起来。
 
 ### 使用场景
-把较小环接到球形/锚定枢纽顶部，构建垂直方向基地并连2.5m件。
+把小环接到球形或锚定枢纽顶部，搭建垂直基地。
 
 ### 注意事项
-结构+分离件，分离后不可逆；不供电不控制。
+属于结构件，分离后无法恢复原状；不供电也不提供控制。
 
-**包含模块**：`ModuleDecouple`、`ModuleToggleCrossfeed`、`ModuleCargoPart`
+**包含模块**：分离器、ModuleToggleCrossfeed、货物部件
 
 ---
 
@@ -1784,15 +1784,15 @@ Ranger基地弹性仓储，按需存放不同物资。
 **描述**：一个充气式车间，适用于小规模加工生产。当与更大的 MKS 加工模块组合使用时，可进一步提高效率。
 
 ### 功能
-充气式车间，含MaterialKits(金属等→材料套装)与Machinery(材料套装→机械)两配方，带车间效率增幅(15)、自动维修、Konstruction工头/助手、回收桶；存材料套装/专业零件/机械/回收物/建材；可展开。
+充气式车间，可以生产材料套装和机械，还能自动修理损坏的部件。
 
 ### 使用场景
-Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件。
+Ranger小基地的制造与维修点，支撑基地自我维持。
 
 ### 注意事项
-与更大MKS加工模块组合可提高效率；持续耗机械与电；可展开需EVA。
+和更大的制造模块组合能提高效率；持续消耗机械和电，展开需要出舱。
 
-**包含模块**：`USIAnimation`、`USI_ModuleRecycleBin`、`ModuleColorChanger`、`ModuleAutoRepairer`、`ModuleCargoPart`、`ModuleKonstructionForeman`、`ModuleKonstructionHelper`、`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`
+**包含模块**：展开动画、回收桶、颜色调整、ModuleAutoRepairer、货物部件、建造工头、建造辅助、可分配重量货物、地面系绳、殖民地模块、配方切换、可换舱段
 （另有 1 个）
 
 **可选配方**（3 种）：材料套装、机械、[车间]
@@ -1842,15 +1842,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：一块易于开采的资源矿脉
 
 ### 功能
-探索岩石（part name=UsiExplorationRock，成本25、质量0.01 t、crashTolerance=8000）是 category=none、TechRequired=Unresearcheable 的矿脉物件，模型缩放0.6，自带 RESOURCE ResourceLode 储量／上限5000（isTweakable=true）及 ModuleResourceLode。该模块本身不产出资源：ResourceLode 低于10时会让部件爆炸，并在它单独构成飞行器且高度低于地形时每个 FixedUpdate 上推1.1。
+探索岩石，小型矿脉物件，自带5000点矿脉储量，可作为勘探和采矿点位。
 
 ### 使用场景
-小型 ResourceLode 矿源，可作为勘探／采矿点位；Ranger_Sifter、Tundra_RegSifter 的矿脉采集模式读取 ResourceLode，适合与筛分器产线配套。Rock2 是同模块的400万储量大型版。
+小型矿脉采集点，配合筛分器的矿脉采集模式使用；同系列还有储量四百万的大型版本。
 
 ### 注意事项
-储量低于10会自爆，别把矿源抽空到阈值以下；两型岩块的成本、质量、耐撞和热参数相同，差别在模型缩放与储量。原 cfg 将它放在常规科技／编辑目录之外，正常游戏如何取得（未核实）。
+储量低于10会自爆，别把矿源抽空；它不在常规科技和编辑目录里，正常游戏如何取得尚未核实。
 
-**包含模块**：`ModuleResourceLode`
+**包含模块**：ModuleResourceLode
 
 ---
 
@@ -1868,15 +1868,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：一块易于开采的资源矿脉
 
 ### 功能
-探索岩石（大）（part name=UsiExplorationRock2，成本25、质量0.01 t、crashTolerance=8000）同样是 category=none、TechRequired=Unresearcheable 的矿脉物件，模型缩放4，自带 ResourceLode 储量／上限4,000,000（isTweakable=true）和 ModuleResourceLode。该模块本身不采矿，只在 ResourceLode 低于10时令部件爆炸，并在它是整船唯一部件且低于地形时将其上推1.1。
+探索岩石（大），大型矿脉物件，自带四百万点矿脉储量，是长周期开采的矿源。
 
 ### 使用场景
-需要超大 ResourceLode 矿源的大型工业殖民地或筛分器矿脉采集产线，适合长周期消耗；与 Ranger／Tundra 筛分器中以 ResourceLode 为输入的矿脉采集模式配套。
+大型工业殖民地的矿脉采集产线，适合长期消耗，配合筛分器的矿脉采集模式。
 
 ### 注意事项
-储量虽为4,000,000，耗尽到低于10同样会爆炸，别为了最后一点矿炸掉矿源；成本、质量、耐撞等参数与Rock相同，只改了模型 scale=4 和容量。原 cfg 不在常规科技／编辑目录，具体获取方式（未核实）。
+储量耗尽到低于10同样会自爆，别为最后一点矿炸掉矿源；获取方式与普通岩石一样不在常规目录，尚未核实。
 
-**包含模块**：`ModuleResourceLode`
+**包含模块**：ModuleResourceLode
 
 ---
 
@@ -1895,15 +1895,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：一个加固型双人舱，配备有集成式航天电子系统和基本的维生循环系统，非常适合殖民运输舰使用。
 
 ### 功能
-“火蜥蜴”双人指挥舱（成本2500、质量2 t、CrewCapacity=2）的 ModuleCommand 要求 minimumCrew=1，带 ModuleSAS（ServiceLevel=2）、三轴各15的 ModuleReactionWheel（EC1.2/s）、ModuleDataTransmitter（INTERNAL、antennaPower=5000、optimumRange=2500、packetResourceCost=12 EC）、Crew Report 科研实验和只收EVA存储的 ModuleScienceContainer（storageRange=2.0）。另带 ModuleJettison 可抛离整流罩、ModulePowerCoupler、USI_InertialDampener、ModuleKonstructionForeman、提供4点的 ModuleKonstructionHelper、3格／容量上限180的 ModuleInventoryPart、150 EC 储能，以及 ApplyBonuses=false 的 MKSModule。安装 USILifeSupport 时还会启用 USI_SwapController／USI_SwappableBay／USI_Converter 与 USILS_LifeSupportRecyclerSwapOption：CrewCapacity=2、RecyclePercent=0.25、UseSpecialistBonus=false，运行输入 EC Ratio=1；源码按正在工作的回收器计算 1−合计回收比例（以最高回收率封顶），单台对最多2人可降低25%维生消耗，人更多时按2／人数折算。
+“火蜥蜴”双人指挥舱，可载两人，带姿控、天线和施工指挥功能，装维生扩展后还能节省维生消耗。
 
 ### 使用场景
-小型殖民运输舰、前哨指挥舱或双人往返舱，适合需要载人的短中途运输；装 USILifeSupport 时可兼作2人维生回收器为基地节省维生消耗，也能用自带 Foreman 与4点 Helper 充当施工现场指挥节点。
+小型殖民运输舰、前哨指挥舱或双人往返舱，适合短中途载人运输，也能当施工现场指挥节点。
 
 ### 注意事项
-至少1名乘员在舱内才能指挥；cfg 列反应轮耗EC1.2/s、天线每包耗12 EC，而内部只有150 EC储能，长期值守要接入供电，EVA-only科研储物需出舱搬运。ModuleKonstructionForeman 的 SetupKonstruction 是EVA菜单事件（unfocusedRange=1000），源码统计2000 m内乘员与 Helper 点数，该舱无 Engineer 乘员时总点数减半，再以 g0×点数×25 设置 ConstructionWeightLimit。维生回收模式在编辑器内可切换；飞行中按通用 USI_SwappableBay 规则默认需具 RepairSkill 的乘员EVA（其 SwapController 未设 ResourceCosts），且只有转换器实际运行并输入 EC1/s 时才提供该回收效果，关闭或停运就没有这25%。
+至少留一名乘员才能指挥；没有工程师时施工点数减半；反应轮、天线和维生回收都耗电，长期值守要外接供电。
 
-**包含模块**：`ModuleCommand`、`ModuleDataTransmitter`、`ModuleSAS`、`ModuleReactionWheel`、`ModuleJettison`、`ModuleScienceExperiment`、`ModuleScienceContainer`、`ModuleKonstructionForeman`、`ModuleKonstructionHelper`、`ModulePowerCoupler`、`USI_InertialDampener`、`MKSModule`
+**包含模块**：指令舱、数据发射器、ModuleSAS、ModuleReactionWheel、ModuleJettison、ModuleScienceExperiment、ModuleScienceContainer、建造工头、建造辅助、电力耦合器、地面系绳、殖民地模块
 （另有 1 个）
 
 **右键菜单**（`ModuleKonstructionForeman`）：
@@ -1940,15 +1940,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：“侦查”着陆模块轻便且着陆支架宽大，是首批殖民模块着陆的理想选择，即使在崎岖地形上也能稳稳着陆。
 
 ### 功能
-“侦查”Mk2着陆模块（成本200、质量1.5 t）是 category=Ground 的基础着陆支架，带 ModuleAnimateGeneric 的 Deploy 展开／收起稳定器、USI_InertialDampener 地面系留、ModuleWeightDistributor，以及4个 pod 节点和上下堆叠节点，没有自带引擎、指挥模块或乘员容量。它内置4000 EC储能和12格／容量上限1000的 ModuleInventoryPart 货舱。
+“侦查”Mk2着陆模块，宽大着陆底座，带可展开稳定器、地面系留和货舱，本身没有引擎和指挥能力。
 
 ### 使用场景
-早期殖民舱或轻量载荷的宽大着陆底座，稳定着陆后可充当货舱／货架；适合与载人舱、空中吊车投放、USI_InertialDampener 防滑和模块化货物运输配合。
+早期殖民舱或轻量载荷的着陆底座，稳定后可当货舱和货架，配合载人舱、空中吊车投放和模块化货运。
 
 ### 注意事项
-它不发电、不指挥、无乘员容量，4000 EC只是储能，持续任务要靠外部供电或发电。ModuleWeightDistributor 默认 transferEnabled=false，可在菜单启用，把自己的质心位置写到直接连接且带 ModuleWeightDistributableCargo 的叶子货物上以调整重心，仅影响这些货物质心，不是悬浮推力。Ground tether 初值关闭，应经EVA菜单或动作组启用并会同步整船同类模块。
+它不发电也不指挥，4000电量只是储能，持续任务要靠外部供电；配重功能默认关闭，开启后只影响直接相连货物的重心。
 
-**包含模块**：`ModuleAnimateGeneric`、`ModuleWeightDistributor`、`USI_InertialDampener`、`ModuleInventoryPart`
+**包含模块**：通用动画、ModuleWeightDistributor、地面系绳、库存格
 
 **右键菜单**（`ModuleWeightDistributor`）：
 
@@ -1976,13 +1976,13 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：适用于2.5m部件的转接器。
 
 ### 功能
-2.5m转接器（适配盖），无转换器、无控制、无存储。
+2.5m转接盖，用来连接或封住2.5m的Tundra模块接口。
 
 ### 使用场景
-连接或封盖2.5m苔原模块与其它部件的过渡件。
+Tundra基地里做过渡或封口的连接件。
 
 ### 注意事项
-纯结构件，不供电不控制。
+纯结构件，不提供电力、控制或存储功能，只负责连接。
 
 ---
 
@@ -2001,15 +2001,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：一个可扩展的模块，可配置为农业舱段或生活舱段。
 
 ### 功能
-可扩展居住舱，含Habitat选项(BaseKerbalMonths 19.8)，另带温室效率增幅件(2.875)；展开后CrewCapacity 6；存电/机械/回收物/建材；可展开、可控制。
+可扩展居住舱，展开后可住6人，提供约19.8个月可居时间，还带温室增效。
 
 ### 使用场景
-中期基地住人与温室增效单元。
+中期基地的住人单元，同时给温室提供效率加成。
 
 ### 注意事项
-可居19.8月有限；居住选项依赖 USI Life Support；可展开需部署。
+可居时间有限，居住功能依赖生命维持扩展；展开需要部署，还要消耗建材。
 
-**包含模块**：`ModuleCommand`、`USIAnimation`、`USI_InertialDampener`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Converter`
+**包含模块**：指令舱、展开动画、地面系绳、殖民地模块、配方切换、可换舱段、转换器
 
 **可选配方**（1 种）：[温室]
 
@@ -2053,13 +2053,13 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：适用于3.75m部件的转接器。
 
 ### 功能
-3.75m转接器（适配盖），无转换器、无控制、无存储。
+3.75m转接盖，用来连接或封住3.75m的Tundra模块接口。
 
 ### 使用场景
-连接或封盖3.75m苔原模块与其它部件的过渡件。
+大型Tundra模块之间的过渡或封口件。
 
 ### 注意事项
-纯结构件，不供电不控制。
+纯结构件，不提供电力、控制或存储功能，只负责连接。
 
 ---
 
@@ -2078,15 +2078,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：一个可扩展的模块，可配置为农业舱段或生活舱段。
 
 ### 功能
-大可扩展居住舱，Habitat选项(BaseKerbalMonths 77)，温室效率增幅(10.225)；展开后CrewCapacity 6；可展开、可控制。
+大可扩展居住舱，展开后可住6人，提供约77个月可居时间，温室增效更强。
 
 ### 使用场景
-中期较大基地的主力居住+温室增效。
+中期较大基地的主力住人单元，兼作温室增效件。
 
 ### 注意事项
-依赖 USI Life Support；可展开需部署；建材需求(Construction 8000)较高。
+建材需求很高，建造前要备足材料；依赖生命维持扩展，展开需部署。
 
-**包含模块**：`ModuleCommand`、`USIAnimation`、`USI_InertialDampener`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Converter`
+**包含模块**：指令舱、展开动画、地面系绳、殖民地模块、配方切换、可换舱段、转换器
 
 **可选配方**（1 种）：[温室]
 
@@ -2132,15 +2132,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：农业模块旨在支持工业化规模的外太空农业作业，其配备三个可配置舱室，可用于化肥生产或从各种材料中提取水。
 
 ### 功能
-农业支持模块，含FertilizerByG/M(→肥料Fertilizer)与H2OByHyd/Ore/Kar(→水Water)配方；CrewCapacity 4、存电1000、机械2000、回收物2000；MKS效率4.48。
+农业支持模块，用石膏、矿产或水合物生产肥料和水，给温室供料。
 
 ### 使用场景
-为大型温室就地供应肥料与水，工业规模支撑农业。
+大型温室的后勤配套，就地解决肥料和水的供应。
 
 ### 注意事项
-产肥料/水不直接产食物，需配农业模块；技术员(ConverterSkill)在场满效率；持续耗机械。
+只产肥料和水，不直接产食物；技术员在场满效率，并持续消耗机械。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModuleScienceContainer`、`ModulePowerCoupler`、`USI_InertialDampener`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_SwappableBay`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、指令舱、ModuleScienceContainer、电力耦合器、地面系绳、殖民地模块、配方切换、可换舱段、可换舱段
 （另有 4 个）
 
 **可选配方**（4 种）：肥料(石膏)、肥料(矿产Mineral)、水(水合物)、水(矿物Ore)
@@ -2183,15 +2183,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：MKS-苔原(Tundra)农业模块可以配置为水培单元、土培单元或农业单元，支持多种设置，用于生产物资和有机物。
 
 ### 功能
-2.5m农业模块，5配方(Agroponics/CultivateByS·D/AgricultureByS·D)；存电1000、机械100、回收物100、有机物100；MKS效率1.505(ScienceBoost)。
+2.5m农业模块，能生产食物补给和有机物，是基地的粮食来源。
 
 ### 使用场景
-中期基地食物与有机物生产。
+中期基地的食物和有机物生产，配合温室和储罐。
 
 ### 注意事项
-生物学家/农业专家在场满效率；持续耗肥料与水；产量中等。
+生物学家或农业专家在场才有满效率；持续消耗肥料和水，产量中等。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModulePowerCoupler`、`USI_InertialDampener`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Converter`
+**包含模块**：结构节点、结构节点、指令舱、电力耦合器、地面系绳、殖民地模块、配方切换、可换舱段、转换器
 
 **可选配方**（5 种）：空气种植、耕种(基质)、耕种(污垢)、有机农业(基质)、有机农业(污垢)
 
@@ -2233,15 +2233,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：MKS-苔原(Tundra)农业模块可以配置为水培单元、土培单元或农业单元，支持多种设置，用于生产物资和有机物。
 
 ### 功能
-3.75m农业模块，5配方同上，双转换器可并行；存电1000、有机物400、机械400、回收物400；MKS效率2.847(ScienceBoost)。
+3.75m农业模块，双转换器可并行生产食物补给和有机物，规模更大。
 
 ### 使用场景
-中后期规模化农业生产。
+中后期规模化农业生产，支撑大型殖民地的人口。
 
 ### 注意事项
-产量更大也更大耗料/耗电；生物学家/农业专家在场满效率。
+产量更大，耗料和耗电也更高；生物学家或农业专家在场才能满效率。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModulePowerCoupler`、`USI_InertialDampener`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_SwappableBay`、`USI_Converter`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、指令舱、电力耦合器、地面系绳、殖民地模块、配方切换、可换舱段、可换舱段、转换器
 （另有 1 个）
 
 **可选配方**（5 种）：空气种植、耕种(基质)、耕种(污垢)、有机农业(基质)、有机农业(污垢)
@@ -2284,15 +2284,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：一个气闸模块，适用于 MKS 苔原(Tundra)系列基地建设。
 
 ### 功能
-气闸模块，带ModuleCommand（可控制）与电力耦合器；CrewCapacity 4、存电100。
+气闸模块，可容纳4人进出，并自带控制核心，兼作基地的出入口。
 
 ### 使用场景
-苔原基地出入口与乘员通行，兼作控制点。
+Tundra基地的乘员通道，也能当备用控制点。
 
 ### 注意事项
-自身不产电不生产，需连电源；主要是通道/控制件。
+自身不发电也不生产，必须连到电源上；主要功能就是通道和控制。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleCommand`、`ModulePowerCoupler`、`USI_InertialDampener`
+**包含模块**：结构节点、指令舱、电力耦合器、地面系绳
 
 **右键菜单**（`ModulePowerCoupler`）：
 
@@ -2321,15 +2321,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：一个用于培训您的坎巴拉宇航员的实地培训中心。当进行培训时，学员将依据他们的教练和选择的领域获得经验。在Kerbin上培训时，最多可获得一颗星；在轨道上培训时，可获得两颗星；如果另一颗行星或卫星上进行培训，则可获得三颗星。
 
 ### 功能
-培训基地，含SpaceAcademy+经验管理；CrewCapacity 12、存电1000。
+培训基地，能同时容纳12人，把驻留的宇航员就地训练到更高等级。
 
 ### 使用场景
-就地训练宇航员（Kerbin最多1星/轨道2星/其他天体3星），提升基地乘员等级。
+中期基地的乘员培养中心，省去回Kerbin训练的往返。
 
 ### 注意事项
-需比学员高一级的教练；训练耗电、学员越多越慢；需驻留。
+需要比学员高一级的教练；训练耗电，学员越多越慢，而且要驻留训练。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleScienceContainer`、`MKSModule`、`SpaceAcademy`、`ModuleCommand`、`ModulePowerCoupler`、`ModuleExperienceManagement`、`USI_InertialDampener`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、ModuleScienceContainer、殖民地模块、宇航员训练、指令舱、电力耦合器、ModuleExperienceManagement、地面系绳
 
 **右键菜单**（`MKSModule`）：
 
@@ -2366,15 +2366,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：一个外太空制造工厂，能够生产各种成品。
 
 ### 功能
-装配工厂，含MaterialKits/SpecializedParts/Machinery/ColonySupplies/Alloys/Electronics/Prototypes/Robotics/Synthetics共9配方，带自动维修；CrewCapacity 4、存机械/回收物；MKS效率4.49。
+装配工厂，能生产材料套装、专业零件、电子和机器人等9类成品。
 
 ### 使用场景
-中后期基地的成品制造中心（专业零件、电子、机器人等）。
+中后期基地的成品制造中心，支撑基地扩建和高级建造。
 
 ### 注意事项
-技术员(ConverterSkill)在场满效率；持续耗机械与电；配方多需多种原料输入。
+技术员在场才有满效率；持续消耗机械和电，配方多、原料种类也多。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModuleScienceContainer`、`ModulePowerCoupler`、`ModuleAutoRepairer`、`USI_InertialDampener`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、指令舱、ModuleScienceContainer、电力耦合器、ModuleAutoRepairer、地面系绳、殖民地模块、配方切换、可换舱段
 （另有 5 个）
 
 **可选配方**（4 种）：材料套装、专业零件、机械、殖民地用品
@@ -2417,15 +2417,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：灵活便捷，扩展性强，带给你家一般的舒适。不可用作充气城堡。可配置为农业舱段或生活舱段。
 
 ### 功能
-环形居住舱，Habitat选项(BaseKerbalMonths 497.5)，温室效率增幅(63.188)；展开后CrewCapacity 10；存电1000、机械2500、回收物、建材46000。
+环形居住舱，展开后可住10人，可居时间极长，并大幅提升温室效率。
 
 ### 使用场景
-后期巨型基地的超大居住环，提供极长可居时间与强力温室增效。
+后期巨型基地的核心居住环，适合长期殖民。
 
 ### 注意事项
-建造材料需求极高(Construction 46000)，需重件运输/轨道建造；依赖 USI Life Support；可展开。
+建造材料需求极高，得靠重件运输或轨道建造；依赖生命维持扩展，展开需部署。
 
-**包含模块**：`USIAnimation`、`USI_InertialDampener`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Converter`
+**包含模块**：展开动画、地面系绳、殖民地模块、配方切换、可换舱段、转换器
 
 **可选配方**（1 种）：[温室]
 
@@ -2471,15 +2471,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：当需要扩展基地时，可以使用这个枢纽来连接桁架和其他模块。适用于苔原(Tundra)2.5m模块及其他基地组件。
 
 ### 功能
-2.5m枢纽，带ModuleCommand、多个结构节点；CrewCapacity 1、存电100。
+2.5m枢纽，自带控制核心和多个结构节点，可容纳1名乘员驻留。
 
 ### 使用场景
-扩展基地时汇接桁架与苔原2.5m模块。
+扩展基地时汇接桁架和2.5m模块的节点。
 
 ### 注意事项
-提供控制但不产电，需连电源。
+只提供控制功能，不发电，必须外接电源才能持续工作。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`USI_InertialDampener`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、指令舱、地面系绳
 
 **右键菜单**（`USI_InertialDampener`）：
 
@@ -2504,15 +2504,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：当需要扩展基地时，可以使用这个枢纽来连接桁架和其他模块。适用于苔原(Tundra)2.5m模块及其他基地组件。
 
 ### 功能
-2.5m短枢纽，带ModuleCommand、多个结构节点；CrewCapacity 1、存电100。
+2.5m短枢纽，自带控制核心和多个结构节点，可容纳1名乘员。
 
 ### 使用场景
-空间受限处汇接桁架与苔原2.5m模块。
+空间受限的地方用来汇接桁架和2.5m模块。
 
 ### 注意事项
-提供控制但不产电，需连电源。
+只提供控制功能，不发电，必须外接电源才能持续工作。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`USI_InertialDampener`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、指令舱、地面系绳
 
 **右键菜单**（`USI_InertialDampener`）：
 
@@ -2535,15 +2535,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：一个可扩展的模块，可以储存多种物资。
 
 ### 功能
-充气式储存模块，含资源仓库(USI_ModuleResourceWarehouse)+FSfuelSwitch（可选资源）与回收桶；可展开，无固定资源。
+小型充气式储存模块，展开后可按需存放多种资源，还附带回收桶。
 
 ### 使用场景
-苔原基地弹性仓储，按需存多种物资。
+Tundra基地的弹性仓储，随任务切换存储内容。
 
 ### 注意事项
-需先展开；存储资源类型需设定；本身不生产。
+要先展开，资源类型也要提前设定；本身不生产任何东西。
 
-**包含模块**：`USIAnimation`、`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`、`USI_InertialDampener`
+**包含模块**：展开动画、贴图切换、燃料切换、资源仓库、回收桶、地面系绳
 
 **右键菜单**（`USIAnimation`）：
 
@@ -2581,15 +2581,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：MKS 坎巴拉太空家园作为乘员支持模块，可以配置为维生循环系统、乘员宿舍，也可以配备娱乐和锻炼功能，让您的坎巴拉人居住环境更加舒适。
 
 ### 功能
-2.5m太空家园，含再循环器(Recycler)、水净化(Purifier)与居住(HabCommon BaseHabMultiplier 2.35；HabQuarters BaseKerbalMonths 18.5)；CrewCapacity 2/4、存电1000。
+2.5m太空家园，提供再循环、水净化和居住功能，可住2到4人。
 
 ### 使用场景
-中期基地住人与生命维持回收。
+中期基地的住人与生命维持核心，配合农业模块。
 
 ### 注意事项
-依赖 USI Life Support；持续消耗机械与电。
+居住功能依赖生命维持扩展，并持续消耗机械和电力补给。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModulePowerCoupler`、`USI_InertialDampener`、`MKSModule`
+**包含模块**：结构节点、结构节点、指令舱、电力耦合器、地面系绳、殖民地模块
 
 **右键菜单**（`ModulePowerCoupler`）：
 
@@ -2622,15 +2622,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：MKS 坎巴拉太空家园作为乘员支持模块，可以配置为维生循环系统、乘员宿舍，也可以配备娱乐和锻炼功能，让您的坎巴拉人居住环境更加舒适。
 
 ### 功能
-3.75m太空家园，含再循环/净化/居住(HabCommon 5.42；HabQuarters 65月)；CrewCapacity 4/6、存电1000。
+3.75m太空家园，提供再循环、水净化和居住功能，可住4到6人。
 
 ### 使用场景
-中后期更大规模住人与生命维持。
+中后期更大规模基地的住人与生命维持单元。
 
 ### 注意事项
-依赖 USI Life Support；持续消耗机械与电。
+居住功能依赖生命维持扩展，并持续消耗机械和电力补给。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`USI_InertialDampener`、`ModulePowerCoupler`、`MKSModule`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、指令舱、地面系绳、电力耦合器、殖民地模块
 
 **右键菜单**（`USI_InertialDampener`）：
 
@@ -2663,15 +2663,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：这款先进的殖民模块专为长期定居点打造，能够提供充足的空间和设施。可支持最多2名坎巴拉人使用。
 
 ### 功能
-2.5m殖民模块，含LivingModule生命维持扩展+KolonyGrowth殖民地生育模块；CrewCapacity 2、存电1000。
+2.5m殖民模块，能容纳2人，带基础生活维持和殖民地生育功能。
 
 ### 使用场景
-长期定居单元，有男女乘员且有空铺时可自然增员。
+长期定居单元，有男女乘员和空铺时会自然增员。
 
 ### 注意事项
-依赖 USI Life Support；生育需空闲铺位与男女乘员、周期很长（约112天/乘员数）；耗殖民地用品。
+生育需要空铺位和男女乘员，周期很长且乘员越多越慢，还要持续消耗殖民地用品。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModulePowerCoupler`、`USI_InertialDampener`、`MKSModule`
+**包含模块**：结构节点、结构节点、指令舱、电力耦合器、地面系绳、殖民地模块
 
 **右键菜单**（`ModulePowerCoupler`）：
 
@@ -2704,15 +2704,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：这款先进的殖民模块专为长期定居点打造，能够提供充足的空间和设施。可支持最多12名坎巴拉人使用（原文如此，但实测只能支持6人）。
 
 ### 功能
-3.75m殖民模块，含LivingModule+KolonyGrowth；CrewCapacity 6、存电1000。
+3.75m殖民模块，能容纳6人，带生活维持和殖民地生育功能。
 
 ### 使用场景
-更大规模长期定居与自然增员。
+规模更大的长期定居单元，可持续自然增员。
 
 ### 注意事项
-依赖 USI Life Support；描述称最多12人但实测约6人（本地化注记）；生育同样需男女乘员与空铺。
+说明写可住12人，实测约6人；生育同样需要男女乘员和空铺，并消耗殖民地用品。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModuleScienceContainer`、`ModulePowerCoupler`、`USI_InertialDampener`、`MKSModule`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、指令舱、ModuleScienceContainer、电力耦合器、地面系绳、殖民地模块
 
 **右键菜单**（`ModulePowerCoupler`）：
 
@@ -2745,15 +2745,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：当您的坎巴拉人遭遇不幸，或是思乡情切时，只需将他们送入医疗舱，您船上的科学家就能帮助他们重拾快乐与健康。此功能仅对舱内的坎巴拉人有效，且会消耗殖民地物资。该医疗舱可容纳4名坎巴拉人接受治疗。
 
 ### 功能
-2.5m医疗舱，含MedBay选项（耗电+殖民地用品ColonySupplies）；CrewCapacity 4、存电1000。
+2.5m医疗舱，能容纳4人，为舱内乘员提供基本的治疗与恢复。
 
 ### 使用场景
-基地医疗保障，恢复舱内乘员健康与快乐。
+基地的医疗保障，配合居住模块维持乘员状态。
 
 ### 注意事项
-仅对舱内乘员生效；需殖民地用品；依赖 USI Life Support；描述称可容纳4人。
+只对舱内乘员生效，持续消耗殖民地用品；需要生命维持扩展。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModulePowerCoupler`、`USI_InertialDampener`、`MKSModule`
+**包含模块**：结构节点、结构节点、指令舱、电力耦合器、地面系绳、殖民地模块
 
 **右键菜单**（`ModulePowerCoupler`）：
 
@@ -2786,15 +2786,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：当您的坎巴拉人遭遇不幸，或是思乡情切时，只需将他们送入医疗舱，您船上的科学家就能帮助他们重拾快乐与健康。此功能仅对舱内的坎巴拉人有效，且会消耗殖民地物资。该医疗舱可容纳12名坎巴拉人接受治疗（原文如此，但实测只能支持4人）。
 
 ### 功能
-3.75m医疗舱，含MedBay选项；CrewCapacity 4、存电1000。
+3.75m医疗舱，为舱内乘员提供治疗和恢复，适合更大的基地。
 
 ### 使用场景
-更大基地的医疗保障。
+中后期大型基地的医疗保障，配合居住区使用。
 
 ### 注意事项
-描述称12人但实测约4人（本地化注记）；依赖 USI Life Support；需殖民地用品。
+说明写可住12人，实测约4人；只对舱内乘员生效，并消耗殖民地用品。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleScienceContainer`、`ModuleCommand`、`ModulePowerCoupler`、`USI_InertialDampener`、`MKSModule`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、ModuleScienceContainer、指令舱、电力耦合器、地面系绳、殖民地模块
 
 **右键菜单**（`ModulePowerCoupler`）：
 
@@ -2826,15 +2826,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：一个小型气闸模块，适用于 MKS 苔原(Tundra)系列基地建设。
 
 ### 功能
-小型气闸，仅惯性阻尼，无控制/无存储；CrewCapacity 1。
+小型气闸，只能容纳1人，仅提供惯性阻尼，没有其他控制和存储功能。
 
 ### 使用场景
-苔原基地的小型出入通道。
+Tundra基地的小型出入通道，适合角落位置。
 
 ### 注意事项
-纯通道件，不供电不控制。
+纯通道件，不供电也不控制，需要接到有电源的模块上。
 
-**包含模块**：`USI_InertialDampener`
+**包含模块**：地面系绳
 
 **右键菜单**（`USI_InertialDampener`）：
 
@@ -2857,15 +2857,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：一种小型管状结构，可用于连接各种 MKS 模块。支持多种连接方式，包括游侠(Ranger)系列环形连接器、标准1.25m节点、以及适合桁架连接的平滑接口，也可以连接到更大的平面上。
 
 ### 功能
-小型桁架，多个结构节点，无控制/无存储。
+小型桁架段，带有多个结构节点，主要用来连接各个MKS基地模块。
 
 ### 使用场景
-连接各MKS模块的管状结构，兼容Ranger环形连接器、1.25m节点与平面。
+基地内部走线布局时的管状连接件，兼容Ranger环形连接器。
 
 ### 注意事项
-纯结构件。
+纯结构件，不提供电力、控制或存储功能，只负责结构支撑。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`USI_InertialDampener`、`ModuleCargoPart`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、地面系绳、货物部件
 
 **右键菜单**（`USI_InertialDampener`）：
 
@@ -2890,15 +2890,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：多功能枢纽具有多个连接点，适用于 MKS 游侠(Ranger)和苔原(Tundra)系列模块（包括2.5m和3.75m型）。
 
 ### 功能
-多功能枢纽，多个结构节点+ModuleCommand；CrewCapacity 1、存电100。
+多功能枢纽，自带控制核心和多个结构节点，可容纳1名乘员驻留。
 
 ### 使用场景
-多方向扩展基地的汇接点，兼容Ranger与苔原2.5/3.75m。
+多方向扩展基地的汇接点，兼容Ranger和2.5m、3.75m模块。
 
 ### 注意事项
-提供控制需电力，不生产。
+提供控制但自身不发电，需要外接电源；也不能生产资源。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点
 （另有 2 个）
 
 **右键菜单**（`USI_InertialDampener`）：
@@ -2922,15 +2922,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：一种管状结构，可用于连接各种 MKS 模块。支持多种连接方式，包括游侠(Ranger)系列环形连接器、标准1.25m节点、以及适合桁架连接的平滑接口，也可以连接到更大的平面上。
 
 ### 功能
-大型桁架，多个结构节点，无控制/无存储。
+大型桁架段，带有多个结构节点，适合大跨度连接MKS基地模块。
 
 ### 使用场景
-大跨度连接各MKS模块。
+大型基地里用来做远距离、大跨度的模块连接。
 
 ### 注意事项
-纯结构件。
+纯结构件，不提供电力、控制或存储功能，只负责结构支撑。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`USI_InertialDampener`、`ModuleCargoPart`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、地面系绳、货物部件
 
 **右键菜单**（`USI_InertialDampener`）：
 
@@ -2953,13 +2953,13 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：在使用具有动态节点的部件（例如 MKS 苔原(Tundra)模块）时，可以使用该节点来“屏蔽”在建造过程中可能被误选的节点。完成后可将其移除。
 
 ### 功能
-节点辅助器，用于屏蔽/占位建造时可能误选的动态节点，无其它功能。
+节点辅助器，用来屏蔽或占住建造时容易误选的动态节点，没有其他功能。
 
 ### 使用场景
-建造苔原等动态节点部件时临时占用节点，完成即可移除。
+建造Tundra这类动态节点部件时临时占位，完工就能拆。
 
 ### 注意事项
-非功能件，用完拆除；无资源/控制。
+属于临时工具，用完记得拆除；不提供资源、电力或控制。
 
 ---
 
@@ -2978,15 +2978,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：核燃料生产和精炼加工厂。该工厂利用高速旋转的机器对铀矿进行离心处理，生产富集铀。同时，还可以利用USI增殖技术重新处理贫化燃料，榨取出其中剩余的每一丝富集铀。该工厂适用于星际作业、航天器、空间站以及地面基地（不含散热器）。请注意，离心机不适用于坎巴拉人的娱乐目的。
 
 ### 功能
-核燃料工厂，含Centrifuge(沥青铀矿Uraninite→富集铀EnrichedUranium)与Breeder(贫化燃料DepletedFuel→富集铀)配方，带场效应修复；CrewCapacity 4、存机械/回收物/电。
+核燃料工厂，把沥青铀矿浓缩成富集铀，也能用贫化燃料增殖富集铀。
 
 ### 使用场景
-就地生产富集铀并为反应堆增殖贫化燃料，供PDU/反应堆使用。
+为核反应堆和电力模块就地供应燃料，形成核燃料循环。
 
 ### 注意事项
-产热需散热（描述明确不含散热器）；技术员(ConverterSkill)在场满效率；持续耗机械与电。
+生产时产热，必须配散热器；技术员在场满效率，并持续消耗机械和电。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModuleScienceContainer`、`ModulePowerCoupler`、`USI_ModuleRecycleBin`、`USI_ModuleFieldRepair`、`USI_InertialDampener`、`MKSModule`、`USI_SwapController`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、指令舱、ModuleScienceContainer、电力耦合器、回收桶、现场维修、地面系绳、殖民地模块、配方切换
 （另有 4 个）
 
 **可选配方**（2 种）：离心机、增殖反应堆
@@ -3033,15 +3033,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：该模块配备有长距离电力分配系统，包括大型电池储能装置和一座小型核电站。但不包括散热器。
 
 ### 功能
-2.5m电力分配单元，核反应堆转换器(富集铀→贫化燃料+氙气+电)、24000电储、电力分配；含ModuleCoreHeat产热。
+2.5m电力分配单元，用富集铀发电，配24000电量储能和电力分配。
 
 ### 使用场景
-中期基地主电源。
+中期基地的主电源，负责整座基地的发电和配电。
 
 ### 注意事项
-需散热器否则过热停机；补给富集铀、处理贫化燃料。
+反应堆产热，需要散热器否则过热停机；还要补给富集铀并处理贫化燃料。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModuleCoreHeat`、`ModulePowerCoupler`、`ModuleOverheatDisplay`、`ModulePowerDistributor`、`USI_InertialDampener`、`MKSModule`、`USI_Converter`
+**包含模块**：结构节点、结构节点、指令舱、堆芯热量、电力耦合器、过热显示、ModulePowerDistributor、地面系绳、殖民地模块、转换器
 
 **可选配方**（1 种）：核反应堆
 
@@ -3080,15 +3080,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：该模块配备有长距离电力分配系统，包括大型电池储能装置和一座小型核电站。但不包括散热器。
 
 ### 功能
-3.75m电力分配单元，更大型反应堆、81000电储、富集铀68。
+3.75m电力分配单元，反应堆更大、储能81000，适合大规模基地。
 
 ### 使用场景
-后期大基地主电源。
+后期大型基地的主电源，支撑高耗电生产链。
 
 ### 注意事项
-产热更大需更强散热；补给富集铀、处理贫化燃料。
+产热更大，需要更强的散热；还要补给富集铀并处理贫化燃料。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModuleCoreHeat`、`ModulePowerCoupler`、`ModuleOverheatDisplay`、`ModulePowerDistributor`、`USI_InertialDampener`、`MKSModule`、`USI_Converter`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、指令舱、堆芯热量、电力耦合器、过热显示、ModulePowerDistributor、地面系绳、殖民地模块、转换器
 
 **可选配方**（1 种）：核反应堆
 
@@ -3127,15 +3127,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：作为长期殖民地的首批组建模块之一，先遣模块具备本地物资补给能力、基础训练设施、生命维持资源回收设施、KerbNet 接入功能，以及用于外星建造的勘测站功能。包含物资补给系统，使飞船（以及直接连接在其上的物资仓库）能够参与行星物资调配，从行星库存中取用或储存物资。
 
 ### 功能
-先遣+物资补给模块，含Recycler、物流传送(TransportCredits)、KerbNet、Konstruction工头/助手、行星/轨道物流、资源勘测、殖民奖励；CrewCapacity 2、存机械400/回收物400/电/物流点100000。
+先遣补给模块，集回收、物流传送、资源勘测和建造辅助于一体，可住2人。
 
 ### 使用场景
-中期基地的开拓核心兼物流枢纽，一站集补给、建造、物流。
+中期基地的开拓核心兼物流枢纽，一块模块解决补给和调配。
 
 ### 注意事项
-回收依赖 USI Life Support；物流点需材料转化；需外部供电。
+回收功能依赖生命维持扩展；物流点要靠材料转换，且自身需要外部供电。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModuleProbeControlPoint`、`ModulePowerCoupler`、`ModuleKerbNetAccess`、`ModuleExperienceManagement`、`ModuleKonstructionForeman`、`ModuleKonstructionHelper`、`ModulePlanetaryLogistics`、`ModuleResourceDistributor`、`ModuleColonyRewards`
+**包含模块**：结构节点、结构节点、指令舱、ModuleProbeControlPoint、电力耦合器、ModuleKerbNetAccess、ModuleExperienceManagement、建造工头、建造辅助、行星物流、ModuleResourceDistributor、殖民地奖励
 （另有 5 个）
 
 **可选配方**（1 种）：物流传送
@@ -3188,15 +3188,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：作为长期殖民地的首批组建模块之一，先遣模块具备本地物资补给能力、基础训练设施、生命维持资源回收设施、KerbNet 接入功能，以及用于外星建造的勘测站功能。包含物资补给系统，使飞船（以及直接连接在其上的物资仓库）能够参与行星物资调配，从行星库存中取用或储存物资。
 
 ### 功能
-3.75m先遣+补给模块，同PioneerLC但更大（物流点337525、机械1350、Recycler可容13）；CrewCapacity 4。
+3.75m先遣补给模块，集回收、物流、勘测和建造辅助于一体，可住4人。
 
 ### 使用场景
-后期大型基地的开拓兼物流核心。
+后期大型基地的重要开拓核心，兼物流枢纽。
 
 ### 注意事项
-回收依赖 USI Life Support；需外部供电；物流点需材料转化。
+回收依赖生命维持扩展，物流点需要材料转换，自身还要外部供电。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModuleProbeControlPoint`、`ModulePowerCoupler`、`ModuleKerbNetAccess`、`ModuleExperienceManagement`、`ModuleKonstructionForeman`、`ModuleKonstructionHelper`、`ModulePlanetaryLogistics`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、指令舱、ModuleProbeControlPoint、电力耦合器、ModuleKerbNetAccess、ModuleExperienceManagement、建造工头、建造辅助、行星物流
 （另有 7 个）
 
 **可选配方**（1 种）：物流传送
@@ -3249,15 +3249,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：一个大型移动式回收工厂，能够接收损坏的部件和其他可回收物，并回收其中一部分原材料。
 
 ### 功能
-回收再生模块，USI_Converter再回收(回收物Recyclables→金属Metals/化学品Chemicals/聚合物Polymers)；CrewCapacity 4、存机械2000/回收物2000/电1000。
+回收再生模块，能把各种回收物重新加工成金属、化学品和聚合物。
 
 ### 使用场景
-处理损坏部件与可回收物，回收部分原材料。
+处理损坏部件和废料，给基地补回一部分原材料。
 
 ### 注意事项
-只回收不精炼；持续耗机械与电。
+只做回收不做精炼，运行时还要持续消耗机械和电力补给。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModulePowerCoupler`、`ModuleScienceContainer`、`USI_InertialDampener`、`MKSModule`、`USI_Converter`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、指令舱、电力耦合器、ModuleScienceContainer、地面系绳、殖民地模块、转换器
 
 **可选配方**（1 种）：回收
 
@@ -3292,15 +3292,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：一个旨在支持工业化规模外太空资源开采的大型精炼厂，配备三个可配置舱室，可将各种资源精炼成有用产品。
 
 ### 功能
-精炼工厂，含Metals/Polymers/Chemicals/Silicon/RefinedExotics五配方、三个可配置舱；CrewCapacity 4、存机械2000/回收物2000/电；MKS效率4.48。
+精炼工厂，有三个可配置工位，能把矿产炼成金属、聚合物、化学品、硅和精炼奇异矿物。
 
 ### 使用场景
-中期基地把矿产精炼成金属/聚合物/化学品/硅/精炼奇异矿物。
+中期基地的原料精炼中心，给制造和建造供料。
 
 ### 注意事项
-技术员(ConverterSkill)满效率；持续耗机械与电；多配方需对应原料。
+技术员在场满效率；持续消耗机械和电，不同配方要对应原料。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModuleScienceContainer`、`ModulePowerCoupler`、`USI_InertialDampener`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_SwappableBay`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、指令舱、ModuleScienceContainer、电力耦合器、地面系绳、殖民地模块、配方切换、可换舱段、可换舱段
 （另有 4 个）
 
 **可选配方**（5 种）：金属、聚合物、化学制品、硅、精炼奇异矿物
@@ -3343,15 +3343,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：这个工业级筛分机旨在接收大量泥土并提取其中的有用成分，重新定义了“资源开采”的含义。
 
 ### 功能
-工业级表层筛分机，含Sifter(污垢Dirt)与LodeHarvester(ResourceLode)批量配方；CrewCapacity 4、存机械2000/回收物2000/电。
+工业级表层筛分机，可大批量筛选各类污垢，也能处理各种资源矿脉。
 
 ### 使用场景
-大规模筛土取有用成分。
+大规模筛土取料，给基地提供石头和回收物。
 
 ### 注意事项
-只能筛含量>1%资源；地质学家(GeologySkill)在场更佳；耗电与机械大。
+只能筛含量高于1%的资源；耗电和机械消耗都大，有地质学家在场更好。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModuleScienceContainer`、`ModulePowerCoupler`、`USI_InertialDampener`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Converter`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、指令舱、ModuleScienceContainer、电力耦合器、地面系绳、殖民地模块、配方切换、可换舱段、转换器
 
 **可选配方**（2 种）：筛分器、矿石采集器
 
@@ -3393,15 +3393,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：这个车间模块适用于小规模制造。当与更大的MKS制造模块结合使用时，还可以帮助提高效率。
 
 ### 功能
-移动式车间，含MaterialKits/Machinery两配方，带车间效率增幅(3.855)、自动维修、Konstruction工头/助手、回收桶；CrewCapacity 2、存材料套装/专业零件/机械/回收物/电。
+移动式车间，可以生产材料套装和机械，还能自动修理损坏的部件。
 
 ### 使用场景
-中期小规模制造与维修。
+中期小规模制造与维修，给基地做日常补给。
 
 ### 注意事项
-与更大MKS制造模块组合增效；持续耗机械与电；技术员更佳。
+和更大的制造模块组合能提高效率；持续消耗机械和电，技术员在场更好。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModulePowerCoupler`、`ModuleColorChanger`、`ModuleAutoRepairer`、`USI_InertialDampener`、`ModuleKonstructionForeman`、`ModuleKonstructionHelper`、`USI_ModuleRecycleBin`、`MKSModule`、`USI_SwapController`
+**包含模块**：结构节点、结构节点、指令舱、电力耦合器、颜色调整、ModuleAutoRepairer、地面系绳、建造工头、建造辅助、回收桶、殖民地模块、配方切换
 （另有 2 个）
 
 **可选配方**（3 种）：材料套装、机械、[车间]
@@ -3446,17 +3446,17 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：自动化行星资源开采的终极解决方案。擎天神(Atlas)采矿机配备旋转铲斗和粉碎机，可以大量开采资源，满足您最宏大的建设项目的材料需求。
 
 ### 功能
-载人大型采矿机，15种资源可切换，带工程师专业加成；质量约131t。
+载人大型采矿机，支持15种资源切换，整体产量比小型版高出不少。
 
 ### 使用场景
-后期大规模资源开采。
+后期大规模资源开采的主力，给巨型基地供料。
 
 ### 注意事项
-需工程师在场享加成；产热大需散热；质量约131t，运输困难。
+需要工程师在场才有加成；产热大，要配强散热；体量太重，运输很困难。
 
-**包含模块**：`ModuleAnimationGroup`、`ModuleOverheatDisplay`、`ModuleCoreHeat`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Harvester`
+**包含模块**：动画组、过热显示、堆芯热量、殖民地模块、配方切换、可换舱段、采掘器
 
-**可选配方**（13 种）：污垢、石膏、矿产(Minerals)、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
+**可选配方**（13 种）：污垢、石膏、矿产、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
 …共 13 种
 
 **右键菜单**（`MKSModule`）：
@@ -3485,17 +3485,17 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：自动化行星资源开采的终极解决方案。擎天神(Atlas)采矿机配备旋转铲斗和粉碎机，可以大量开采资源，满足您最宏大的建设项目的材料需求。
 
 ### 功能
-自动化大型采矿机，15种资源可切换、无人运行、无专业加成；质量约131t。
+自动化大型采矿机，支持15种资源切换，能够长期无人值守运行。
 
 ### 使用场景
-大规模无人采矿。
+大规模无人采矿，适合长期驻守的偏远矿点。
 
 ### 注意事项
-产量低于载人版；产热大需散热；质量约131t。
+没有工程师加成，产量低于载人版；产热大要散热，体量重运输困难。
 
-**包含模块**：`ModuleAnimationGroup`、`ModuleOverheatDisplay`、`ModuleCoreHeat`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Harvester`
+**包含模块**：动画组、过热显示、堆芯热量、殖民地模块、配方切换、可换舱段、采掘器
 
-**可选配方**（13 种）：污垢、石膏、矿产(Minerals)、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
+**可选配方**（13 种）：污垢、石膏、矿产、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
 …共 13 种
 
 **右键菜单**（`MKSModule`）：
@@ -3524,17 +3524,17 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：自动化行星资源开采的终极解决方案。擎天神(Atlas)采矿机配备旋转铲斗和粉碎机，可以大量开采资源，满足您最宏大的建设项目的材料需求。
 
 ### 功能
-载人小型采矿机，含USI_Harvester+15种HarvesterSwapOption(污垢/石膏/矿产/基质/金属矿/水/水合物/沥青铀矿/稀有金属/奇异矿物/硅酸盐/石头/矿物Ore/Karbonite/Karborundum)，带ModuleCoreHeat与动画组；含工程师专业加成(SpecialistEfficiencyFactor 0.2)。
+载人小型采矿机，能在15种行星资源间切换开采，适合就地取材。
 
 ### 使用场景
-就地开采各类行星资源供精炼/农业链。
+中期基地的矿石来源，配合精炼厂和储罐组成生产链。
 
 ### 注意事项
-载人版需工程师在场才享专业加成；开采产热需散热；质量约32.75t，不可展开。
+需要工程师在场才有专业加成；开采时产热，要配散热；体积大，运输不方便。
 
-**包含模块**：`ModuleAnimationGroup`、`ModuleOverheatDisplay`、`ModuleCoreHeat`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Harvester`
+**包含模块**：动画组、过热显示、堆芯热量、殖民地模块、配方切换、可换舱段、采掘器
 
-**可选配方**（13 种）：污垢、石膏、矿产(Minerals)、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
+**可选配方**（13 种）：污垢、石膏、矿产、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
 …共 13 种
 
 **右键菜单**（`MKSModule`）：
@@ -3563,17 +3563,17 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：自动化行星资源开采的终极解决方案。擎天神(Atlas)采矿机配备旋转铲斗和粉碎机，可以大量开采资源，满足您最宏大的建设项目的材料需求。
 
 ### 功能
-自动化小型采矿机，同样15种资源可切换，去除专业加成字段，可无人自动运行。
+自动化小型采矿机，同样支持15种资源切换，可长期无人值守运行。
 
 ### 使用场景
-无人值守的自动化采矿点。
+偏远矿点的无人采矿站，省下不少工程师人手。
 
 ### 注意事项
-无工程师专业加成，产量低于载人版；开采产热需散热；质量约32.75t。
+没有工程师加成，产量低于载人版；开采产热需要散热，运输也不轻松。
 
-**包含模块**：`ModuleAnimationGroup`、`ModuleOverheatDisplay`、`ModuleCoreHeat`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Harvester`
+**包含模块**：动画组、过热显示、堆芯热量、殖民地模块、配方切换、可换舱段、采掘器
 
-**可选配方**（13 种）：污垢、石膏、矿产(Minerals)、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
+**可选配方**（13 种）：污垢、石膏、矿产、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
 …共 13 种
 
 **右键菜单**（`MKSModule`）：
@@ -3604,15 +3604,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：一个外太空制造工厂，能够生产各种成品。
 
 ### 功能
-10m巨型工厂，含19种配方(ColonySupplies/Fertilizer/LFO/LiquidFuel/Machinery/MaterialKits/MonoPropellant/Recycling/SpecializedParts/TransportCredits/Water/Alloys/Electronics/Prototypes/Robotics/Synthetics等)、6个可切换工位；CrewCapacity 12、存电12000/机械8000/回收物/物流点100000；MKS效率18。
+10m巨型工厂，有6个可切换工位，能生产殖民地用品、燃料、电子等19类产品。
 
 ### 使用场景
-后期巨型殖民地的成品制造中心，几乎可产全部高级产品。
+后期巨型殖民地的成品制造中心，几乎能产全部高级货。
 
 ### 注意事项
-体量巨大需重型发射/轨道建造，不可展开；技术员(ConverterSkill)满效率；持续耗机械与电。
+体量巨大，需要重型发射或轨道建造；不可展开；技术员在场满效率，并持续消耗机械和电。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModuleProbeControlPoint`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、指令舱、ModuleProbeControlPoint
 （另有 25 个）
 
 **可选配方**（13 种）：殖民地用品、肥料(石膏)、肥料(矿产Mineral)、液体燃料/氧化剂、液体燃料、机械、材料套装、单组元推进剂、回收、专业零件
@@ -3674,15 +3674,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：一个外太空制造工厂，能够生产各种成品。
 
 ### 功能
-20m巨型工厂，配方同10m版；CrewCapacity 96、存电96000/机械60000/回收物/物流点1000000；MKS效率144。
+20m巨型工厂，配方与10m版完全相同，靠更大规模把产能拉满。
 
 ### 使用场景
-后期超大型殖民地的制造枢纽。
+后期超大型殖民地的制造枢纽，负责全基地的高级产品。
 
 ### 注意事项
-体量极大需轨道建造；不可展开；技术员满效率；持续耗机械与电。
+体量极大，只能轨道建造；不可展开；技术员满效率，并持续消耗机械和电。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModuleProbeControlPoint`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、指令舱、ModuleProbeControlPoint
 （另有 25 个）
 
 **可选配方**（13 种）：殖民地用品、肥料(石膏)、肥料(矿产Mineral)、液体燃料/氧化剂、液体燃料、机械、材料套装、单组元推进剂、回收、专业零件
@@ -3744,15 +3744,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：此模块为您的殖民地带来了更先进的农业技术。
 
 ### 功能
-10m巨型农场，5农业配方(Agroponics/CultivateByS·D/AgricultureByS·D)；CrewCapacity 12、存电12000/机械2000/有机物100/回收物；MKS效率18(ScienceBoost)。
+10m巨型农场，用五种农业配方大规模生产各类食物补给和有机物。
 
 ### 使用场景
-后期巨型殖民地规模化食物与有机物生产。
+后期巨型殖民地的粮食生产中心，支撑大规模人口。
 
 ### 注意事项
-生物学家/农业专家在场满效率；持续耗肥料、水与机械；不可展开。
+生物学家或农业专家在场满效率；持续消耗肥料、水和机械；不可展开。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModuleProbeControlPoint`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、指令舱、ModuleProbeControlPoint
 （另有 24 个）
 
 **可选配方**（5 种）：有机农业(污垢)、有机农业(基质)、空气种植、耕种(污垢)、耕种(基质)
@@ -3813,15 +3813,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：此模块为您的殖民地带来了更先进的农业技术。
 
 ### 功能
-20m巨型农场，5农业配方同上；CrewCapacity 96、存电96000/机械10000/有机物100/回收物；MKS效率144(ScienceBoost)。
+20m巨型农场，配方同10m版，产能更高，适合超大型殖民地。
 
 ### 使用场景
-后期超大型殖民地农业生产。
+后期超大型殖民地的核心农业生产中心之一。
 
 ### 注意事项
-生物学家/农业专家在场满效率；耗料耗电大；不可展开。
+生物学家或农业专家在场满效率；耗料耗电都很大；不可展开。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModuleProbeControlPoint`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、指令舱、ModuleProbeControlPoint
 （另有 24 个）
 
 **可选配方**（5 种）：有机农业(污垢)、有机农业(基质)、空气种植、耕种(污垢)、耕种(基质)
@@ -3882,15 +3882,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：MKS 坎巴拉太空家园作为乘员支持模块，可以配置为维生循环系统、乘员宿舍，也可以配备娱乐和锻炼功能，让您的坎巴拉人居住环境更加舒适。
 
 ### 功能
-10m巨型太空家园，含再循环/水净化/居住(HabMultiply 1.45、HabMonths 35月)/LivingModule/MedBay/殖民地生育(KolonyGrowth)；CrewCapacity 12、存电12000；MKS效率18(RepBoost)。
+10m巨型太空家园，集居住、再循环、水净化、医疗和殖民地生育于一体，可住12人。
 
 ### 使用场景
-后期巨型殖民地的居住与生命维持核心。
+后期巨型殖民地的居住核心，承担主要生命维持。
 
 ### 注意事项
-依赖 USI Life Support；不可展开、体量巨大需重型发射；持续耗机械/水/殖民地用品。
+不可展开，体量巨大需要重型发射；依赖生命维持扩展，并持续消耗机械、水和殖民地用品。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModuleProbeControlPoint`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、指令舱、ModuleProbeControlPoint
 （另有 11 个）
 
 **右键菜单**（`ModuleColonyRewards`）：
@@ -3942,15 +3942,15 @@ Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件�
 **描述**：MKS 坎巴拉太空家园作为乘员支持模块，可以配置为维生循环系统、乘员宿舍，也可以配备娱乐和锻炼功能，让您的坎巴拉人居住环境更加舒适。
 
 ### 功能
-20m巨型太空家园，HabMultiply 1.7、HabMonths 332.5月，其余同上；CrewCapacity 96、存电96000；MKS效率144(RepBoost)。
+20m巨型太空家园，可住96人，居住加成和可居时间都比10m版更强。
 
 ### 使用场景
-超大型殖民地的核心居住模块。
+超大型殖民地的核心居住模块，承担长期定居。
 
 ### 注意事项
-依赖 USI Life Support；不可展开；持续耗机械/水/殖民地用品。
+不可展开，只能重型发射或轨道建造；依赖生命维持扩展，持续消耗机械、水和殖民地用品。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModuleProbeControlPoint`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、指令舱、ModuleProbeControlPoint
 （另有 11 个）
 
 **右键菜单**（`ModuleColonyRewards`）：

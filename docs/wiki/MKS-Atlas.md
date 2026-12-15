@@ -21,17 +21,17 @@ Atlas 系列是终局巨型模块，必须在现场建造。
 **描述**：自动化行星资源开采的终极解决方案。擎天神(Atlas)采矿机配备旋转铲斗和粉碎机，可以大量开采资源，满足您最宏大的建设项目的材料需求。
 
 ### 功能
-载人大型采矿机，15种资源可切换，带工程师专业加成；质量约131t。
+载人大型采矿机，支持15种资源切换，整体产量比小型版高出不少。
 
 ### 使用场景
-后期大规模资源开采。
+后期大规模资源开采的主力，给巨型基地供料。
 
 ### 注意事项
-需工程师在场享加成；产热大需散热；质量约131t，运输困难。
+需要工程师在场才有加成；产热大，要配强散热；体量太重，运输很困难。
 
-**包含模块**：`ModuleAnimationGroup`、`ModuleOverheatDisplay`、`ModuleCoreHeat`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Harvester`
+**包含模块**：动画组、过热显示、堆芯热量、殖民地模块、配方切换、可换舱段、采掘器
 
-**可选配方**（13 种）：污垢、石膏、矿产(Minerals)、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
+**可选配方**（13 种）：污垢、石膏、矿产、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
 …共 13 种
 
 **右键菜单**（`MKSModule`）：
@@ -60,17 +60,17 @@ Atlas 系列是终局巨型模块，必须在现场建造。
 **描述**：自动化行星资源开采的终极解决方案。擎天神(Atlas)采矿机配备旋转铲斗和粉碎机，可以大量开采资源，满足您最宏大的建设项目的材料需求。
 
 ### 功能
-自动化大型采矿机，15种资源可切换、无人运行、无专业加成；质量约131t。
+自动化大型采矿机，支持15种资源切换，能够长期无人值守运行。
 
 ### 使用场景
-大规模无人采矿。
+大规模无人采矿，适合长期驻守的偏远矿点。
 
 ### 注意事项
-产量低于载人版；产热大需散热；质量约131t。
+没有工程师加成，产量低于载人版；产热大要散热，体量重运输困难。
 
-**包含模块**：`ModuleAnimationGroup`、`ModuleOverheatDisplay`、`ModuleCoreHeat`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Harvester`
+**包含模块**：动画组、过热显示、堆芯热量、殖民地模块、配方切换、可换舱段、采掘器
 
-**可选配方**（13 种）：污垢、石膏、矿产(Minerals)、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
+**可选配方**（13 种）：污垢、石膏、矿产、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
 …共 13 种
 
 **右键菜单**（`MKSModule`）：
@@ -99,17 +99,17 @@ Atlas 系列是终局巨型模块，必须在现场建造。
 **描述**：自动化行星资源开采的终极解决方案。擎天神(Atlas)采矿机配备旋转铲斗和粉碎机，可以大量开采资源，满足您最宏大的建设项目的材料需求。
 
 ### 功能
-载人小型采矿机，含USI_Harvester+15种HarvesterSwapOption(污垢/石膏/矿产/基质/金属矿/水/水合物/沥青铀矿/稀有金属/奇异矿物/硅酸盐/石头/矿物Ore/Karbonite/Karborundum)，带ModuleCoreHeat与动画组；含工程师专业加成(SpecialistEfficiencyFactor 0.2)。
+载人小型采矿机，能在15种行星资源间切换开采，适合就地取材。
 
 ### 使用场景
-就地开采各类行星资源供精炼/农业链。
+中期基地的矿石来源，配合精炼厂和储罐组成生产链。
 
 ### 注意事项
-载人版需工程师在场才享专业加成；开采产热需散热；质量约32.75t，不可展开。
+需要工程师在场才有专业加成；开采时产热，要配散热；体积大，运输不方便。
 
-**包含模块**：`ModuleAnimationGroup`、`ModuleOverheatDisplay`、`ModuleCoreHeat`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Harvester`
+**包含模块**：动画组、过热显示、堆芯热量、殖民地模块、配方切换、可换舱段、采掘器
 
-**可选配方**（13 种）：污垢、石膏、矿产(Minerals)、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
+**可选配方**（13 种）：污垢、石膏、矿产、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
 …共 13 种
 
 **右键菜单**（`MKSModule`）：
@@ -138,17 +138,17 @@ Atlas 系列是终局巨型模块，必须在现场建造。
 **描述**：自动化行星资源开采的终极解决方案。擎天神(Atlas)采矿机配备旋转铲斗和粉碎机，可以大量开采资源，满足您最宏大的建设项目的材料需求。
 
 ### 功能
-自动化小型采矿机，同样15种资源可切换，去除专业加成字段，可无人自动运行。
+自动化小型采矿机，同样支持15种资源切换，可长期无人值守运行。
 
 ### 使用场景
-无人值守的自动化采矿点。
+偏远矿点的无人采矿站，省下不少工程师人手。
 
 ### 注意事项
-无工程师专业加成，产量低于载人版；开采产热需散热；质量约32.75t。
+没有工程师加成，产量低于载人版；开采产热需要散热，运输也不轻松。
 
-**包含模块**：`ModuleAnimationGroup`、`ModuleOverheatDisplay`、`ModuleCoreHeat`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Harvester`
+**包含模块**：动画组、过热显示、堆芯热量、殖民地模块、配方切换、可换舱段、采掘器
 
-**可选配方**（13 种）：污垢、石膏、矿产(Minerals)、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
+**可选配方**（13 种）：污垢、石膏、矿产、基质、金属矿物、水、水合物、沥青铀矿、稀有金属、奇异矿物
 …共 13 种
 
 **右键菜单**（`MKSModule`）：
@@ -179,15 +179,15 @@ Atlas 系列是终局巨型模块，必须在现场建造。
 **描述**：一个外太空制造工厂，能够生产各种成品。
 
 ### 功能
-10m巨型工厂，含19种配方(ColonySupplies/Fertilizer/LFO/LiquidFuel/Machinery/MaterialKits/MonoPropellant/Recycling/SpecializedParts/TransportCredits/Water/Alloys/Electronics/Prototypes/Robotics/Synthetics等)、6个可切换工位；CrewCapacity 12、存电12000/机械8000/回收物/物流点100000；MKS效率18。
+10m巨型工厂，有6个可切换工位，能生产殖民地用品、燃料、电子等19类产品。
 
 ### 使用场景
-后期巨型殖民地的成品制造中心，几乎可产全部高级产品。
+后期巨型殖民地的成品制造中心，几乎能产全部高级货。
 
 ### 注意事项
-体量巨大需重型发射/轨道建造，不可展开；技术员(ConverterSkill)满效率；持续耗机械与电。
+体量巨大，需要重型发射或轨道建造；不可展开；技术员在场满效率，并持续消耗机械和电。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModuleProbeControlPoint`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、指令舱、ModuleProbeControlPoint
 （另有 25 个）
 
 **可选配方**（13 种）：殖民地用品、肥料(石膏)、肥料(矿产Mineral)、液体燃料/氧化剂、液体燃料、机械、材料套装、单组元推进剂、回收、专业零件
@@ -249,15 +249,15 @@ Atlas 系列是终局巨型模块，必须在现场建造。
 **描述**：一个外太空制造工厂，能够生产各种成品。
 
 ### 功能
-20m巨型工厂，配方同10m版；CrewCapacity 96、存电96000/机械60000/回收物/物流点1000000；MKS效率144。
+20m巨型工厂，配方与10m版完全相同，靠更大规模把产能拉满。
 
 ### 使用场景
-后期超大型殖民地的制造枢纽。
+后期超大型殖民地的制造枢纽，负责全基地的高级产品。
 
 ### 注意事项
-体量极大需轨道建造；不可展开；技术员满效率；持续耗机械与电。
+体量极大，只能轨道建造；不可展开；技术员满效率，并持续消耗机械和电。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModuleProbeControlPoint`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、指令舱、ModuleProbeControlPoint
 （另有 25 个）
 
 **可选配方**（13 种）：殖民地用品、肥料(石膏)、肥料(矿产Mineral)、液体燃料/氧化剂、液体燃料、机械、材料套装、单组元推进剂、回收、专业零件
@@ -319,15 +319,15 @@ Atlas 系列是终局巨型模块，必须在现场建造。
 **描述**：此模块为您的殖民地带来了更先进的农业技术。
 
 ### 功能
-10m巨型农场，5农业配方(Agroponics/CultivateByS·D/AgricultureByS·D)；CrewCapacity 12、存电12000/机械2000/有机物100/回收物；MKS效率18(ScienceBoost)。
+10m巨型农场，用五种农业配方大规模生产各类食物补给和有机物。
 
 ### 使用场景
-后期巨型殖民地规模化食物与有机物生产。
+后期巨型殖民地的粮食生产中心，支撑大规模人口。
 
 ### 注意事项
-生物学家/农业专家在场满效率；持续耗肥料、水与机械；不可展开。
+生物学家或农业专家在场满效率；持续消耗肥料、水和机械；不可展开。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModuleProbeControlPoint`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、指令舱、ModuleProbeControlPoint
 （另有 24 个）
 
 **可选配方**（5 种）：有机农业(污垢)、有机农业(基质)、空气种植、耕种(污垢)、耕种(基质)
@@ -388,15 +388,15 @@ Atlas 系列是终局巨型模块，必须在现场建造。
 **描述**：此模块为您的殖民地带来了更先进的农业技术。
 
 ### 功能
-20m巨型农场，5农业配方同上；CrewCapacity 96、存电96000/机械10000/有机物100/回收物；MKS效率144(ScienceBoost)。
+20m巨型农场，配方同10m版，产能更高，适合超大型殖民地。
 
 ### 使用场景
-后期超大型殖民地农业生产。
+后期超大型殖民地的核心农业生产中心之一。
 
 ### 注意事项
-生物学家/农业专家在场满效率；耗料耗电大；不可展开。
+生物学家或农业专家在场满效率；耗料耗电都很大；不可展开。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModuleProbeControlPoint`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、指令舱、ModuleProbeControlPoint
 （另有 24 个）
 
 **可选配方**（5 种）：有机农业(污垢)、有机农业(基质)、空气种植、耕种(污垢)、耕种(基质)
@@ -457,15 +457,15 @@ Atlas 系列是终局巨型模块，必须在现场建造。
 **描述**：MKS 坎巴拉太空家园作为乘员支持模块，可以配置为维生循环系统、乘员宿舍，也可以配备娱乐和锻炼功能，让您的坎巴拉人居住环境更加舒适。
 
 ### 功能
-10m巨型太空家园，含再循环/水净化/居住(HabMultiply 1.45、HabMonths 35月)/LivingModule/MedBay/殖民地生育(KolonyGrowth)；CrewCapacity 12、存电12000；MKS效率18(RepBoost)。
+10m巨型太空家园，集居住、再循环、水净化、医疗和殖民地生育于一体，可住12人。
 
 ### 使用场景
-后期巨型殖民地的居住与生命维持核心。
+后期巨型殖民地的居住核心，承担主要生命维持。
 
 ### 注意事项
-依赖 USI Life Support；不可展开、体量巨大需重型发射；持续耗机械/水/殖民地用品。
+不可展开，体量巨大需要重型发射；依赖生命维持扩展，并持续消耗机械、水和殖民地用品。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModuleProbeControlPoint`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、指令舱、ModuleProbeControlPoint
 （另有 11 个）
 
 **右键菜单**（`ModuleColonyRewards`）：
@@ -517,15 +517,15 @@ Atlas 系列是终局巨型模块，必须在现场建造。
 **描述**：MKS 坎巴拉太空家园作为乘员支持模块，可以配置为维生循环系统、乘员宿舍，也可以配备娱乐和锻炼功能，让您的坎巴拉人居住环境更加舒适。
 
 ### 功能
-20m巨型太空家园，HabMultiply 1.7、HabMonths 332.5月，其余同上；CrewCapacity 96、存电96000；MKS效率144(RepBoost)。
+20m巨型太空家园，可住96人，居住加成和可居时间都比10m版更强。
 
 ### 使用场景
-超大型殖民地的核心居住模块。
+超大型殖民地的核心居住模块，承担长期定居。
 
 ### 注意事项
-依赖 USI Life Support；不可展开；持续耗机械/水/殖民地用品。
+不可展开，只能重型发射或轨道建造；依赖生命维持扩展，持续消耗机械、水和殖民地用品。
 
-**包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleCommand`、`ModuleProbeControlPoint`
+**包含模块**：结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、结构节点、指令舱、ModuleProbeControlPoint
 （另有 11 个）
 
 **右键菜单**（`ModuleColonyRewards`）：

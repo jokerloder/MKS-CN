@@ -23,15 +23,15 @@ Ranger 系列是轻型膨胀式模块，适合早期基地。
 **描述**：一种可展开和收回的温室，可以配置为基于藻类的农场和生物过滤器，利用回收废料（呕！）或本地资源（如基质或土壤，加上水）维持运行。需要消耗化肥，并可用来辅助更大型的温室模块。为了达到最佳效率，请确保有经验丰富的科学家参与。
 
 ### 功能
-可展开温室，含Agroponics、CultivateByS/D三种配方（造物资Supplies），并带温室效率增幅件(EfficiencyMultiplier 3.47)；存物资/肥料/覆盖物/机械/回收物/建材；可展开。
+可展开温室，用废料或基质加水生产食物补给，自带温室效率增幅。
 
 ### 使用场景
-Ranger小基地的食物生产单元，靠废料或基质+水维持，配合大型温室增效。
+Ranger小基地的食物生产单元，配合储罐和回收模块维持补给。
 
 ### 注意事项
-持续消耗肥料(Fertilizer)，生物学家在场效率更佳；可展开，Ranger系列通常需EVA由工程师部署。
+持续消耗肥料，有生物学家在场效率更高；可展开，Ranger系列通常要工程师出舱部署。
 
-**包含模块**：`ModuleColorChanger`、`USIAnimation`、`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Converter`、`ModuleCargoPart`
+**包含模块**：颜色调整、展开动画、可分配重量货物、地面系绳、殖民地模块、配方切换、可换舱段、转换器、货物部件
 
 **可选配方**（4 种）：空气种植、耕种(基质)、耕种(污垢)、[温室]
 
@@ -76,15 +76,15 @@ Ranger小基地的食物生产单元，靠废料或基质+水维持，配合大�
 **描述**：一个小型气闸，适用于 MKS 游侠(Ranger)或'Duna'系列模块
 
 ### 功能
-小型气闸通道，无转换器、无控制核心、无资源存储，仅作连接与出入。
+小型气闸通道，用来连接基地模块并提供出舱口，本身没有其他功能。
 
 ### 使用场景
-连接Ranger/Duna模块、提供EVA出入口的过渡件。
+连接Ranger与Duna模块、给基地加一个EVA出入口的过渡件。
 
 ### 注意事项
-本身不提供指挥控制或电力，需与带ModuleCommand的模块相连。
+不提供指挥控制和电力，必须接到带控制核心的模块上才能用。
 
-**包含模块**：`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`ModuleCargoPart`
+**包含模块**：可分配重量货物、地面系绳、货物部件
 
 **右键菜单**（`USI_InertialDampener`）：
 
@@ -109,15 +109,15 @@ Ranger小基地的食物生产单元，靠废料或基质+水维持，配合大�
 **描述**：一个小型的充气式枢纽，用于连接管道——此版本配备了着陆支架，并内置一个小型探测器核心，非常适合作为基地的起始点。
 
 ### 功能
-充气式锚定枢纽，内置ModuleCommand（小型探测核心）并配着陆支架，用于连接管道。
+充气式锚定枢纽，自带小型探测核心和着陆支架，是基地扎根地面的起点。
 
 ### 使用场景
-基地起始锚点，先落地再向外扩展管道与模块。
+基地起始锚点，先落稳再向外扩展管道与模块。
 
 ### 注意事项
-自带探测核心但需电力与天线；作为起点后仍需补电源与生产模块。
+自带控制核心但需要电力和天线；落地后还得补电源和生产模块。
 
-**包含模块**：`ModuleCommand`、`ModuleColorChanger`、`ModuleWeightDistributor`、`USI_InertialDampener`、`ModuleCargoPart`
+**包含模块**：指令舱、颜色调整、ModuleWeightDistributor、地面系绳、货物部件
 
 **右键菜单**（`ModuleWeightDistributor`）：
 
@@ -147,15 +147,15 @@ Ranger小基地的食物生产单元，靠废料或基质+水维持，配合大�
 **描述**：当你没有空间容纳完整的指挥舱时，这个辅助控制模块提供了单人使用的基础飞行控制和仪表功能。
 
 ### 功能
-辅助控制模块，提供单人基础飞行控制(ModuleCommand、CrewCapacity 1)与电力分配/耦合；存电500。
+小型辅助控制舱，提供基础飞行控制与电力分配，可容纳1名乘员。
 
 ### 使用场景
-没有完整指挥舱时的低成本控制点，给小型Ranger基地提供指令与配电。
+没有完整指挥舱时的低成本控制点，给小基地提供指令与配电。
 
 ### 注意事项
-仅基础控制、功能有限；需外部供电。
+只提供基础控制，功能有限，而且自身不发电，需要外部供电。
 
-**包含模块**：`ModuleScienceContainer`、`ModuleCommand`、`ModulePowerDistributor`、`ModulePowerCoupler`、`MKSModule`、`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`ModuleCargoPart`
+**包含模块**：ModuleScienceContainer、指令舱、ModulePowerDistributor、电力耦合器、殖民地模块、可分配重量货物、地面系绳、货物部件
 
 **右键菜单**（`ModulePowerDistributor`）：
 
@@ -190,15 +190,15 @@ Ranger小基地的食物生产单元，靠废料或基质+水维持，配合大�
 **描述**：一个小型充气式枢纽，用于连接管道。
 
 ### 功能
-充气式球形枢纽，用于汇接多条管道，无转换器/无控制/无存储。
+充气式球形枢纽，用来汇接多条管道，本身没有任何控制和存储功能。
 
 ### 使用场景
-多方向扩展基地时的连接节点。
+多方向扩展基地时的连接节点，适合做管道分叉。
 
 ### 注意事项
-纯结构件，不供电不控制，需连到有电源/控制的模块。
+纯结构件，不供电也不控制，必须连到有电源和控制模块的一侧。
 
-**包含模块**：`USI_InertialDampener`、`ModuleColorChanger`、`ModuleCargoPart`
+**包含模块**：地面系绳、颜色调整、货物部件
 
 **右键菜单**（`USI_InertialDampener`）：
 
@@ -222,15 +222,15 @@ Ranger小基地的食物生产单元，靠废料或基质+水维持，配合大�
 **描述**：为您耗电量巨大的殖民地运营准备的外置电池组！
 
 ### 功能
-外置电池组，储电6000，无转换器。
+外置电池组，可储电6000，专门给耗电较大的Ranger小基地做缓冲。
 
 ### 使用场景
-给耗电较大的Ranger小基地做缓冲储能。
+Ranger小基地的储能单元，用来削峰填谷。
 
 ### 注意事项
-只储电不发电，需配合PowerPack/PDU等电源充电。
+只储电不发电，必须接在发电或供电模块上持续充电才行。
 
-**包含模块**：`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`ModuleCargoPart`
+**包含模块**：可分配重量货物、地面系绳、货物部件
 
 **右键菜单**（`USI_InertialDampener`）：
 
@@ -255,15 +255,15 @@ Ranger小基地的食物生产单元，靠废料或基质+水维持，配合大�
 **描述**：一个小型实验室，集成了通信功能，适合用于行星早期探索和持续研究。尽管其性能不如 MPL ，但鉴于其设计紧凑、质量较低，仍然不失为一个有吸引力的选择。
 
 ### 功能
-通信实验室，含ModuleScienceLab+ScienceConverter（研究转换）+DataTransmitter；CrewCapacity 1、存电500；带展开动画。
+小型通信实验室，可容纳1名科研人员做实验，并把研究成果持续回传。
 
 ### 使用场景
-Ranger早期科研点，做实验与持续研究并回传数据，适合行星初期探索。
+Ranger早期科研点，适合行星初期边探索边攒科技。
 
 ### 注意事项
-性能不如大型MPL实验室，需科学家驻留提高研究速率；需电力与通信链路。
+性能不如大型实验室，需要科学家驻留提升研究速度，还要电力和通信链路。
 
-**包含模块**：`ModuleScienceContainer`、`ModuleAnimateGeneric`、`ModuleScienceLab`、`ModuleScienceConverter`、`ModuleDataTransmitter`、`MKSModule`、`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`ModuleCargoPart`
+**包含模块**：ModuleScienceContainer、通用动画、科学实验室、科学研究、数据发射器、殖民地模块、可分配重量货物、地面系绳、货物部件
 
 **可选配方**（1 种）：科研
 
@@ -293,15 +293,15 @@ Ranger早期科研点，做实验与持续研究并回传数据，适合行星�
 **描述**：一种轻便的多资源提取器，适用于农业用途。可设置为将石膏或原矿转化为化肥。为保证最佳效率，请安排经验丰富的工程师在场操作。
 
 ### 功能
-便携粉碎机，含FertilizerByG/M两种配方（石膏Gypsum或矿产Minerals→肥料Fertilizer）；存机械30、回收物30；带粉碎效率增幅(0.83)。
+便携式粉碎机，能把石膏或矿产就地磨成肥料，直接供给温室使用。
 
 ### 使用场景
-早期把石膏/矿产就地转成肥料，喂给温室。
+早期肥料来源，配合温室解决偏远基地的肥料补给。
 
 ### 注意事项
-效率增幅系数仅0.83，工程师在场更佳；持续耗机械与电；只产肥料。
+效率偏低，有工程师在场更好；持续消耗机械和电，只能产肥料。
 
-**包含模块**：`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Converter`、`ModuleCargoPart`
+**包含模块**：可分配重量货物、地面系绳、殖民地模块、配方切换、可换舱段、转换器、货物部件
 
 **可选配方**（3 种）：肥料(石膏)、肥料(矿产Mineral)、[破碎机]
 
@@ -339,15 +339,15 @@ Ranger早期科研点，做实验与持续研究并回传数据，适合行星�
 **描述**：灵活便捷，扩展性强，带给你家一般的舒适。可配置为私人生活空间，或改装为共享生活空间。
 
 ### 功能
-可展开居住模块，含HabCommon(BaseHabMultiplier 5.2、CrewCapacity 4)与HabQuarters(BaseKerbalMonths 83.6)两种居住选项；展开后CrewCapacity 4；存物资/覆盖物/机械/回收物/建材；可展开。
+可展开的居住舱，提供群居加成和私人舱位两种模式，展开后可住4人。
 
 ### 使用场景
-Ranger基地主力住人单元，兼顾群居加成与私人舱位。
+Ranger基地的主力住人单元，兼顾居住加成和长期驻留。
 
 ### 注意事项
-居住选项依赖 USI Life Support；可展开需EVA；持续消耗机械与电。
+居住功能依赖生命维持扩展；可展开，需要出舱部署，并持续消耗机械和电。
 
-**包含模块**：`USIAnimation`、`ModuleColorChanger`、`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`MKSModule`、`ModuleCargoPart`
+**包含模块**：展开动画、颜色调整、可分配重量货物、地面系绳、殖民地模块、货物部件
 
 **右键菜单**（`USIAnimation`）：
 
@@ -383,15 +383,15 @@ Ranger基地主力住人单元，兼顾群居加成与私人舱位。
 **描述**：该模块利用地热井来转移热量，将多余的热量储存在行星表面。在寒冷的环境或夜间，该模块可发挥出更佳的效果。
 
 ### 功能
-热控系统，ModuleHeatPump利用地热井把余热存入地表，无转换器。
+地热热泵，用来把模块产生的多余热量持续排到地表，本身不发电。
 
 ### 使用场景
-给产热模块（反应堆/钻机）散热，寒冷环境或夜间效果更佳。
+给反应堆、钻机等产热模块散热，寒冷环境或夜间效果更好。
 
 ### 注意事项
-需电力驱动，仅转移热量不产电；着陆接触地表时效果更好。
+需要电力驱动，只转移热量不产电；着陆器贴地时散热效果更好。
 
-**包含模块**：`ModuleHeatPump`、`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`ModuleCargoPart`
+**包含模块**：热泵、可分配重量货物、地面系绳、货物部件
 
 **右键菜单**（`USI_InertialDampener`）：
 
@@ -414,15 +414,15 @@ Ranger基地主力住人单元，兼顾群居加成与私人舱位。
 **描述**：MKS ILM 的小型版本，适合存储少量材料。
 
 ### 功能
-充气式储存模块，含资源仓库(USI_ModuleResourceWarehouse)+FSfuelSwitch（可选存储多种资源）与回收桶；可展开，无固定资源。
+小型充气式储存模块，展开后可按需存放多种资源，还带一个回收桶。
 
 ### 使用场景
-Ranger基地弹性仓储，按需存放不同物资。
+Ranger基地的弹性仓储，随任务需要切换存储内容。
 
 ### 注意事项
-需先展开；存储资源类型需在切换中选定；本身不生产。
+要先展开，存储的资源类型也要提前设定；本身不生产任何东西。
 
-**包含模块**：`USIAnimation`、`FStextureSwitch2`、`FSfuelSwitch`、`USI_ModuleResourceWarehouse`、`USI_ModuleRecycleBin`、`ModuleColorChanger`、`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`ModuleCargoPart`
+**包含模块**：展开动画、贴图切换、燃料切换、资源仓库、回收桶、颜色调整、可分配重量货物、地面系绳、货物部件
 
 **右键菜单**（`USIAnimation`）：
 
@@ -459,15 +459,15 @@ Ranger基地弹性仓储，按需存放不同物资。
 **描述**：游侠(Ranger)系列居住模块的小型版本，适合短期居住或紧急使用。在满员情况下可提供10个月的可居时间。
 
 ### 功能
-小型居住模块，含Habitat选项(BaseKerbalMonths 10)；展开后CrewCapacity 2；可展开。
+小型居住舱，展开后内部可容纳2人，提供约10个月的可居时间。
 
 ### 使用场景
-短期居住或紧急住宿，满员约10个月可居时间。
+短期居住或紧急住宿，适合过渡期的小队使用。
 
 ### 注意事项
-可居月数仅10，长期驻留需更大居住模块；依赖 USI Life Support；可展开需EVA。
+可居时间只有10个月，长期驻留要换更大的居住模块；依赖生命维持扩展，展开需出舱。
 
-**包含模块**：`USIAnimation`、`ModuleColorChanger`、`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`MKSModule`、`ModuleCargoPart`
+**包含模块**：展开动画、颜色调整、可分配重量货物、地面系绳、殖民地模块、货物部件
 
 **右键菜单**（`USIAnimation`）：
 
@@ -503,15 +503,15 @@ Ranger基地弹性仓储，按需存放不同物资。
 **描述**：一个方便的连接口，适用于 MKS 游侠(Ranger)系列部件。可轻松定位舱外安装的小型模块（如科学设备等）。还附带额外的电池电量补给。
 
 ### 功能
-舱外安装连接口，附带1000电储，用于外挂小型模块（科学设备等）。
+舱外安装接口，自带1000电量储备，用来外挂科学仪器等小型设备。
 
 ### 使用场景
-在Ranger环上挂载小型仪器或设备的安装点。
+在Ranger环上挂载仪器或小型模块的安装点。
 
 ### 注意事项
-只提供电储与安装位，不提供控制/生产。
+只提供安装位置和电量储备，不提供任何控制或生产功能。
 
-**包含模块**：`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`ModuleCargoPart`
+**包含模块**：可分配重量货物、地面系绳、货物部件
 
 **右键菜单**（`USI_InertialDampener`）：
 
@@ -535,15 +535,15 @@ Ranger基地弹性仓储，按需存放不同物资。
 **描述**：这个独立的电力模块采用实验性技术，可以为你的殖民地提供数年的稳定电力供应，但其电力输出会随时间逐渐减少。不可添加燃料。如果有工程师在场，还可搭配延长线以为附近的其他模块供电。
 
 ### 功能
-独立核电模块，USI_Converter以钚-238(Plutonium-238)→电，储电1000；带电力分配/耦合器。
+独立核电池模块，用钚-238发电，适合给偏远基地提供长期电力。
 
 ### 使用场景
-给偏远Ranger小基地提供数年稳定电力。
+偏远Ranger小基地的电源，一装能用好几年。
 
 ### 注意事项
-输出随时间衰减且不可加燃料；有工程师在场可拉延长线给邻近模块供电；钚-238仅20单位。
+输出会随时间衰减且无法补充燃料；有工程师在场可拉延长线给邻近模块供电。
 
-**包含模块**：`ModulePowerDistributor`、`ModulePowerCoupler`、`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`MKSModule`、`USI_Converter`、`ModuleCargoPart`
+**包含模块**：ModulePowerDistributor、电力耦合器、可分配重量货物、地面系绳、殖民地模块、转换器、货物部件
 
 **可选配方**（1 种）：发电机
 
@@ -581,15 +581,15 @@ Ranger基地弹性仓储，按需存放不同物资。
 **描述**：铲一把土，晃动把手，筛出有用的东西。由于重量较轻，在初步探索时非常有用。但仅限于筛选含量超过1%的星球资源。
 
 ### 功能
-表层筛分器，含Sifter(污垢Dirt→石头Rock+回收物)与LodeHarvester(ResourceLode→…)两种批量配方；存机械50、回收物50；带动画组。
+表层筛分器，能就地把污垢筛成石头和回收物，也能处理资源矿脉。
 
 ### 使用场景
-早期轻量勘探时就地筛土取有用成分。
+早期轻量勘探时就地筛土，顺手攒点石头和回收物。
 
 ### 注意事项
-只能筛选含量>1%的星球资源；批量转换耗电与机械；地质学家(GeologySkill)在场更佳。
+只能筛含量高于1%的星球资源；批量转换耗电和机械，有地质学家在场更好。
 
-**包含模块**：`ModuleAnimationGroup`、`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Converter`、`ModuleCargoPart`
+**包含模块**：动画组、可分配重量货物、地面系绳、殖民地模块、配方切换、可换舱段、转换器、货物部件
 
 **可选配方**（2 种）：筛分器、矿石采集器
 
@@ -626,15 +626,15 @@ Ranger基地弹性仓储，按需存放不同物资。
 **描述**：一款为工业用途设计的轻便型多功能冶炼炉。能够将矿产、金属矿石和基质转化为有用的产品。为保证最佳效率，请安排经验丰富的工程师在场操作。
 
 ### 功能
-便携冶炼炉，含Chemicals(矿产Minerals)、Metals(金属矿MetallicOre)、Polymers(基质Substrate)三种配方；存机械30、回收物30；带冶炼效率增幅(0.83)。
+便携冶炼炉，把矿产、金属矿或基质就地炼成化学品、金属和聚合物。
 
 ### 使用场景
-早期把矿产/金属矿/基质就地炼成化学品/金属/聚合物。
+早期就地精炼，给建造和制造模块提供基础材料。
 
 ### 注意事项
-效率增幅仅0.83，工程师在场更佳；持续耗机械与电；只做初级精炼。
+效率偏低，有工程师在场更好；持续消耗机械和电，只能做初级精炼。
 
-**包含模块**：`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`、`USI_Converter`、`ModuleCargoPart`
+**包含模块**：可分配重量货物、地面系绳、殖民地模块、配方切换、可换舱段、转换器、货物部件
 
 **可选配方**（4 种）：化学制品、金属、聚合物、[熔炼炉]
 
@@ -670,15 +670,15 @@ Ranger基地弹性仓储，按需存放不同物资。
 **描述**：将较小的环连接到MKS游侠(Ranger)球形枢纽或锚定枢纽的顶部。这样，您就可以在苔原(Tundra)大型桁架上构建一个与之垂直的 MKS 基地，同时仍然能够与2.5m部件连接，并且不会浪费锚定/球形枢纽上的后部连接节点。
 
 ### 功能
-垂直转接器，含分离器(ModuleDecouple)与交叉供油开关，无转换/无存储。
+垂直转接器，带分离器和交叉供油开关，用来把基地模块竖向叠起来。
 
 ### 使用场景
-把较小环接到球形/锚定枢纽顶部，构建垂直方向基地并连2.5m件。
+把小环接到球形或锚定枢纽顶部，搭建垂直基地。
 
 ### 注意事项
-结构+分离件，分离后不可逆；不供电不控制。
+属于结构件，分离后无法恢复原状；不供电也不提供控制。
 
-**包含模块**：`ModuleDecouple`、`ModuleToggleCrossfeed`、`ModuleCargoPart`
+**包含模块**：分离器、ModuleToggleCrossfeed、货物部件
 
 ---
 
@@ -697,15 +697,15 @@ Ranger基地弹性仓储，按需存放不同物资。
 **描述**：一个充气式车间，适用于小规模加工生产。当与更大的 MKS 加工模块组合使用时，可进一步提高效率。
 
 ### 功能
-充气式车间，含MaterialKits(金属等→材料套装)与Machinery(材料套装→机械)两配方，带车间效率增幅(15)、自动维修、Konstruction工头/助手、回收桶；存材料套装/专业零件/机械/回收物/建材；可展开。
+充气式车间，可以生产材料套装和机械，还能自动修理损坏的部件。
 
 ### 使用场景
-Ranger小规模制造与维修点，造材料套装/机械并修理损坏部件。
+Ranger小基地的制造与维修点，支撑基地自我维持。
 
 ### 注意事项
-与更大MKS加工模块组合可提高效率；持续耗机械与电；可展开需EVA。
+和更大的制造模块组合能提高效率；持续消耗机械和电，展开需要出舱。
 
-**包含模块**：`USIAnimation`、`USI_ModuleRecycleBin`、`ModuleColorChanger`、`ModuleAutoRepairer`、`ModuleCargoPart`、`ModuleKonstructionForeman`、`ModuleKonstructionHelper`、`ModuleWeightDistributableCargo`、`USI_InertialDampener`、`MKSModule`、`USI_SwapController`、`USI_SwappableBay`
+**包含模块**：展开动画、回收桶、颜色调整、ModuleAutoRepairer、货物部件、建造工头、建造辅助、可分配重量货物、地面系绳、殖民地模块、配方切换、可换舱段
 （另有 1 个）
 
 **可选配方**（3 种）：材料套装、机械、[车间]
