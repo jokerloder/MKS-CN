@@ -8,33 +8,31 @@ WOLF 独立物流系统的部件。
 
 ---
 
-## 01. #autoLOC_USI_WOLF_AGRICULTURE_PART_TITLE
+## 01. WOLF_AgricultureModule375
+
+![WOLF_AgricultureModule375](thumbs/Agriculture.png)
 
 | 项 | 值 |
 |---|---|
 | 成本 | 56410 |
 | 质量 | 5t |
 | 乘员容量 | 0 |
-| 制造商 | #autoLOC_USI_WOLF_KOLONIZATION_DIVISION |
 | 可存储 | 电量(1000) |
-
-**描述**：#autoLOC_USI_WOLF_AGRICULTURE_PART_DESCRIPTION
 
 **包含模块**：`WOLF_ConverterModule`、`WOLF_RecipeOptionController`、`WOLF_RecipeOption`、`WOLF_RecipeOption`
 
 ---
 
-## 02. #autoLOC_USI_WOLF_BIOREACTOR_PART_TITLE
+## 02. WOLF_BioreactorModule375
+
+![WOLF_BioreactorModule375](thumbs/Bioreactor.png)
 
 | 项 | 值 |
 |---|---|
 | 成本 | 56410 |
 | 质量 | 5t |
 | 乘员容量 | 0 |
-| 制造商 | #autoLOC_USI_WOLF_MANUFACTURING_DIVISION |
 | 可存储 | 电量(1000) |
-
-**描述**：#autoLOC_USI_WOLF_BIOREACTOR_PART_DESCRIPTION
 
 **包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`USI_InertialDampener`、`WOLF_ConverterModule`、`WOLF_RecipeOptionController`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`
 
@@ -47,6 +45,8 @@ WOLF 独立物流系统的部件。
 ---
 
 ## 03. WOLF 货运集装箱（1.25m）
+
+![WOLF 货运集装箱（1.25m）](thumbs/CargoKontainer_125.png)
 
 | 项 | 值 |
 |---|---|
@@ -62,6 +62,8 @@ WOLF 独立物流系统的部件。
 
 ## 04. WOLF 货运集装箱（2.5m）
 
+![WOLF 货运集装箱（2.5m）](thumbs/CargoKontainer_250.png)
+
 | 项 | 值 |
 |---|---|
 | 成本 | 8000 |
@@ -75,6 +77,8 @@ WOLF 独立物流系统的部件。
 ---
 
 ## 05. WOLF 货运集装箱（3.75m）
+
+![WOLF 货运集装箱（3.75m）](thumbs/CargoKontainer_375.png)
 
 | 项 | 值 |
 |---|---|
@@ -90,6 +94,8 @@ WOLF 独立物流系统的部件。
 
 ## 06. WOLF 货运集装箱（5m）
 
+![WOLF 货运集装箱（5m）](thumbs/CargoKontainer_500.png)
+
 | 项 | 值 |
 |---|---|
 | 成本 | 63360 |
@@ -102,21 +108,22 @@ WOLF 独立物流系统的部件。
 
 ---
 
-## 07. #autoLOC_USI_WOLF_CONNECTOR_PART_TITLE
+## 07. WOLF_Connector
+
+![WOLF_Connector](thumbs/ConnectorModule.png)
 
 | 项 | 值 |
 |---|---|
 | 成本 | 800 |
 | 质量 | 0.005t |
-| 制造商 | #autoLOC_USI_WOLF_KOLONIZATION_DIVISION |
-
-**描述**：#autoLOC_USI_WOLF_CONNECTOR_PART_DESCRIPTION
 
 **包含模块**：`WOLF_ConnectorModule`
 
 ---
 
 ## 08. WOLF 乘员货柜（1.25m）
+
+![WOLF 乘员货柜（1.25m）](thumbs/CrewCargoKontainer_125.png)
 
 | 项 | 值 |
 |---|---|
@@ -132,6 +139,8 @@ WOLF 独立物流系统的部件。
 
 ## 09. WOLF 乘员货柜（2.5m）
 
+![WOLF 乘员货柜（2.5m）](thumbs/CrewCargoKontainer_250.png)
+
 | 项 | 值 |
 |---|---|
 | 成本 | 8000 |
@@ -145,6 +154,8 @@ WOLF 独立物流系统的部件。
 ---
 
 ## 10. WOLF 乘员货柜（3.75m）
+
+![WOLF 乘员货柜（3.75m）](thumbs/CrewCargoKontainer_375.png)
 
 | 项 | 值 |
 |---|---|
@@ -160,6 +171,8 @@ WOLF 独立物流系统的部件。
 
 ## 11. WOLF 乘员货柜（5m）
 
+![WOLF 乘员货柜（5m）](thumbs/CrewCargoKontainer_500.png)
+
 | 项 | 值 |
 |---|---|
 | 成本 | 63360 |
@@ -172,112 +185,105 @@ WOLF 独立物流系统的部件。
 
 ---
 
-## 12. #autoLOC_USI_WOLF_DEPOT_PART_TITLE
+## 12. WOLF_Depot
+
+![WOLF_Depot](thumbs/Depot.png)
 
 | 项 | 值 |
 |---|---|
 | 成本 | 56410 |
 | 质量 | 5t |
 | 乘员容量 | 0 |
-| 制造商 | #autoLOC_USI_WOLF_KOLONIZATION_DIVISION |
 | 可存储 | 电量(1000) |
-
-**描述**：#autoLOC_USI_WOLF_DEPOT_PART_DESCRIPTION
 
 **包含模块**：`WOLF_DepotModule`
 
 ---
 
-## 13. #autoLOC_USI_WOLF_EXTRACTOR_PART_TITLE
+## 13. WOLF_ExtractorModule375
+
+![WOLF_ExtractorModule375](thumbs/Extractor.png)
 
 | 项 | 值 |
 |---|---|
 | 成本 | 56410 |
 | 质量 | 5t |
 | 乘员容量 | 0 |
-| 制造商 | #autoLOC_USI_WOLF_MANUFACTURING_DIVISION |
 | 可存储 | 电量(1000) |
-
-**描述**：#autoLOC_USI_WOLF_EXTRACTOR_PART_DESCRIPTION
 
 **包含模块**：`WOLF_ConverterModule`、`WOLF_RecipeOptionController`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`
 
 ---
 
-## 14. #autoLOC_USI_WOLF_FABRICATOR_PART_TITLE
+## 14. WOLF_FabricatorModule375
+
+![WOLF_FabricatorModule375](thumbs/Fabricator.png)
 
 | 项 | 值 |
 |---|---|
 | 成本 | 56410 |
 | 质量 | 5t |
 | 乘员容量 | 0 |
-| 制造商 | #autoLOC_USI_WOLF_MANUFACTURING_DIVISION |
 | 可存储 | 电量(1000) |
-
-**描述**：#autoLOC_USI_WOLF_FABRICATOR_PART_DESCRIPTION
 
 **包含模块**：`WOLF_ConverterModule`、`WOLF_RecipeOptionController`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`
 
 ---
 
-## 15. #autoLOC_USI_WOLF_HABITATION_PART_TITLE
+## 15. WOLF_Habitation375
+
+![WOLF_Habitation375](thumbs/Habitation.png)
 
 | 项 | 值 |
 |---|---|
 | 成本 | 21000 |
 | 质量 | 5t |
 | 乘员容量 | 0 |
-| 制造商 | #autoLOC_USI_WOLF_KOLONIZATION_DIVISION |
 | 可存储 | 电量(1000) |
-
-**描述**：#autoLOC_USI_WOLF_HABITATION_PART_DESCRIPTION
 
 **包含模块**：`WOLF_ConverterModule`
 
 ---
 
-## 16. #autoLOC_USI_WOLF_DRILL_01_PART_TITLE
+## 16. WOLF_Harvester_125
+
+![WOLF_Harvester_125](thumbs/Harvester_125.png)
 
 | 项 | 值 |
 |---|---|
 | 成本 | 12230 |
 | 质量 | 5t |
 | 乘员容量 | 0 |
-| 制造商 | #autoLOC_USI_WOLF_MANUFACTURING_DIVISION |
-
-**描述**：#autoLOC_USI_WOLF_DRILL_PART_DESCRIPTION
 
 **包含模块**：`WOLF_HarvesterModule`、`WOLF_RecipeOptionController`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`
 （另有 3 个）
 
 ---
 
-## 17. #autoLOC_USI_WOLF_DRILL_02_PART_TITLE
+## 17. WOLF_Harvester_375
+
+![WOLF_Harvester_375](thumbs/Harvester_375.png)
 
 | 项 | 值 |
 |---|---|
 | 成本 | 56410 |
 | 质量 | 5t |
 | 乘员容量 | 0 |
-| 制造商 | #autoLOC_USI_WOLF_MANUFACTURING_DIVISION |
-
-**描述**：#autoLOC_USI_WOLF_DRILL_PART_DESCRIPTION
 
 **包含模块**：`WOLF_HarvesterModule`、`WOLF_RecipeOptionController`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`
 （另有 3 个）
 
 ---
 
-## 18. #autoLOC_USI_WOLF_HOPPER_FUEL_250_PART_TITLE
+## 18. WOLF_FuelHopper250
+
+![WOLF_FuelHopper250](thumbs/HopperFuel250.png)
 
 | 项 | 值 |
 |---|---|
 | 成本 | 56410 |
 | 质量 | 3.457t |
 | 乘员容量 | 0 |
-| 制造商 | #autoLOC_USI_WOLF_MANUFACTURING_DIVISION |
-
-**描述**：#autoLOC_USI_WOLF_HOPPER_FUEL_PART_DESCRIPTION
 
 **包含模块**：`USI_InertialDampener`、`USI_SwapController`、`WOLF_HopperBay`、`WOLF_HopperModule`、`ModuleStructuralNode`、`ModuleStructuralNode`
 
@@ -291,16 +297,15 @@ WOLF 独立物流系统的部件。
 
 ---
 
-## 19. #autoLOC_USI_WOLF_HOPPER_FUEL_375_PART_TITLE
+## 19. WOLF_FuelHopper375
+
+![WOLF_FuelHopper375](thumbs/HopperFuel375.png)
 
 | 项 | 值 |
 |---|---|
 | 成本 | 56410 |
 | 质量 | 3.457t |
 | 乘员容量 | 0 |
-| 制造商 | #autoLOC_USI_WOLF_MANUFACTURING_DIVISION |
-
-**描述**：#autoLOC_USI_WOLF_HOPPER_FUEL_PART_DESCRIPTION
 
 **包含模块**：`USI_InertialDampener`、`USI_SwapController`、`WOLF_HopperBay`、`WOLF_HopperModule`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`
 
@@ -314,16 +319,15 @@ WOLF 独立物流系统的部件。
 
 ---
 
-## 20. #autoLOC_USI_WOLF_HOPPER_HARVESTING_250_PART_TITLE
+## 20. WOLF_HarvestingHopper250
+
+![WOLF_HarvestingHopper250](thumbs/HopperHarvesting250.png)
 
 | 项 | 值 |
 |---|---|
 | 成本 | 56410 |
 | 质量 | 3.457t |
 | 乘员容量 | 0 |
-| 制造商 | #autoLOC_USI_WOLF_MANUFACTURING_DIVISION |
-
-**描述**：#autoLOC_USI_WOLF_HOPPER_HARVESTING_PART_DESCRIPTION
 
 **包含模块**：`USI_InertialDampener`、`USI_SwapController`、`WOLF_HopperBay`、`WOLF_HopperModule`、`ModuleStructuralNode`、`ModuleStructuralNode`
 
@@ -338,16 +342,15 @@ WOLF 独立物流系统的部件。
 
 ---
 
-## 21. #autoLOC_USI_WOLF_HOPPER_HARVESTING_375_PART_TITLE
+## 21. WOLF_HarvestingHopper375
+
+![WOLF_HarvestingHopper375](thumbs/HopperHarvesting375.png)
 
 | 项 | 值 |
 |---|---|
 | 成本 | 56410 |
 | 质量 | 3.457t |
 | 乘员容量 | 0 |
-| 制造商 | #autoLOC_USI_WOLF_MANUFACTURING_DIVISION |
-
-**描述**：#autoLOC_USI_WOLF_HOPPER_HARVESTING_PART_DESCRIPTION
 
 **包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`USI_InertialDampener`、`USI_SwapController`、`WOLF_HopperBay`、`WOLF_HopperModule`
 
@@ -362,16 +365,15 @@ WOLF 独立物流系统的部件。
 
 ---
 
-## 22. #autoLOC_USI_WOLF_HOPPER_MANUFACTURING_250_PART_TITLE
+## 22. WOLF_ManufacturingHopper250
+
+![WOLF_ManufacturingHopper250](thumbs/HopperManufacturing250.png)
 
 | 项 | 值 |
 |---|---|
 | 成本 | 56410 |
 | 质量 | 3.457t |
 | 乘员容量 | 0 |
-| 制造商 | #autoLOC_USI_WOLF_MANUFACTURING_DIVISION |
-
-**描述**：#autoLOC_USI_WOLF_HOPPER_MANUFACTURING_PART_DESCRIPTION
 
 **包含模块**：`USI_InertialDampener`、`USI_SwapController`、`WOLF_HopperBay`、`WOLF_HopperModule`、`ModuleStructuralNode`、`ModuleStructuralNode`
 
@@ -385,16 +387,15 @@ WOLF 独立物流系统的部件。
 
 ---
 
-## 23. #autoLOC_USI_WOLF_HOPPER_MANUFACTURING_375_PART_TITLE
+## 23. WOLF_ManufacturingHopper375
+
+![WOLF_ManufacturingHopper375](thumbs/HopperManufacturing375.png)
 
 | 项 | 值 |
 |---|---|
 | 成本 | 56410 |
 | 质量 | 3.457t |
 | 乘员容量 | 0 |
-| 制造商 | #autoLOC_USI_WOLF_MANUFACTURING_DIVISION |
-
-**描述**：#autoLOC_USI_WOLF_HOPPER_MANUFACTURING_PART_DESCRIPTION
 
 **包含模块**：`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`ModuleStructuralNode`、`USI_InertialDampener`、`USI_SwapController`、`WOLF_HopperBay`、`WOLF_HopperModule`
 
@@ -408,87 +409,84 @@ WOLF 独立物流系统的部件。
 
 ---
 
-## 24. #autoLOC_USI_WOLF_LIFESUPPORT_PART_TITLE
+## 24. WOLF_LifeSupport375
+
+![WOLF_LifeSupport375](thumbs/LifeSupport.png)
 
 | 项 | 值 |
 |---|---|
 | 成本 | 21000 |
 | 质量 | 5t |
 | 乘员容量 | 0 |
-| 制造商 | #autoLOC_USI_WOLF_KOLONIZATION_DIVISION |
 | 可存储 | 电量(1000) |
-
-**描述**：#autoLOC_USI_WOLF_LIFESUPPORT_PART_DESCRIPTION
 
 **包含模块**：`WOLF_ConverterModule`
 
 ---
 
-## 25. #autoLOC_USI_WOLF_MAINTENANCEMODULE_PART_TITLE
+## 25. WOLF_MaintenanceModule375
+
+![WOLF_MaintenanceModule375](thumbs/MaintenanceModule.png)
 
 | 项 | 值 |
 |---|---|
 | 成本 | 55620 |
 | 质量 | 5t |
 | 乘员容量 | 0 |
-| 制造商 | #autoLOC_USI_WOLF_MANUFACTURING_DIVISION |
 | 可存储 | 电量(1000) |
-
-**描述**：#autoLOC_USI_WOLF_MAINTENANCEMODULE_PART_DESCRIPTION
 
 **包含模块**：`WOLF_ConverterModule`
 
 ---
 
-## 26. #autoLOC_USI_WOLF_POWERMODULE_PART_TITLE
+## 26. WOLF_PowerModule375
+
+![WOLF_PowerModule375](thumbs/PowerModule.png)
 
 | 项 | 值 |
 |---|---|
 | 成本 | 55620 |
 | 质量 | 5t |
 | 乘员容量 | 0 |
-| 制造商 | #autoLOC_USI_WOLF_MANUFACTURING_DIVISION |
 | 可存储 | 电量(1000) |
-
-**描述**：#autoLOC_USI_WOLF_POWERMODULE_PART_DESCRIPTION
 
 **包含模块**：`WOLF_ConverterModule`、`WOLF_RecipeOptionController`、`WOLF_RecipeOption`、`WOLF_RecipeOption`
 
 ---
 
-## 27. #autoLOC_USI_WOLF_REFINERY_PART_TITLE
+## 27. WOLF_RefineryModule375
+
+![WOLF_RefineryModule375](thumbs/Refinery.png)
 
 | 项 | 值 |
 |---|---|
 | 成本 | 56410 |
 | 质量 | 5t |
 | 乘员容量 | 0 |
-| 制造商 | #autoLOC_USI_WOLF_MANUFACTURING_DIVISION |
 | 可存储 | 电量(1000) |
-
-**描述**：#autoLOC_USI_WOLF_REFINERY_PART_DESCRIPTION
 
 **包含模块**：`WOLF_ConverterModule`、`WOLF_RecipeOptionController`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`、`WOLF_RecipeOption`
 
 ---
 
-## 28. #autoLOC_USI_WOLF_SCIENCEMODULE_PART_TITLE
+## 28. WOLF_ScienceModule375
+
+![WOLF_ScienceModule375](thumbs/ScienceModule.png)
 
 | 项 | 值 |
 |---|---|
 | 成本 | 21000 |
 | 质量 | 5t |
 | 乘员容量 | 0 |
-| 制造商 | #autoLOC_USI_WOLF_KOLONIZATION_DIVISION |
 | 可存储 | 电量(1000) |
-
-**描述**：#autoLOC_USI_WOLF_SCIENCEMODULE_PART_DESCRIPTION
 
 **包含模块**：`WOLF_ConverterModule`
 
 ---
 
 ## 29. WOLF 终端（10m）
+
+![WOLF 终端（10m）](thumbs/Terminal_10m.png)
 
 | 项 | 值 |
 |---|---|
@@ -526,6 +524,8 @@ WOLF 独立物流系统的部件。
 
 ## 30. WOLF 终端（3.75m）
 
+![WOLF 终端（3.75m）](thumbs/Terminal_375.png)
+
 | 项 | 值 |
 |---|---|
 | 成本 | 21000 |
@@ -554,47 +554,44 @@ WOLF 独立物流系统的部件。
 
 ---
 
-## 31. #autoLOC_USI_WOLF_TRANSPORTMODULE_PART_TITLE
+## 31. WOLF_TransportModule375
+
+![WOLF_TransportModule375](thumbs/TransportModule.png)
 
 | 项 | 值 |
 |---|---|
 | 成本 | 56410 |
 | 质量 | 5t |
 | 乘员容量 | 0 |
-| 制造商 | #autoLOC_USI_WOLF_KOLONIZATION_DIVISION |
 | 可存储 | 电量(1000) |
-
-**描述**：#autoLOC_USI_WOLF_TRANSPORTMODULE_PART_DESCRIPTION
 
 **包含模块**：`WOLF_ConverterModule`
 
 ---
 
-## 32. #autoLOC_USI_WOLF_WASTEPROCESSOR_PART_TITLE
+## 32. WOLF_WasteProcessor375
+
+![WOLF_WasteProcessor375](thumbs/WasteProcessor.png)
 
 | 项 | 值 |
 |---|---|
 | 成本 | 56410 |
 | 质量 | 5t |
 | 乘员容量 | 0 |
-| 制造商 | #autoLOC_USI_WOLF_MANUFACTURING_DIVISION |
 | 可存储 | 电量(1000) |
-
-**描述**：#autoLOC_USI_WOLF_WASTEPROCESSOR_PART_DESCRIPTION
 
 **包含模块**：`WOLF_ConverterModule`
 
 ---
 
-## 33. #autoLOC_USI_WOLF_TRANSPORTER_PART_TITLE
+## 33. WOLF_Transporter
+
+![WOLF_Transporter](thumbs/Transporter.png)
 
 | 项 | 值 |
 |---|---|
 | 成本 | 800 |
 | 质量 | 0.005t |
-| 制造商 | #autoLOC_USI_WOLF_KOLONIZATION_DIVISION |
-
-**描述**：#autoLOC_USI_WOLF_TRANSPORTER_PART_DESCRIPTION
 
 **包含模块**：`WOLF_CrewTransporterModule`、`WOLF_TransporterModule`
 
