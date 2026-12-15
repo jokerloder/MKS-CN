@@ -37,7 +37,7 @@ MKS 系列模组（Modular Kolonization System 及其配套的 USI Tools、Konst
 
 ## 安装方式
 
-本项目以**覆盖安装**的方式发布，包含改动过的程序集、中文词典、修改后的部件 cfg 与补丁配置。请先通过官方渠道安装原版模组（[Spacedock](https://spacedock.info/) / [CKAN](https://ckan.github.io/) / [原作者 GitHub Releases](https://github.com/UmbraSpaceIndustries)）。
+本项目以**覆盖安装**的方式发布，包含改动过的程序集、中文词典、修改后的部件 cfg 与补丁配置，不含模型或贴图。请先通过官方渠道安装原版模组（[Spacedock](https://spacedock.info/) / [CKAN](https://ckan.github.io/) / [原作者 GitHub Releases](https://github.com/UmbraSpaceIndustries)）。
 
 1. 退出游戏，安装原版模组，确认游戏语言为**简体中文**；
 2. 安装前备份会被覆盖的原始文件（DLL、cfg、词典；最省事是备份整个 `GameData` 目录）；
@@ -82,7 +82,7 @@ If you wish to use any of these assets in your project, just ask nicely :)
 | 条款 | 本项目的做法 |
 |---|---|
 | 代码与 cfg 为 GPL v3 | 本项目源码完全公开，附带完整 `LICENSE-GPLv3.txt`，并按 GPL v3 分发 |
-| 美术资源 All Rights Reserved | **不分发任何 `.mu` / `.png` / `.dds`**，玩家须自行安装原版模组 |
+| 美术资源 All Rights Reserved | **`GameData/` 安装层不分发任何 `.mu` / `.dds` / `.png`**，模型和贴图由玩家已安装的原版模组提供。仓库 `docs/wiki/thumbs/` 中的 232 张缩略图仅用于 wiki 展示，不参与游戏安装 |
 | 项目名 / 商标不得用于衍生作品 | 本项目命名为「**MKS 系列汉化**」，不使用 `Umbra Space Industries` 全称；此处 `MKS` 仅用来**说明补丁作用于哪个模组**，不用于标识本项目来源，亦不暗示作者背书 |
 | 作者可要求处理 | 若原作者或权利方对本项目有任何异议，将在收到通知后立即下架相关内容 |
 
@@ -119,7 +119,7 @@ GPL v3 要求标明修改。本项目对上游源码的每一处改动都记录�
 
 - 所有改动都经过人工复核后才会进入 `GameData/` 发布；
 - 翻译文本可能仍有不准确、或用词不符合 KSP 中文社区习惯的地方——发现了欢迎提 Issue；
-- 本项目**不包含任何 AI 生成的美术资源**（模型、贴图均为原模组自带，本项目并不分发）。
+- 安装层不包含模型、贴图等美术资源；文档目录中的缩略图仅用于 wiki 展示。
 
 如果你不希望使用有 AI 参与制作的汉化包，请勿安装本补丁。
 
