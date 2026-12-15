@@ -1,16 +1,60 @@
-# MKS 系列汉化 · 部件手册
+# MKS 系列汉化 · Wiki
 
-> 仿照 [上游官方 wiki](https://github.com/UmbraSpaceIndustries/MKS/wiki/Parts) 的版式，从 cfg 自动生成。
+> 部件手册仿照 [上游官方 wiki](https://github.com/UmbraSpaceIndustries/MKS/wiki/Parts) 的版式，从 cfg 自动生成；
+> 机制篇基于 **v112.0.1 的实际代码与配置**整理，数值与游戏内一致。
 
-- [MKS — Duna 系列（中型）](MKS-Duna.md) — 7 个部件
-- [MKS — Tundra 系列（主力）](MKS-Tundra.md) — 34 个部件
-- [MKS — Atlas 系列（巨型）](MKS-Atlas.md) — 6 个部件
-- [MKS — Ranger 系列（轻型）](MKS-Ranger.md) — 18 个部件
-- [MKS — 通用部件](MKS.md) — 92 个部件
-- [Konstruction — 建造部件](Konstruction.md) — 24 个部件
-- [Kontainers — 集装箱与储罐](Kontainers.md) — 38 个部件
-- [WOLF — 物流](WOLF.md) — 33 个部件
-- [USI-LS — 生命维持](LifeSupport.md) — 18 个部件
-- [ReactorPack — 核反应堆](ReactorPack.md) — 5 个部件
-- [Karibou — 远征漫游车](Karibou.md) — 18 个部件
-- [Akita — 小型运输车](Akita.md) — 4 个部件
+---
+
+## 机制篇（先读这些）
+
+| 文档 | 内容 | 适合谁 |
+|---|---|---|
+| [快速入门](快速入门.md) | 从零开始的第一座殖民地 | **新手必读** |
+| [机制 · 生命维持](机制-生命维持.md) | 补给/电量/可居/返家四套计时器、回收器叠加规则 | 所有人 |
+| [机制 · 殖民地](机制-殖民地.md) | 三个研究维度、平方根加成公式、职业体系 | 想提升产出 |
+| [机制 · 物流](机制-物流.md) | 本地/行星/轨道三层仓库、消耗器与分配器 | 资源运不明白 |
+| [机制 · 建造](机制-建造.md) | 船厂/建造机/拆解/焊接四套能力 | 想在太空造船 |
+| [机制 · 采矿与精炼](机制-采矿与精炼.md) | 资源链、5:1 转化率、电耗与配比 | 想建生产线 |
+
+---
+
+## 部件手册
+
+### MKS 系列
+
+| 文档 | 部件数 | 说明 |
+|---|---|---|
+| [MKS — Duna 系列（中型）](MKS-Duna.md) | 7 | 早期主力 |
+| [MKS — Tundra 系列（主力）](MKS-Tundra.md) | 34 | 中期主力 |
+| [MKS — Atlas 系列（巨型）](MKS-Atlas.md) | 6 | 后期巨型 |
+| [MKS — Ranger 系列（轻型）](MKS-Ranger.md) | 18 | 轻型/早期 |
+| [MKS — 通用部件](MKS.md) | 92 | 全系列汇总 |
+
+### 配套模块
+
+| 文档 | 部件数 | 说明 |
+|---|---|---|
+| [Konstruction — 建造部件](Konstruction.md) | 24 | 船厂/建造机/焊接 |
+| [Kontainers — 集装箱与储罐](Kontainers.md) | 38 | 货物/物品集装箱 |
+| [WOLF — 物流](WOLF.md) | 33 | 独立物流系统 |
+| [USI-LS — 生命维持](LifeSupport.md) | 18 | 温室/回收器/储罐 |
+| [ReactorPack — 核反应堆](ReactorPack.md) | 5 | 大功率电源 |
+| [Karibou — 远征漫游车](Karibou.md) | 18 | 「驯鹿」系列 |
+| [Akita — 小型运输车](Akita.md) | 4 | 「秋田犬」系列 |
+
+---
+
+## 阅读顺序建议
+
+1. **新手**：快速入门 → 生命维持 → 物流
+2. **卡在产能**：殖民地 → 采矿与精炼
+3. **想造大船**：建造 → 物流
+4. **查具体部件**：直接翻对应手册
+
+---
+
+## 数据说明
+
+- 部件手册的配方、成本、质量直接从 `GameData` 的 cfg 解析，与游戏内一致
+- 机制篇的公式、默认值来自 `Settings.cfg` 与源码，已标注出处
+- 所有数值以 **USI 系列 v112.0.1** 为准；升级模组后可能变化
