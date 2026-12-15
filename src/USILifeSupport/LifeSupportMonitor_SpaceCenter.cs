@@ -135,7 +135,15 @@ namespace LifeSupport
                 GuiOn();
             try
             {
-                var effectStrings = new[] {"none", "grouchy", "mutiny", "return", "M.I.A.", "K.I.A."};
+                var effectStrings = new[]
+                {
+                    Localizer.Format("#LOC_USI_LS_Effect_None"),
+                    Localizer.Format("#LOC_USI_LS_Effect_Grouchy"),
+                    Localizer.Format("#LOC_USI_LS_Effect_Mutiny"),
+                    Localizer.Format("#LOC_USI_LS_Effect_Return"),
+                    Localizer.Format("#LOC_USI_LS_Effect_MIA"),
+                    Localizer.Format("#LOC_USI_LS_Effect_KIA")
+                };
                 GUILayout.BeginVertical();
                 // Colors
                 string textColor = "FFFFFF";
@@ -231,7 +239,7 @@ namespace LifeSupport
                 GUILayout.BeginHorizontal();
                 GUILayout.Label(Localizer.Format("#LOC_USI_SC_HomeAlt"), _labelStyle, GUILayout.Width(130));
                 homeAltitude = GUILayout.TextField(homeAltitude, 8, GUILayout.Width(c7));
-                enableRecyclers = GUILayout.Toggle(enableRecyclers, "Enable Recyclers", _toggleStyle);
+                enableRecyclers = GUILayout.Toggle(enableRecyclers, Localizer.Format("#LOC_USI_LS_EnableRecyclers"), _toggleStyle);
                 GUILayout.EndHorizontal();
 
                 GUILayout.BeginHorizontal();
