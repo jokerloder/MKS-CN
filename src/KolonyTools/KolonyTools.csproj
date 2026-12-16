@@ -86,7 +86,7 @@
       <Private>False</Private>
     </Reference>
     <Reference Include="USITools">
-      <HintPath>D:\USI-CN\src\USITools\Source\out\USITools.dll</HintPath>
+      <HintPath>D:\KSPModCN\usi-cn\src\USITools\Source\out\USITools.dll</HintPath>
       <Private>False</Private>
     </Reference>
   </ItemGroup>
