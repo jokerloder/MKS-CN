@@ -1,4 +1,4 @@
-﻿using Konstruction.Utilities;
+using Konstruction.Utilities;
 using KonstructionUI;
 using KSP.Localization;
 using KSP.UI.Screens;
@@ -326,9 +326,10 @@ namespace Konstruction
                     .Select(c =>
                     {
                         var available = PartUtilities.GetResourceQty(c.Resource.name);
-                        return new KonstructorResourceMetadata(c.Resource.displayName, available, c.Quantity);
+                        // displayName 会被本地化，只能用于显示；查库存与做字典键必须用 name
+                        return new KonstructorResourceMetadata(c.Resource.name, c.Resource.displayName, available, c.Quantity);
                     })
-                    .ToDictionary(c => c.Name);
+                    .ToDictionary(c => c.ResourceName);
             }
             else
             {

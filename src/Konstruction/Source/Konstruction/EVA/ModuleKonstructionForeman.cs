@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using KSP.Localization;
 using System.Text;
 using USITools;
@@ -49,7 +49,8 @@ public class ModuleKonstructionForeman : PartModule
             var cCount = part.protoModuleCrew.Count;
             for (int i = 0; i < cCount; ++i)
             {
-                if (part.protoModuleCrew[i].experienceTrait.TypeName == "Engineer")
+                // TypeName 会被本地化（中文环境下返回「工程师」），必须用 Config.Name
+                if (part.protoModuleCrew[i].experienceTrait.Config.Name == "Engineer")
                     return true;
             }
             return false;

@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using KSP.Localization;
 using System.Collections.Generic;
 using System.Linq;
@@ -159,7 +159,8 @@ namespace LifeSupport.Cryo
                     var cCount = p.protoModuleCrew.Count;
                     for (int i = 0; i < cCount; ++i)
                     {
-                        if (p.protoModuleCrew[i].experienceTrait.TypeName == "Scientist")
+                        // TypeName 会被本地化，必须用 Config.Name 做语言无关比较
+                        if (p.protoModuleCrew[i].experienceTrait.Config.Name == "Scientist")
                             return true;
                     }
                 }

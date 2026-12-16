@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 using USITools.Logistics;
@@ -205,7 +205,8 @@ namespace USITools
             var count = crew.Count;
             for (int i = 0; i < count; ++i)
             {
-                if (crew[i].experienceTrait.TypeName == skill)
+                // TypeName 会被本地化，必须用 Config.Name 做语言无关比较
+                if (crew[i].experienceTrait.Config.Name == skill)
                     return true;
             }
             return false;

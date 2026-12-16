@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using KSP.Localization;
 
 namespace USITools.Logistics
@@ -26,7 +26,8 @@ namespace USITools.Logistics
             var cCount = part.protoModuleCrew.Count;
             for (int i = 0; i < cCount; ++i)
             {
-                if (part.protoModuleCrew[i].experienceTrait.TypeName == "Engineer")
+                // TypeName 会被本地化，必须用 Config.Name 做语言无关比较
+                if (part.protoModuleCrew[i].experienceTrait.Config.Name == "Engineer")
                     engineerCount++;
             }
 
