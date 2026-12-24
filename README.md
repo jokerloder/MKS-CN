@@ -2,11 +2,11 @@
 
 **适用于 Umbra Space Industries 系列模组的非官方中文补丁**
 
-> 版本：**v1.2**　|　基于上游：**USI 系列 v112.0.1**
+> 版本：**v1.3**　|　基于上游：**USI 系列 v112.0.1**
 >
 > 内部代号：USI-CN（仅用于本地目录，不对外使用）
 
-版本详情见 [`docs/版本历史/版本发布-v1.2.md`](docs/版本历史/版本发布-v1.2.md)；技术问题与规范见 [`docs/汉化问题与规范.md`](docs/汉化问题与规范.md)。
+版本详情见 [`docs/版本历史/版本发布-v1.3.md`](docs/版本历史/版本发布-v1.3.md)；技术问题与规范见 [`docs/汉化问题与规范.md`](docs/汉化问题与规范.md)。
 
 **完整 Wiki（机制篇、附录、12 篇部件手册、301 个部件章节）在线浏览**：https://github.com/jokerloder/MKS-CN/wiki
 
@@ -39,12 +39,12 @@ MKS 系列模组（Modular Kolonization System 及其配套的 USI Tools、Konst
 
 ### 词典
 
-共 11 份 `zh-cn.cfg`，合计 **1448 条**键值：
+共 11 份 `zh-cn.cfg`，合计 **1483 条**键值：
 
 | 词典位置 | 键数 |
 |---|---:|
-| `000_USITools/Localization/zh-cn.cfg` | 168 |
-| `UmbraSpaceIndustries/MKS/Localization/zh-cn.cfg` | 656 |
+| `000_USITools/Localization/zh-cn.cfg` | 210 |
+| `UmbraSpaceIndustries/MKS/Localization/zh-cn.cfg` | 649 |
 | `UmbraSpaceIndustries/Konstruction/Localization/zh-cn.cfg` | 252 |
 | `UmbraSpaceIndustries/LifeSupport/Localization/zh-cn.cfg` | 140 |
 | `UmbraSpaceIndustries/Kontainers/Localization/zh-cn.cfg` | 81 |
@@ -54,6 +54,8 @@ MKS 系列模组（Modular Kolonization System 及其配套的 USI Tools、Konst
 | `UmbraSpaceIndustries/ReactorPack/Localization/zh-cn.cfg` | 11 |
 | `UmbraSpaceIndustries/Akita/Localization/zh-cn.cfg` | 9 |
 | `UmbraSpaceIndustries/Konstruction/Localization/ResourceTransfers/zh-cn.cfg` | 9 |
+
+> v1.3 起 `000_USITools/Localization/zh-cn.cfg` 含 42 条对 `CommunityResourcePack` 译名的覆盖（7 条术语 + 17 条单字显示名 + 18 条单字缩写），本项目不再随包修改 `CommunityResourcePack` 的任何文件。详见 `docs/版本历史/版本发布-v1.3.md`。
 
 ### 部件配置
 
@@ -81,6 +83,16 @@ MKS 系列模组（Modular Kolonization System 及其配套的 USI Tools、Konst
 1. 退出游戏，安装原版模组，确认游戏语言为**简体中文**；
 2. 安装前备份会被覆盖的原始文件（DLL、cfg、词典；最省事是备份整个 `GameData` 目录）；
 3. 把本项目 `GameData/` 下的内容覆盖到游戏 `GameData/` 对应目录。
+
+### 从 V1.2 升级（重要）
+
+V1.2 的包曾覆盖 `GameData/CommunityResourcePack/Localization/zh-cn.cfg`；V1.3 不再包含该文件，解压覆盖**不会删除**旧文件，需要手动还原：
+
+1. 退出游戏与 CKAN，备份 `GameData`；
+2. 用 V1.3 的 `GameData/` 覆盖安装；
+3. 在 CKAN 里对 `CommunityResourcePack` 点 **Reinstall**（或从备份恢复 `GameData/CommunityResourcePack/Localization/zh-cn.cfg`）。还原正确的标志是该文件里 `#LOC_CRP_Lead_DisplayName = 鉛者`（V1.2 覆盖版是单字 `铅`）；
+4. 启动游戏。日志应出现 `Resource Lead added to database`、`Resource Hydrazine added to database`，且没有 `PartResourceDefinition.GetShortName` 异常；游戏内 Supplies 应显示「补给」、Lead 显示「铅（Pb）」。
+
 
 **卸载 / 回滚**：
 
@@ -183,7 +195,8 @@ USI-CN/                      （内部代号，对外称「MKS 系列汉化」�
 │   ├── 版本历史/              历史版本发布说明（追溯用）
 │   │   ├── 版本发布-v1.0.0.md
 │   │   ├── 版本发布-v1.1.md
-│   │   └── 版本发布-v1.2.md
+│   │   ├── 版本发布-v1.2.md
+│   │   └── 版本发布-v1.3.md
 │   ├── 已知问题记录.md       已修复问题的根因与验证记录
 │   └── wiki/                 机制文档、附录与 12 篇部件手册
 ├── analysis/                前期分析：硬编码统计、原文对照、CRP 词典核对
@@ -201,4 +214,10 @@ USI-CN/                      （内部代号，对外称「MKS 系列汉化」�
 
 - 仅适用于上游 `v112.0.1`。作者若发布新版本，本补丁的 DLL 覆盖可能导致崩溃；
 - 与其他修改同名 DLL 的补丁不兼容（同一文件只能有一个版本）；
+- **词典优先级**：KSP `Localizer` 是倒序遍历词典、后写覆盖，即**加载越早的词典优先级越高**。V1.3 的 CRP 覆盖写在 `000_USITools/Localization/zh-cn.cfg`（路径排在 `CommunityResourcePack` 之前）才生效；同键写在 `UmbraSpaceIndustries/MKS/.../zh-cn.cfg`（排在 CRP 之后）会被官方 CRP 词典压回去；
+- **与 Chinese Mod Patches（`0000Tinygrox_CNPatches`）共存**：不冲突，可共存。该补丁不修改 MKS/USI 部件，只涉及 CommunityResourcePack 的词典与 MM 补丁；共存时存在以下词条覆盖（均为显示用词差异，不影响加载与运行）：
+  - **词典层**：其 `CommunityResourcePack/CRPLoc.cfg`（路径以 `0000` 开头，Localizer 优先级最高）的 3 个键最终生效：`Recyclables_DisplayName` → 可回收物（覆盖 V1.3 的「可回收废料」）、`IntakeLqd_DisplayName` → 进液（覆盖官方「摄入液体」）、`ColonySupplies_DisplayName` → 殖民地物资（覆盖官方「殖民地用品」）。V1.3 其余覆盖（Supplies=补给、SpareParts=备件、StoredCharge=储存电荷、Nitrogen=氮气、Glycol=乙二醇、17 个带英文名的显示名、18 个 ASCII 缩写）不受影响。
+  - **MM 补丁层**：其 `ZH_CommunityResourcePack.cfg`（`:AFTER[CommunityResourcePack]`）有 9 个 `@displayName` 在 MM 提交后生效：Lead→铅、Hydrazine→肼、Nitrogen→氮气、Aerozine50→混肼50、AvGas→航空汽油、LeadBallast→铅压舱物、Hydyne→胺肼、ResourceLode→资源矿藏、UH25→`#LOC_CRP_UH25_DisplayName`。其中 Lead、Hydrazine 显示为单字，但缩写由 V1.3 的 `:FINAL` 补丁提供（`Pb`/`HYD`），`GetShortName()` 不会越界。
+  - **缩写层以 V1.3 为准**：它的 `%abbreviation` 覆盖 71 个资源，全部包含在 V1.3 的 103 条 `:FINAL` 补丁内，最终 abbreviation 为 V1.3 的 ASCII 值。
+  - **若要保留 V1.3 用词**：`0000Tinygrox_CNPatches` 路径排在 `000_USITools` 之前，词典优先级无法压过它；只能不安装它的 `CommunityResourcePack` 目录（`CRPLoc.cfg` 与 `ZH_CommunityResourcePack.cfg`），或接受其用词。
 - 存档安全：本项目只改字符串与新增静态字典，不触碰任何持久化字段、部件名、事件名，理论上不影响旧存档。但**首次安装前仍建议备份存档**。
